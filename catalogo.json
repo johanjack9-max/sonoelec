@@ -53,25 +53,25 @@
   ],
   "productos": [
     {
-      "nombre": "Conector Mini USB Hembra 5-pin SMD",
-      "categoria": "Conectores USB para placas",
-      "ref": "Ref: USB-MINI",
-      "precio": "Consultar",
-      "imagen": ""
-    },
-    {
-      "nombre": "Conector USB Tipo A Hembra 4-pin",
-      "categoria": "Conectores USB para placas",
-      "ref": "Ref: USB-A",
-      "precio": "Consultar",
-      "imagen": ""
-    },
-    {
       "nombre": "Conector Micro USB Hembra",
       "categoria": "Conectores USB para placas",
       "ref": "Ref: 5 pines SMD (tipo V8) para soldar en placa",
       "precio": "Consultar",
       "imagen": "https://i.postimg.cc/fTjL3dPM/file-000000000d4881f5b1b2e92a259c05cb.png"
+    },
+    {
+      "nombre": "Conector Mini USB Hembra",
+      "categoria": "Conectores USB para placas",
+      "ref": "Ref: 5 pines SMD para montaje en placa electronica.",
+      "precio": "Consultar",
+      "imagen": "https://i.postimg.cc/q7B7ztkz/file-00000000072081f58b77b6e4f8140ef9.png"
+    },
+    {
+      "nombre": "Conector USB Tipo A Hembra",
+      "categoria": "Conectores USB para placas",
+      "ref": "Ref: Puerto estándar de 4 pines para placa",
+      "precio": "Consultar",
+      "imagen": "https://i.postimg.cc/Nf1GD8FK/file-00000000dd7481f5a567cdc8b743ff2a.png"
     }
   ]
 }
