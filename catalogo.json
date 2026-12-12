@@ -1,0 +1,77 @@
+{
+  "waNumero": "593979917676",
+  "fondoPorDefecto": "fondo_sonoelec.jpg",
+  "secciones": [
+    {
+      "nombre": "Página principal",
+      "fondo": "fondo_sonoelec.jpg"
+    },
+    {
+      "nombre": "Memorias EEPROM",
+      "fondo": "fondo_sonoelec.jpg"
+    },
+    {
+      "nombre": "Recién llegados",
+      "fondo": "fondo_sonoelec.jpg"
+    },
+    {
+      "nombre": "Rastreo de Envíos",
+      "fondo": "fondo_sonoelec.jpg"
+    },
+    {
+      "nombre": "Conectores USB para placas",
+      "fondo": "fondo_sonoelec.jpg"
+    },
+    {
+      "nombre": "Condensadores electrolíticos",
+      "fondo": "fondo_sonoelec.jpg"
+    },
+    {
+      "nombre": "Condensadores axiales",
+      "fondo": "fondo_sonoelec.jpg"
+    },
+    {
+      "nombre": "Interruptores y Switches",
+      "fondo": "fondo_sonoelec.jpg"
+    },
+    {
+      "nombre": "Módulos amplificdos mp3",
+      "fondo": "fondo_sonoelec.jpg"
+    },
+    {
+      "nombre": "Módulos de fuente universal LCD",
+      "fondo": "fondo_sonoelec.jpg"
+    },
+    {
+      "nombre": "Potenciometro de Volumen",
+      "fondo": "fondo_sonoelec.jpg"
+    },
+    {
+      "nombre": "Tarjetas amplificadas",
+      "fondo": "fondo_sonoelec.jpg"
+    }
+  ],
+  "productos": [
+    {
+      "nombre": "Conector Mini USB Hembra 5-pin SMD",
+      "categoria": "Conectores USB para placas",
+      "ref": "Ref: USB-MINI",
+      "precio": "Consultar",
+      "imagen": ""
+    },
+    {
+      "nombre": "Conector USB Tipo A Hembra 4-pin",
+      "categoria": "Conectores USB para placas",
+      "ref": "Ref: USB-A",
+      "precio": "Consultar",
+      "imagen": ""
+    },
+    {
+      "nombre": "Conector Micro USB Hembra",
+      "categoria": "Conectores USB para placas",
+      "ref": "Ref: 5 pines SMD (tipo V8) para soldar en placa",
+      "precio": "Consultar",
+      "imagen": "https://i.postimg.cc/fTjL3dPM/file-000000000d4881f5b1b2e92a259c05cb.png"
+    }
+  ]
+}
