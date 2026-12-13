@@ -1,4 +1,4 @@
-
+{
   "waNumero": "593979917676",
   "fondoPorDefecto": "fondo_sonoelec.jpg",
   "secciones": [
@@ -101,22 +101,5 @@
     "por WhatsApp."
   ],
   "refBienvenida": "Ref: Variedad en electrónica - Envíos a todo el Ecuador",
-  "urlDescarga": "https://sites.google.com/view/sonoelec",
-  "bannerOverlay": {
-    "texto": "Rastreo de Envíos",
-    "imagen": "",
-    "visible": true
-  },
-  "bannersSeccion": {
-    "Página principal": {
-      "texto": "Rastreo de Envíos",
-      "imagen": "",
-      "visible": true
-    },
-    "Rastreo de Envíos": {
-      "texto": "Rastreo de Envíos",
-      "imagen": "https://i.postimg.cc/hGdWY0sT/envios.png",
-      "visible": true
-    }
-  }
+  "urlDescarga": "https://sites.google.com/view/sonoelec"
 }
