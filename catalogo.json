@@ -73,5 +73,33 @@
       "precio": "Consultar",
       "imagen": "https://i.postimg.cc/hvLpj4by/file-00000000dd7481f5a567cdc8b743ff2a.png"
     }
-  ]
+  ],
+  "esloganesSeccion": {
+    "Página principal": {
+      "titulo": "Bienvenidos a Sonoelec",
+      "lineas": [
+        "Variedad en electrónica y",
+        "componentes con envíos a todo el Ecuador.",
+        "Consulta disponibilidad y precios directamente",
+        "por WhatsApp."
+      ],
+      "ref": "Ref: Variedad en electrónica - Envíos a todo el Ecuador"
+    },
+    "Conectores USB para placas": {
+      "titulo": "Puertos y conectores USB",
+      "lineas": [
+        "Nuestra tecnologia es lo mejor. Disponible en Mini USB, Micro USB y USB tipo A para proyectos audio y electrónica. Envíos a todo Ecuador."
+      ],
+      "ref": ""
+    }
+  },
+  "tituloBienvenida": "Bienvenidos a Sonoelec",
+  "lineasBienvenida": [
+    "Variedad en electrónica y",
+    "componentes con envíos a todo el Ecuador.",
+    "Consulta disponibilidad y precios directamente",
+    "por WhatsApp."
+  ],
+  "refBienvenida": "Ref: Variedad en electrónica - Envíos a todo el Ecuador",
+  "urlDescarga": "https://sites.google.com/view/sonoelec"
 }
