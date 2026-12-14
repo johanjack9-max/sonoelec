@@ -131,6 +131,14 @@
       "carrusel": [],
       "modoCarrusel": "auto",
       "intervaloCarrusel": 3500
+    },
+    "Conectores USB para placas": {
+      "texto": "CONECTORES",
+      "imagen": "",
+      "visible": true,
+      "carrusel": [],
+      "modoCarrusel": "auto",
+      "intervaloCarrusel": 3500
     }
   }
 }
