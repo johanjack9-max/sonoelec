@@ -103,7 +103,7 @@
   "refBienvenida": "Ref: Variedad en electrónica - Envíos a todo el Ecuador",
   "urlDescarga": "https://sites.google.com/view/sonoelec",
   "bannerOverlay": {
-    "texto": "PAGUINA PRINCIPAL",
+    "texto": "Página principal",
     "imagen": "",
     "visible": true,
     "carrusel": [],
@@ -112,7 +112,7 @@
   },
   "bannersSeccion": {
     "Página principal": {
-      "texto": "PAGUINA PRINCIPAL",
+      "texto": "Página principal",
       "imagen": "",
       "visible": true,
       "carrusel": [],
