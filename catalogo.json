@@ -1,3 +1,4 @@
+
 {
   "waNumero": "593979917676",
   "fondoPorDefecto": "fondo_sonoelec.jpg",
@@ -103,7 +104,7 @@
   "refBienvenida": "Ref: Variedad en electrónica - Envíos a todo el Ecuador",
   "urlDescarga": "https://sites.google.com/view/sonoelec",
   "bannerOverlay": {
-    "texto": "Página principal",
+    "texto": ".",
     "imagen": "",
     "visible": true,
     "carrusel": [],
@@ -112,7 +113,7 @@
   },
   "bannersSeccion": {
     "Página principal": {
-      "texto": "Página principal",
+      "texto": ".",
       "imagen": "",
       "visible": true,
       "carrusel": [],
@@ -125,7 +126,7 @@
       "visible": true
     },
     "Memorias EEPROM": {
-      "texto": "Memorias EEPROM",
+      "texto": ".",
       "imagen": "",
       "visible": true,
       "carrusel": [],
