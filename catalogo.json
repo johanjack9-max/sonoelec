@@ -1,3 +1,4 @@
+
 {
   "waNumero": "593979917676",
   "fondoPorDefecto": "fondo_sonoelec.jpg",
@@ -133,7 +134,7 @@
       "intervaloCarrusel": 3500
     },
     "Conectores USB para placas": {
-      "texto": "CONECTORES",
+      "texto": "",
       "imagen": "",
       "visible": true,
       "carrusel": [],
