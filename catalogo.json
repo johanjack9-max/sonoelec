@@ -72,6 +72,13 @@
       "ref": "Ref: Puerto estándar de 4 pines para placa",
       "precio": "Consultar",
       "imagen": "https://i.postimg.cc/hvLpj4by/file-00000000dd7481f5a567cdc8b743ff2a.png"
+    },
+    {
+      "nombre": "Tarjetas amplificadas",
+      "categoria": "Página principal",
+      "ref": "",
+      "precio": "Consultar",
+      "imagen": "https://github.com/johanjack9-max/sonoelec/blob/main/img/unnamed.jpg?raw=true"
     }
   ],
   "esloganesSeccion": {
