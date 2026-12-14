@@ -123,6 +123,14 @@
       "texto": "Rastreo de Envíos",
       "imagen": "https://i.postimg.cc/hGdWY0sT/envios.png",
       "visible": true
+    },
+    "Memorias EEPROM": {
+      "texto": "Memorias EEPROM",
+      "imagen": "",
+      "visible": true,
+      "carrusel": [],
+      "modoCarrusel": "auto",
+      "intervaloCarrusel": 3500
     }
   }
 }
