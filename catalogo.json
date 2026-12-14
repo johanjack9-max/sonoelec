@@ -79,6 +79,13 @@
       "ref": "",
       "precio": "Consultar",
       "imagen": "https://github.com/johanjack9-max/sonoelec/blob/main/img/unnamed.jpg?raw=true"
+    },
+    {
+      "nombre": "Módulos amplificdo mp3",
+      "categoria": "Página principal",
+      "ref": "",
+      "precio": "Consultar",
+      "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/8c6f40f485ab9447934b3e529b95b5522afae709/img/unnamed%20(1).jpg"
     }
   ],
   "esloganesSeccion": {
