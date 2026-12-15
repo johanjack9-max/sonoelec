@@ -142,6 +142,13 @@
       "ref": "Ref: Módulo Amplificado 2x100W con Doble Chip TPA3116, USB, Bluetooth, MP3 y Radio",
       "precio": "Consultar",
       "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/dca6f025a75f2d850fd02afcd3c65f6d13999f0f/img/Screenshot_20261215_121310_com.facebook.katana_edit_84130528205390.jpg"
+    },
+    {
+      "nombre": "Módulo Amplificador Estéreo MP3 160W",
+      "categoria": "Módulos amplificados mp3",
+      "ref": "Ref: Módulo Amplificador Estéreo 2x80W DC 8V-24V con USB, FM y Control (Solo Ecuador)",
+      "precio": "Consultar",
+      "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/09faa698c810a9b175b6c42b4555113ae3aa2587/img/modulo%20mp3%20160w%20principal.jpg"
     }
   ],
   "esloganesSeccion": {
