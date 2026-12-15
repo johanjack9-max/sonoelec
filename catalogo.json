@@ -32,7 +32,7 @@
     },
     {
       "nombre": "Interruptores y Switches",
-      "fondo": "fondo_sonoelec.jpg"     
+      "fondo": "fondo_sonoelec.jpg"
     },
     {
       "nombre": "Módulos de fuente universal LCD",
@@ -86,6 +86,55 @@
       "ref": "",
       "precio": "Consultar",
       "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/8c6f40f485ab9447934b3e529b95b5522afae709/img/unnamed%20(1).jpg"
+    },
+    {
+      "nombre": "Módulos de fuente universal LCD",
+      "categoria": "Página principal",
+      "ref": "",
+      "precio": "Consultar",
+      "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/35e6ca1a464daf9f6c039a48873871a79b60143c/img/modulos%20de%20fuente%20universal%20lcd.jpg"
+    },
+    {
+      "nombre": "Condensadores axiales",
+      "categoria": "Página principal",
+      "ref": "",
+      "precio": "Consultar",
+      "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/929bf793d0ecdfa6688bb124576434919dfa0372/img/condensadores%20axiales.jpg"
+    },
+    {
+      "nombre": "Condensadores electrolíticos",
+      "categoria": "Página principal",
+      "ref": "",
+      "precio": "Consultar",
+      "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/28f377492ca4245cf4a7fc5852b437102fc7b260/img/condensadores%20electroliticos.jpg"
+    },
+    {
+      "nombre": "Interruptores y Switches",
+      "categoria": "Página principal",
+      "ref": "",
+      "precio": "Consultar",
+      "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/8865ee7c615dcd722f4aa51c0e47f3dd2abd5f89/img/interruptores%20y%20switches.jpg"
+    },
+    {
+      "nombre": "Potenciometro de Volumen",
+      "categoria": "Página principal",
+      "ref": "",
+      "precio": "Consultar",
+      "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/7f99607b6018544dcba01b9b332dcd27f07e80bb/img/potenciometro.jpg"
+    },
+    {
+      "nombre": "Conectores USB para placas",
+      "categoria": "Página principal",
+      "ref": "",
+      "precio": "Consultar",
+      "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/f00c3a0e4fd83fcd5f169606f77338bbc3c882d7/img/conectores%20usb.jpg"
+    },
+    {
+      "nombre": "Memorias  EEPROM",
+      "categoria": "Página principal",
+      "ref": "",
+      "precio": "Consultar",
+      "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/03e187d78f9b2e68a2fed685409e887c9fd37e5a/img/memorias%20eeprom.jpg"
     }
   ],
   "esloganesSeccion": {
