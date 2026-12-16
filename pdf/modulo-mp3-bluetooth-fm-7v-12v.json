@@ -1,0 +1,32 @@
+{
+  "id": "modulo-mp3-bluetooth-fm-7v-12v",
+  "categoria": "Módulos amplificados mp3",
+  "nombre": "Módulo Reproductor MP3 Bluetooth FM 7V-12V",
+  "ref": "DC 7V~12V • 800mA • Bluetooth 3.0 • USB/SD/AUX/FM • LCD 1.5\"",
+  "precio": "Consultar",
+  "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/e265d12b1757f833f6f25ce5798347649beee715/img/modulo%20mp3%20no%20am%20cuadrado%20pequ%C3%B1o%201.jpg",
+  "fotos": [
+    "https://raw.githubusercontent.com/johanjack9-max/sonoelec/e265d12b1757f833f6f25ce5798347649beee715/img/modulo%20mp3%20no%20am%20cuadrado%20pequ%C3%B1o%201.jpg",
+    "https://raw.githubusercontent.com/johanjack9-max/sonoelec/7737a7d0c20438eedececdcc68f076fd0579d945/img/modulo%20mp3%20no%20am%20cuadrado%20pequ%C3%B1o%202.jpg",
+    "https://raw.githubusercontent.com/johanjack9-max/sonoelec/cf81fe0de7bac018e7d6b9e74dc3de8e193e0e03/img/modulo%20mp3%20no%20am%20cuadrado%20pequ%C3%B1o%203.jpg"
+  ],
+  "especificaciones": [
+    "Fuente de Alimentación DC: 7V ~ 12V",
+    "Corriente de funcionamiento: 800mA",
+    "Frecuencia de Bluetooth: 2.4 GHz. (Contraseña 0000). Compatible con Bluetooth 3.0",
+    "Entradas de audio incluidas: Tarjetas Micro SD, memorias USB, Bluetooth Auxiliar (Por medio de Plug Estéreo 3.5 mm)",
+    "Formato compatible: MP3.",
+    "Banda de sintonía: FM (2 canales).",
+    "Gama de frecuencia de FM: 85 MHz ~ 108 MHz",
+    "Capacidad máxima de memoria USB: 16GB.",
+    "Tipo de mando: Control remoto IR con Batería Incluida CR2025",
+    "Número de botones de control: 21",
+    "Número de teclas del módulo: 4",
+    "Funciones de operación: Prev/Vol, Play/Pause, Next Vol.",
+    "Modos de ecualización: Pre-programable.",
+    "Salida de audio: Conector block con cable de 3 terminales",
+    "Tamaño del Display LCD: 1.5″.",
+    "Material: Plástico."
+  ],
+  "pdf_url": ""
+}
