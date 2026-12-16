@@ -1,0 +1,28 @@
+{
+  "id": "modulo-amplificador-estereo-100w-100w",
+  "categoria": "Módulos amplificados mp3",
+  "nombre": "Módulo Amplificador Estéreo 100W + 100W (8V-26V / 2-5A)",
+  "ref": "Módulo Amplificado 2x100W con Doble Chip TPA3116, USB, Bluetooth, MP3 y Radio (Solo Ecuador)",
+  "precio": "Consultar",
+  "imagen": "https://github.com/johanjack9-max/sonoelec/blob/main/img/Screenshot_20261215_121310_com.facebook.katana_edit_84130528205390.jpg?raw=true",
+  "fotos": [
+    "https://github.com/johanjack9-max/sonoelec/blob/main/img/Screenshot_20261215_121310_com.facebook.katana_edit_84130528205390.jpg?raw=true",
+    "https://github.com/johanjack9-max/sonoelec/blob/main/img/Screenshot_20261215_121313_com.facebook.katana_edit_84115024829351.jpg?raw=true",
+    "https://github.com/johanjack9-max/sonoelec/blob/main/img/Screenshot_20261215_121315_com.facebook.katana_edit_84107011948102.jpg?raw=true",
+    "https://github.com/johanjack9-max/sonoelec/blob/main/img/Screenshot_20261215_121319_com.facebook.katana_edit_84098490505916.jpg?raw=true"
+  ],
+  "especificaciones": [
+    "r.Módulo Amplificado 2x100W con Doble Chip TPA3116, USB, Bluetooth, MP3 y Radio (Solo Ecuador)",
+    "Amplificador estéreo de potencia (100W + 100W) con doble chip TPA3116, USB, Bluetooth, MP3 y radio. Disponibilidad y envíos únicamente dentro de Ecuador.",
+    "COMBINACIÓN DE PRODUCTO",
+    "* Voltaje amplio: DC 8V-26V",
+    "* Estéreo: 2*100W",
+    "Componentes:",
+    "* POWER AMPLIFIER BOARD (Placa amplificadora de potencia): Es la placa principal con el disipador de calor y los controles.",
+    "* REMOTE CONTROL (Control remoto): Para controlar las funciones del amplificador a distancia.",
+    "* POWER LINE (Cable de alimentación): Para conectar la placa a la fuente de energía.",
+    "* RECEIVER LINE (Cable receptor / antena): Para conexión de señal o antena de radio.",
+    "* SPEAKER CABLE (Cable de altavoz): Cables para conectar los altavoces al amplificador."
+  ],
+  "pdf_url": ""
+}
