@@ -1,0 +1,23 @@
+{
+  "id": "modulo-amplificador-estereo-mp3-80w",
+  "categoria": "Módulos amplificados mp3",
+  "nombre": "Módulo Amplificador Estéreo MP3 80W",
+  "ref": "Estéreo 80W • DC 8V-24V • Bluetooth 5.0 • USB/TF/AUX/FM",
+  "precio": "Consultar",
+  "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/f16374719970f19a47e0f263dabc99f0ac47ee4b/img/modulo%2080w%20principal.jpg",
+  "fotos": [
+    "https://raw.githubusercontent.com/johanjack9-max/sonoelec/f16374719970f19a47e0f263dabc99f0ac47ee4b/img/modulo%2080w%20principal.jpg",
+    "https://raw.githubusercontent.com/johanjack9-max/sonoelec/74fd7a5fbd06c50c2d7c725483309e382dfb908c/img/modulo%2080w%202.jpg",
+    "https://raw.githubusercontent.com/johanjack9-max/sonoelec/1aa81365d3355c708ed75f051aff5ce3494b548f/img/modulo%2080w3.jpg",
+    "https://raw.githubusercontent.com/johanjack9-max/sonoelec/c2269503c3359b0270476e3ce1211072ac493685/img/modulo%208w5.jpg"
+  ],
+  "especificaciones": [
+    "Potencia y alimentación: Estéreo (40 + 40W / 80W) con entrada DC 8V-24V",
+    "Conectividad inalámbrica: Compatible con Bluetooth 5.0",
+    "Reproducción y entradas: Puertos USB, ranura para tarjeta TF (memoria), entrada AUX y reproducción MP3",
+    "Radio y pantalla: Radio FM con visor digital de frecuencia",
+    "Controles físicos: Botones de volumen/pista anterior (VOL-), PLAY, volumen/pista siguiente (VOL+), REPEAT y MODE",
+    "Control remoto: Incluido para manejo a distancia"
+  ],
+  "pdf_url": ""
+}
