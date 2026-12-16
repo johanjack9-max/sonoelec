@@ -149,6 +149,13 @@
       "ref": "Ref: Módulo Amplificador Estéreo 2x80W DC 8V-24V con USB, FM y Control (Solo Ecuador)",
       "precio": "Consultar",
       "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/09faa698c810a9b175b6c42b4555113ae3aa2587/img/modulo%20mp3%20160w%20principal.jpg"
+    },
+    {
+      "nombre": "Módulo Amplificador Estéreo mp3  80w",
+      "categoria": "Módulos amplificados mp3",
+      "ref": "Ref: Módulo Amplificador Estéreo 2x40W DC 8V-24V con Bluetooth 5.0, USB, TF, AUX, FM y Control Remoto (Solo Ecuador)",
+      "precio": "Consultar",
+      "imagen": "https://github.com/johanjack9-max/sonoelec/blob/main/img/modulo%2080w%20principal.jpg?raw=true"
     }
   ],
   "esloganesSeccion": {
@@ -180,8 +187,8 @@
   "refBienvenida": "Ref: Variedad en electrónica - Envíos a todo el Ecuador",
   "urlDescarga": "https://sites.google.com/view/sonoelec",
   "bannerOverlay": {
-    "texto": "",
-    "imagen": "",
+    "texto": "Rastreo de envios",
+    "imagen": "https://github.com/johanjack9-max/sonoelec/blob/main/img/envios.png?raw=true",
     "visible": true,
     "carrusel": [],
     "modoCarrusel": "auto",
@@ -189,8 +196,8 @@
   },
   "bannersSeccion": {
     "Página principal": {
-      "texto": "",
-      "imagen": "",
+      "texto": "Rastreo de envios",
+      "imagen": "https://github.com/johanjack9-max/sonoelec/blob/main/img/envios.png?raw=true",
       "visible": true,
       "carrusel": [],
       "modoCarrusel": "auto",
