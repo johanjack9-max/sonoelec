@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ficha del producto — Sonoelec</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #182234;
+      --card-2: #1e293b;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #22c55e;
+      --badge: #b91c1c;
+      --border: rgba(148, 163, 184, 0.18);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      padding: 16px 14px 85px;
+    }
+
+    .wrap {
+      max-width: 520px;
+      margin: 0 auto;
+    }
+
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 16px;
+      flex-wrap: wrap;
+    }
+
+    .btn-back {
+      background: var(--card-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 9px 15px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .btn-back:hover {
+      background: #273549;
+    }
+
+    .source-tag {
+      font-size: 0.85rem;
+      color: var(--muted);
+      word-break: break-all;
+    }
+
+    .panel {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 18px 16px;
+      margin-bottom: 18px;
+    }
+
+    .foto-titulo {
+      text-align: center;
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .foto-sub {
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-bottom: 14px;
+    }
+
+    .img-box {
+      background: #ffffff;
+      border-radius: 14px;
+      padding: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 230px;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .img-box img {
+      max-width: 100%;
+      max-height: 290px;
+      object-fit: contain;
+      display: block;
+    }
+
+    .contador-pill {
+      display: inline-block;
+      margin: 14px auto 0;
+      background: var(--card-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 6px 14px;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+
+    .center {
+      text-align: center;
+    }
+
+    .categoria-badge {
+      display: inline-block;
+      background: var(--badge);
+      color: #ffffff;
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      padding: 6px 12px;
+      border-radius: 8px;
+      margin-bottom: 12px;
+    }
+
+    h1.prod-titulo {
+      font-size: 1.55rem;
+      line-height: 1.25;
+      margin-bottom: 8px;
+    }
+
+    .prod-ref {
+      color: #cbd5e1;
+      font-size: 0.98rem;
+      margin-bottom: 10px;
+    }
+
+    .prod-precio {
+      color: var(--accent);
+      font-size: 1.25rem;
+      font-weight: 800;
+      margin-bottom: 18px;
+    }
+
+    .sec-titulo {
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin-bottom: 12px;
+      color: #e2e8f0;
+    }
+
+    .specs-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .spec-item {
+      background: var(--card-2);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 13px 14px;
+      font-size: 0.96rem;
+      line-height: 1.45;
+      color: #f1f5f9;
+    }
+
+    .estado-msg {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+      text-align: center;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <button class="btn-back" type="button" onclick="volverAtras()">← Volver</button>
+      <div class="source-tag" id="etiquetaArchivo">GitHub: cargando...</div>
+    </div>
+
+    <div id="contenido">
+      <div class="estado-msg">Cargando ficha del producto...</div>
+    </div>
+  </div>
+
+  <script>
+    const USUARIO = "johanjack9-max";
+    const REPO = "sonoelec";
+    const RAMA = "main";
+    const CARPETA_JSON = "pdf";
+
+    let fotosActuales = [];
+    let indiceFoto = 0;
+
+    function obtenerId() {
+      const params = new URLSearchParams(window.location.search);
+      return (params.get("id") || "").trim();
+    }
+
+    function volverAtras() {
+      if (window.history.length > 1) {
+        window.history.back();
+      } else {
+        window.location.href = "https://sites.google.com/view/sonoelec";
+      }
+    }
+
+    function corregirTextoVisual(texto) {
+      if (typeof texto !== "string") return "";
+      return texto.replace(/\bCONWCTORES\b/gi, "CONECTORES");
+    }
+
+    function extraerFotos(data) {
+      const lista = [];
+      const posiblesArrays = [data.fotos, data.imagenes, data.images, data.galeria];
+      for (const arr of posiblesArrays) {
+        if (Array.isArray(arr)) {
+          for (const item of arr) {
+            if (typeof item === "string" && item.trim()) {
+              lista.push(item.trim());
+            } else if (item && typeof item === "object") {
+              const url = item.url || item.src || item.imagen || item.foto;
+              if (typeof url === "string" && url.trim()) lista.push(url.trim());
+            }
+          }
+        }
+      }
+
+      const posiblesCampos = [data.foto, data.imagen, data.image, data.img, data.foto_url, data.imagen_url];
+      for (const campo of posiblesCampos) {
+        if (typeof campo === "string" && campo.trim() && !lista.includes(campo.trim())) {
+          lista.push(campo.trim());
+        }
+      }
+      return lista;
+    }
+
+    function extraerSpecs(data) {
+      if (Array.isArray(data.especificaciones) && data.especificaciones.length > 0) {
+        return data.especificaciones.map((s) => {
+          if (typeof s === "string") return corregirTextoVisual(s);
+          if (s && typeof s === "object") {
+            const k = s.nombre || s.titulo || s.label || s.clave || "";
+            const v = s.valor || s.detalle || s.descripcion || "";
+            return corregirTextoVisual(k && v ? ${k}: ${v} : (v || k || JSON.stringify(s)));
+          }
+          return String(s);
+        });
+      }
+
+      if (data.especificaciones && typeof data.especificaciones === "object") {
+        return Object.entries(data.especificaciones).map(([k, v]) =>
+          corregirTextoVisual(${k}: ${v})
+        );
+      }
+
+      if (Array.isArray(data.detalles) && data.detalles.length > 0) {
+        return data.detalles.map((d) => corregirTextoVisual(typeof d === "string" ? d : JSON.stringify(d)));
+      }
+
+      const camposClave = ["tipo", "conexion", "conexión", "uso", "voltaje", "corriente", "potencia", "pinout", "dimensiones", "descripcion", "descripción"];
+      const resultado = [];
+      for (const clave of camposClave) {
+        if (data[clave] !== undefined && data[clave] !== null && String(data[clave]).trim() !== "") {
+          const etiqueta = clave.charAt(0).toUpperCase() + clave.slice(1);
+          resultado.push(corregirTextoVisual(${etiqueta}: ${data[clave]}));
+        }
+      }
+      return resultado;
+    }
+
+    function cambiarFoto() {
+      if (fotosActuales.length <= 1) return;
+      indiceFoto = (indiceFoto + 1) % fotosActuales.length;
+      const imgEl = document.getElementById("fotoProducto");
+      const contEl = document.getElementById("contadorFoto");
+      if (imgEl) imgEl.src = fotosActuales[indiceFoto];
+      if (contEl) contEl.textContent = Foto ${indiceFoto + 1} de ${fotosActuales.length};
+    }
+
+    function renderFicha(data, nombreArchivo) {
+      document.getElementById("etiquetaArchivo").textContent = GitHub: ${nombreArchivo};
+
+      const categoria = corregirTextoVisual(
+        data.categoria || data.categoría || data.seccion || data.sección || "PRODUCTO"
+      );
+      const titulo = corregirTextoVisual(
+        data.titulo || data.nombre || data.producto || nombreArchivo.replace(".json", "")
+      );
+      const ref = corregirTextoVisual(
+        data.ref || data.referencia || data.modelo || data.codigo || ""
+      );
+      const precioRaw = data.precio !== undefined && data.precio !== null && String(data.precio).trim() !== ""
+        ? String(data.precio).trim()
+        : "Consultar";
+      const precioTexto = /^precio\s*:/i.test(precioRaw)
+        ? corregirTextoVisual(precioRaw)
+        : Precio: ${corregirTextoVisual(precioRaw)};
+
+      fotosActuales = extraerFotos(data);
+      indiceFoto = 0;
+      const specs = extraerSpecs(data);
+
+      const fotoHtml = fotosActuales.length > 0
+        ? `
+          <div class="panel">
+            <div class="foto-titulo">Foto del producto</div>
+            <div class="foto-sub">${fotosActuales.length > 1 ? "Toca la foto para cambiar" : "Imagen de referencia"}</div>
+            <div class="img-box" onclick="cambiarFoto()">
+              <img id="fotoProducto" src="${fotosActuales[0]}" alt="${titulo}" />
+            </div>
+            <div class="center">
+              <span class="contador-pill" id="contadorFoto">Foto 1 de ${fotosActuales.length}</span>
+            </div>
+          </div>
+        `
+        : "";
+
+      const specsHtml = specs.length > 0
+        ? `
+          <div class="sec-titulo">Especificaciones y detalles</div>
+          <div class="specs-list">
+            ${specs.map((item) => <div class="spec-item">${item}</div>).join("")}
+          </div>
+        `
+        : "";
+
+      document.getElementById("contenido").innerHTML = `
+        ${fotoHtml}
+        <div class="panel">
+          <div class="categoria-badge">${categoria}</div>
+          <h1 class="prod-titulo">${titulo}</h1>
+          ${ref ? <div class="prod-ref">${ref}</div> : ""}
+          <div class="prod-precio">${precioTexto}</div>
+          ${specsHtml}
+        </div>
+      `;
+    }
+
+    async function iniciar() {
+      const id = obtenerId();
+      if (!id) {
+        document.getElementById("etiquetaArchivo").textContent = "GitHub: sin ID";
+        document.getElementById("contenido").innerHTML =
+          <div class="estado-msg">Falta el parámetro <strong>?id=</strong> en la dirección.</div>;
+        return;
+      }
+
+      const slugLimpio = id.replace(/\.json$/i, "").trim();
+      const nombreArchivo = ${slugLimpio}.json;
+      const urlRaw = https://raw.githubusercontent.com/${USUARIO}/${REPO}/${RAMA}/${CARPETA_JSON}/${nombreArchivo};
+
+      document.getElementById("etiquetaArchivo").textContent = GitHub: ${nombreArchivo};
+
+      try {
+        const res = await fetch(${urlRaw}?t=${Date.now()});
+        if (!res.ok) throw new Error(HTTP ${res.status});
+        const data = await res.json();
+        renderFicha(data, nombreArchivo);
+      } catch (err) {
+        document.getElementById("contenido").innerHTML =
+          <div class="estado-msg">No se pudo cargar la ficha <strong>${nombreArchivo}</strong> desde GitHub.</div>;
+      }
+    }
+
+    iniciar();
+  </script>
+</body>
+</html>
