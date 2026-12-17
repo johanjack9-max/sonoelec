@@ -1,0 +1,21 @@
+{
+  "id": "conector-usb-tipo-a-hembra",
+  "categoria": "Conectores USB para placas",
+  "nombre": "Conectores  USB Tipo A Hembra",
+  "ref": "Puerto estándar de 4 pines para placas",
+  "precio": "Consultar",
+  "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/9ea0067d882c5d7eac467f62b810b02b5d361e3d/img/usb-tipo-a-uno.png",
+  "fotos": [
+    "https://raw.githubusercontent.com/johanjack9-max/sonoelec/9ea0067d882c5d7eac467f62b810b02b5d361e3d/img/usb-tipo-a-uno.png",
+    "https://raw.githubusercontent.com/johanjack9-max/sonoelec/0ba437b729520ecd9cc780b48d92574e313e7d92/img/usb-tip-a-dos.png",
+    "https://raw.githubusercontent.com/johanjack9-max/sonoelec/a343b716f53932b616be84d3a907abb475d8a18b/img/usb-tipo-a-tres.png"
+  ],
+  "especificaciones": [
+    "Tipo: Conector USB Tipo A hembra",
+    "Conexión: 4 pines estándar para montaje en placa (PCB)",
+    "Función: Alimentación 5V DC y transmisión de datos USB",
+    "Aplicación: Proyectos electrónicos, módulos de audio, periféricos y reparación",
+    "Envíos: Todo el Ecuador"
+  ],
+  "pdf_url": ""
+}
