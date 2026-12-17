@@ -208,19 +208,29 @@
   "refBienvenida": "Ref: Variedad en electrónica - Envíos a todo el Ecuador",
   "urlDescarga": "https://sites.google.com/view/sonoelec",
   "bannerOverlay": {
-    "texto": "",
+    "texto": "Electrónica y Componentes",
     "imagen": "",
     "visible": true,
-    "carrusel": [],
+    "carrusel": [
+      "https://raw.githubusercontent.com/johanjack9-max/sonoelec/1c7f3aa3710e8f02cf1bcefebdd49925009997a8/img/principal-fondo-1.jpg",
+      "https://raw.githubusercontent.com/johanjack9-max/sonoelec/0f591262c2c7d6755ab47b0602fd34fdffcf422d/img/principal-fondo-2.jpg",
+      "https://raw.githubusercontent.com/johanjack9-max/sonoelec/03adf14ec1498c798d5afb5802a561296bce0cdd/img/principal-fondo-3.jpg",
+      "https://raw.githubusercontent.com/johanjack9-max/sonoelec/b38f8262b8c0d7703dad9969ceefa782bbb59525/img/principal-fondo-4.jpg"
+    ],
     "modoCarrusel": "auto",
     "intervaloCarrusel": 3500
   },
   "bannersSeccion": {
     "Página principal": {
-      "texto": "",
+      "texto": "Electrónica y Componentes",
       "imagen": "",
       "visible": true,
-      "carrusel": [],
+      "carrusel": [
+        "https://raw.githubusercontent.com/johanjack9-max/sonoelec/1c7f3aa3710e8f02cf1bcefebdd49925009997a8/img/principal-fondo-1.jpg",
+        "https://raw.githubusercontent.com/johanjack9-max/sonoelec/0f591262c2c7d6755ab47b0602fd34fdffcf422d/img/principal-fondo-2.jpg",
+        "https://raw.githubusercontent.com/johanjack9-max/sonoelec/03adf14ec1498c798d5afb5802a561296bce0cdd/img/principal-fondo-3.jpg",
+        "https://raw.githubusercontent.com/johanjack9-max/sonoelec/b38f8262b8c0d7703dad9969ceefa782bbb59525/img/principal-fondo-4.jpg"
+      ],
       "modoCarrusel": "auto",
       "intervaloCarrusel": 3500
     },
