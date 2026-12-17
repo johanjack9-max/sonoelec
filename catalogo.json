@@ -238,8 +238,8 @@
       "intervaloCarrusel": 3500
     },
     "Conectores USB para placas": {
-      "texto": "",
-      "imagen": "",
+      "texto": "Conectores USB para placas",
+      "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/97b05ea2ff98836e454a0f99c01330f1f95d7040/img/conectores%20usb.png",
       "visible": true,
       "carrusel": [],
       "modoCarrusel": "auto",
