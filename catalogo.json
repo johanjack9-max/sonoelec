@@ -208,8 +208,8 @@
   "refBienvenida": "Ref: Variedad en electrónica - Envíos a todo el Ecuador",
   "urlDescarga": "https://sites.google.com/view/sonoelec",
   "bannerOverlay": {
-    "texto": "Módulos amplificados mp3",
-    "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/7beec5b5199e79825b88acdbe68d169803277ab4/img/modulo-mp3-fondoo.png",
+    "texto": "",
+    "imagen": "",
     "visible": true,
     "carrusel": [],
     "modoCarrusel": "auto",
@@ -217,8 +217,8 @@
   },
   "bannersSeccion": {
     "Página principal": {
-      "texto": "Módulos amplificados mp3",
-      "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/7beec5b5199e79825b88acdbe68d169803277ab4/img/modulo-mp3-fondoo.png",
+      "texto": "",
+      "imagen": "",
       "visible": true,
       "carrusel": [],
       "modoCarrusel": "auto",
