@@ -183,6 +183,14 @@
       padding: 18px;
       text-align: center;
       color: var(--muted);
+      line-height: 1.5;
+    }
+
+    .estado-detalle {
+      margin-top: 8px;
+      font-size: 0.85rem;
+      color: #f87171;
+      word-break: break-all;
     }
   </style>
 </head>
@@ -201,8 +209,8 @@
   <script>
     const USUARIO = "johanjack9-max";
     const REPO = "sonoelec";
-    const RAMA = "main";
     const CARPETA_JSON = "pdf";
+    const BASE_PAGES = https://${USUARIO}.github.io/${REPO};
 
     let fotosActuales = [];
     let indiceFoto = 0;
@@ -225,6 +233,14 @@
       return texto.replace(/\bCONWCTORES\b/gi, "CONECTORES");
     }
 
+    function normalizarUrlImagen(url) {
+      const limpio = String(url || "").trim();
+      if (!limpio) return "";
+      if (/^(https?:\/\/|data:|blob:)/i.test(limpio)) return limpio;
+      const sinBarraInicial = limpio.replace(/^\/+/, "");
+      return ${BASE_PAGES}/${sinBarraInicial};
+    }
+
     function extraerFotos(data) {
       const lista = [];
       const posiblesArrays = [data.fotos, data.imagenes, data.images, data.galeria];
@@ -232,10 +248,10 @@
         if (Array.isArray(arr)) {
           for (const item of arr) {
             if (typeof item === "string" && item.trim()) {
-              lista.push(item.trim());
+              lista.push(normalizarUrlImagen(item));
             } else if (item && typeof item === "object") {
               const url = item.url || item.src || item.imagen || item.foto;
-              if (typeof url === "string" && url.trim()) lista.push(url.trim());
+              if (typeof url === "string" && url.trim()) lista.push(normalizarUrlImagen(url));
             }
           }
         }
@@ -243,8 +259,9 @@
 
       const posiblesCampos = [data.foto, data.imagen, data.image, data.img, data.foto_url, data.imagen_url];
       for (const campo of posiblesCampos) {
-        if (typeof campo === "string" && campo.trim() && !lista.includes(campo.trim())) {
-          lista.push(campo.trim());
+        if (typeof campo === "string" && campo.trim()) {
+          const urlNorm = normalizarUrlImagen(campo);
+          if (!lista.includes(urlNorm)) lista.push(urlNorm);
         }
       }
       return lista;
@@ -300,7 +317,7 @@
         data.categoria || data.categoría || data.seccion || data.sección || "PRODUCTO"
       );
       const titulo = corregirTextoVisual(
-        data.titulo || data.nombre || data.producto || nombreArchivo.replace(".json", "")
+        data.titulo || data.nombre || data.producto || nombreArchivo.replace(/\.json$/i, "")
       );
       const ref = corregirTextoVisual(
         data.ref || data.referencia || data.modelo || data.codigo || ""
@@ -363,19 +380,35 @@
 
       const slugLimpio = id.replace(/\.json$/i, "").trim();
       const nombreArchivo = ${slugLimpio}.json;
-      const urlRaw = https://raw.githubusercontent.com/${USUARIO}/${REPO}/${RAMA}/${CARPETA_JSON}/${nombreArchivo};
+      const rutasCandidatas = [
+        ./${CARPETA_JSON}/${encodeURIComponent(nombreArchivo)}?t=${Date.now()},
+        https://raw.githubusercontent.com/${USUARIO}/${REPO}/main/${CARPETA_JSON}/${encodeURIComponent(nombreArchivo)}?t=${Date.now()},
+        https://raw.githubusercontent.com/${USUARIO}/${REPO}/master/${CARPETA_JSON}/${encodeURIComponent(nombreArchivo)}?t=${Date.now()}
+      ];
 
       document.getElementById("etiquetaArchivo").textContent = GitHub: ${nombreArchivo};
 
-      try {
-        const res = await fetch(${urlRaw}?t=${Date.now()});
-        if (!res.ok) throw new Error(HTTP ${res.status});
-        const data = await res.json();
-        renderFicha(data, nombreArchivo);
-      } catch (err) {
-        document.getElementById("contenido").innerHTML =
-          <div class="estado-msg">No se pudo cargar la ficha <strong>${nombreArchivo}</strong> desde GitHub.</div>;
+      let ultimoError = "";
+      for (const ruta of rutasCandidatas) {
+        try {
+          const res = await fetch(ruta, { cache: "no-store" });
+          if (res.ok) {
+            const data = await res.json();
+            renderFicha(data, nombreArchivo);
+            return;
+          }
+          ultimoError = HTTP ${res.status} en ${ruta.split("?")[0]};
+        } catch (err) {
+          ultimoError = ${err.message || err} en ${ruta.split("?")[0]};
+        }
       }
+
+      document.getElementById("contenido").innerHTML = `
+        <div class="estado-msg">
+          No se pudo cargar la ficha <strong>${nombreArchivo}</strong> desde GitHub.
+          <div class="estado-detalle">${ultimoError}</div>
+        </div>
+      `;
     }
 
     iniciar();
