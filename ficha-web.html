@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -196,17 +197,6 @@
       font-weight: bold;
       display: inline-block;
     }
-
-    .estado-error {
-      margin-top: 12px;
-      background: rgba(120, 12, 33, 0.25);
-      border: 1px solid var(--vino);
-      color: #fecdd3;
-      padding: 10px 12px;
-      border-radius: 8px;
-      font-size: 13px;
-      word-break: break-word;
-    }
   </style>
 </head>
 <body>
@@ -228,16 +218,16 @@
       </div>
 
       <div class="info-producto">
-        <div class="categoria-tag" id="tagCategoria"></div>
-        <h1 class="nombre-prod" id="tituloProd">Cargando ficha...</h1>
-        <div class="ref-prod" id="refProd"></div>
-        <div class="precio-prod" id="precioProd"></div>
+        <div class="categoria-tag"></div>
+        <h1 class="nombre-prod">Cargando ficha...</h1>
+        <div class="ref-prod"></div>
+        <div class="precio-prod"></div>
 
         <div class="subtitulo-specs">Especificaciones y detalles</div>
-        <ul class="lista-specs" id="listaSpecs"></ul>
+        <ul class="lista-specs"></ul>
       </div>
 
-      <div class="acciones" id="accionesFicha">
+      <div class="acciones">
         <a
           id="btnWhatsApp"
           class="btn-wa"
@@ -250,249 +240,225 @@
   </div>
 
   <script>
-    const USUARIO = "johanjack9-max";
-    const REPO = "sonoelec";
-    const CARPETA_JSON = "pdf";
-    const BASE_PAGES = https://${USUARIO}.github.io/${REPO};
-    const WHATSAPP_NUM = "593979917676";
+    const RUTAS_JSON_GITHUB = [
+      "https://raw.githubusercontent.com/johanjack9-max/sonoelec/main/pdf/",
+      "https://raw.githubusercontent.com/johanjack9-max/sonoelec/main/",
+      "https://raw.githubusercontent.com/johanjack9-max/sonoelec/main/datasheets/"
+    ];
 
-    let fotos = [];
-    let indice = 0;
+    const BASE_RAW_REPO = "https://raw.githubusercontent.com/johanjack9-max/sonoelec/main/";
 
-    function normalizarTexto(val) {
-      return String(val || "")
+    const MAPA_FICHA_JSON = {
+      "modulo-no-amplificado-mp3-usb-bluetooth-5-0": "modulo-mp3-bluetooth-fm-7v-12v.json",
+      "modulo-reproductor-mp3-bluetooth-5-0-usb-tf": "modulo-mp3-bluetooth-fm-7v-12v.json",
+      "modulo-reproductor-mp3-bluetooth-5-0-usb-tf-no-amplificado": "modulo-mp3-bluetooth-fm-7v-12v.json",
+      "modulo-reproductor-mp3-bluetooth-fm-usb-tf-mic": "modulo-no-amplificado-mp3-usb-bluetooth-5-0.json",
+      "modulo-reproductor-mp3-bluetooth-fm-usb-tf-mic-no-amplificado": "modulo-no-amplificado-mp3-usb-bluetooth-5-0.json",
+      "modulo-mp3-bluetooth-fm-7v-12v": "modulo-mp3-bluetooth-fm-7v-12v.json"
+    };
+
+    function normId(s) {
+      return String(s || "")
+        .toLowerCase()
         .normalize("NFD")
         .replace(/[\u0300-\u036f]/g, "")
-        .toLowerCase()
-        .trim();
-    }
-
-    function normalizarSlug(val) {
-      return normalizarTexto(val)
-        .replace(/\.json$/i, "")
         .replace(/[^a-z0-9]+/g, "-")
-        .replace(/^-+|-+$/g, "");
+        .replace(/^-|-$/g, "");
     }
 
-    function obtenerParametroConsulta() {
-      const params = new URLSearchParams(window.location.search);
-      const raw = (
-        params.get("id") ||
-        params.get("ref") ||
-        params.get("slug") ||
-        params.get("codigo") ||
-        ""
-      ).trim();
-      return raw.replace(/\.json$/i, "");
+    function resolverUrlImagen(url) {
+      const limpia = String(url || "").trim();
+      if (!limpia) return "";
+      if (/^(https?:\/\/|data:|blob:)/i.test(limpia)) return limpia;
+      return BASE_RAW_REPO + limpia.replace(/^(\.\/|\/)+/, "");
     }
 
-    function normalizarUrl(url) {
-      const limpio = String(url || "").trim();
-      if (!limpio) return "";
-      if (/^(https?:\/\/|data:|blob:)/i.test(limpio)) return limpio;
-      return ${BASE_PAGES}/${limpio.replace(/^\/+/, "")};
-    }
+    function pintarFicha(data, idFallback, fuenteTexto) {
+      const elEstado = document.getElementById("estadoFuente");
+      const elNombre = document.querySelector(".nombre-prod");
+      const elCategoria = document.querySelector(".categoria-tag");
+      const elRef = document.querySelector(".ref-prod");
+      const elPrecio = document.querySelector(".precio-prod");
+      const elSpecs = document.querySelector(".lista-specs");
+      const elImg = document.getElementById("imgProducto");
+      const elCajaFoto = document.getElementById("cajaFoto");
+      const elContador = document.getElementById("contadorFotos");
+      const elBtnWa = document.getElementById("btnWhatsApp");
 
-    function extraerObjetoFicha(raw, slugBuscado) {
-      if (!raw) return null;
-      if (Array.isArray(raw)) {
-        const objetivo = normalizarSlug(slugBuscado);
-        const match = raw.find((item) => {
-          if (!item || typeof item !== "object") return false;
-          const candidatos = [item.id, item.slug, item.ref, item.referencia, item.codigo, item.nombre, item.titulo];
-          return candidatos.some((c) => normalizarSlug(c) === objetivo);
-        });
-        return match || raw[0] || null;
+      const item = data || {};
+      const titulo = item.nombre || idFallback || "Sin nombre";
+
+      if (elEstado) elEstado.textContent = fuenteTexto || "";
+      if (elCategoria) elCategoria.textContent = item.categoria || "";
+      if (elNombre) elNombre.textContent = titulo;
+      if (elRef) elRef.textContent = item.ref ? "Ref: " + item.ref : "";
+      if (elPrecio) {
+        elPrecio.textContent = item.precio ? "Precio: " + item.precio : "";
       }
-      if (typeof raw === "object") {
-        if (raw.producto && typeof raw.producto === "object" && !Array.isArray(raw.producto)) {
-          return { ...raw, ...raw.producto };
+
+      if (elBtnWa) {
+        const textoConsulta = item.ref
+          ? ${titulo} (Ref: ${item.ref})
+          : titulo;
+        const msg = encodeURIComponent("Hola Sonoelec, quiero consultar por: " + textoConsulta);
+        elBtnWa.href = "https://wa.me/593979917676?text=" + msg;
+      }
+
+      const rawGaleria = Array.isArray(item.fotos) && item.fotos.length > 0
+        ? item.fotos
+        : (item.imagen ? [item.imagen] : []);
+      const galeria = rawGaleria.map(resolverUrlImagen).filter(Boolean);
+
+      let idx = 0;
+
+      function renderFoto() {
+        if (!elImg) return;
+        if (galeria.length > 0) {
+          elImg.src = galeria[idx];
+          elImg.alt = titulo;
+          elImg.style.display = "";
+          if (elContador) {
+            elContador.textContent = "Foto " + (idx + 1) + " de " + galeria.length;
+          }
+        } else {
+          elImg.removeAttribute("src");
+          elImg.alt = "";
+          elImg.style.display = "none";
+          if (elContador) elContador.textContent = "";
         }
-        if (raw.ficha && typeof raw.ficha === "object" && !Array.isArray(raw.ficha)) {
-          return { ...raw, ...raw.ficha };
+      }
+
+      renderFoto();
+
+      if (elCajaFoto) {
+        elCajaFoto.onclick = galeria.length > 1
+          ? function () {
+              idx = (idx + 1) % galeria.length;
+              renderFoto();
+            }
+          : null;
+      }
+
+      if (elSpecs) {
+        elSpecs.innerHTML = "";
+        if (Array.isArray(item.especificaciones) && item.especificaciones.length > 0) {
+          item.especificaciones.forEach((txt) => {
+            const li = document.createElement("li");
+            li.textContent = txt;
+            elSpecs.appendChild(li);
+          });
         }
-        return raw;
+      }
+    }
+
+    async function fetchJsonSeguro(url) {
+      try {
+        const res = await fetch(url, { cache: "no-store" });
+        if (!res.ok) return null;
+        return await res.json();
+      } catch (_) {
+        return null;
+      }
+    }
+
+    async function buscarJsonDirecto(id) {
+      const bust = "?v=" + Date.now();
+      const targetNorm = normId(id);
+      const mapeado = MAPA_FICHA_JSON[targetNorm];
+      const variantes = Array.from(new Set([
+        mapeado ? mapeado.replace(/\.json$/i, "") : "",
+        id,
+        targetNorm
+      ].filter(Boolean)));
+
+      for (const clave of variantes) {
+        for (const base of RUTAS_JSON_GITHUB) {
+          const url = base.replace(/\/?$/, "/") + encodeURIComponent(clave) + ".json" + bust;
+          const json = await fetchJsonSeguro(url);
+          if (json) {
+            return { data: json, archivo: clave + ".json" };
+          }
+        }
       }
       return null;
     }
 
-    function extraerFotos(data) {
-      const lista = [];
-      const arrays = [data.fotos, data.imagenes, data.images, data.galeria];
-      for (const arr of arrays) {
-        if (Array.isArray(arr)) {
-          for (const item of arr) {
-            if (typeof item === "string" && item.trim()) {
-              const u = normalizarUrl(item);
-              if (!lista.includes(u)) lista.push(u);
-            } else if (item && typeof item === "object") {
-              const u = normalizarUrl(item.url || item.src || item.imagen || item.foto || "");
-              if (u && !lista.includes(u)) lista.push(u);
+    async function buscarEnCatalogo(id) {
+      const targetNorm = normId(id);
+      const bust = "?v=" + Date.now();
+      const cat = await fetchJsonSeguro(
+        BASE_RAW_REPO + "catalogo.json" + bust
+      );
+      if (!cat) return null;
+
+      const secs = Array.isArray(cat.secciones) ? cat.secciones : [];
+      for (const s of secs) {
+        const lista = Array.isArray(s.productos)
+          ? s.productos
+          : (Array.isArray(s.items) ? s.items : []);
+
+        for (const prod of lista) {
+          const idProdNorm = normId(prod.id || "");
+          const nomProdNorm = normId(prod.nombre || "");
+          const refProdNorm = normId(prod.ref || prod.referencia || "");
+          if (
+            (idProdNorm && idProdNorm === targetNorm) ||
+            (nomProdNorm && nomProdNorm === targetNorm) ||
+            (refProdNorm && refProdNorm === targetNorm)
+          ) {
+            if (prod.json_url || prod.ficha_url) {
+              const urlExtra = resolverUrlImagen(prod.json_url || prod.ficha_url);
+              const detalle = await fetchJsonSeguro(
+                urlExtra + (urlExtra.includes("?") ? "&" : "?") + "v=" + Date.now()
+              );
+              if (detalle) {
+                return { data: detalle, fuente: prod.categoria || s.nombre || "GitHub" };
+              }
             }
+            return { data: prod, fuente: prod.categoria || s.nombre || "Catálogo" };
           }
         }
       }
-      const campos = [data.foto, data.imagen, data.image, data.img, data.foto_url, data.imagen_url];
-      for (const c of campos) {
-        if (typeof c === "string" && c.trim()) {
-          const u = normalizarUrl(c);
-          if (!lista.includes(u)) lista.push(u);
-        }
-      }
-      return lista;
+      return null;
     }
 
-    function extraerSpecs(data) {
-      if (Array.isArray(data.especificaciones) && data.especificaciones.length > 0) {
-        return data.especificaciones.map((s) => {
-          if (typeof s === "string") return s;
-          if (s && typeof s === "object") {
-            const k = s.nombre || s.titulo || s.label || s.clave || "";
-            const v = s.valor || s.detalle || s.descripcion || "";
-            return k && v ? ${k}: ${v} : (v || k || JSON.stringify(s));
-          }
-          return String(s);
-        });
-      }
-      if (data.especificaciones && typeof data.especificaciones === "object") {
-        return Object.entries(data.especificaciones).map(([k, v]) => ${k}: ${v});
-      }
-      if (Array.isArray(data.detalles) && data.detalles.length > 0) {
-        return data.detalles.map((d) => (typeof d === "string" ? d : JSON.stringify(d)));
-      }
-      const claves = ["tipo", "conexion", "conexión", "uso", "voltaje", "corriente", "potencia", "pinout", "dimensiones", "descripcion", "descripción"];
-      const out = [];
-      for (const k of claves) {
-        if (data[k] !== undefined && data[k] !== null && String(data[k]).trim() !== "") {
-          out.push(${k.charAt(0).toUpperCase() + k.slice(1)}: ${data[k]});
-        }
-      }
-      return out;
-    }
+    (async function iniciarFicha() {
+      const params = new URLSearchParams(window.location.search);
+      let id = (params.get("id") || params.get("ref") || "").trim();
 
-    function actualizarFoto() {
-      const imgEl = document.getElementById("imgProducto");
-      const contEl = document.getElementById("contadorFotos");
-      const ayudaEl = document.querySelector(".ayuda-foto");
-      if (!imgEl || !contEl) return;
+      const elEstado = document.getElementById("estadoFuente");
+      const elNombre = document.querySelector(".nombre-prod");
+      const elRef = document.querySelector(".ref-prod");
 
-      if (fotos.length === 0) {
-        imgEl.removeAttribute("src");
-        imgEl.alt = "Sin imagen";
-        contEl.textContent = "Sin fotos";
-        if (ayudaEl) ayudaEl.textContent = "Sin imagen disponible";
+      if (!id) {
+        if (elEstado) elEstado.textContent = "Sin ID";
+        if (elNombre) elNombre.textContent = "Falta el parámetro ?id= en la URL";
         return;
       }
 
-      imgEl.src = fotos[indice];
-      contEl.textContent = Foto ${indice + 1} de ${fotos.length};
-      if (ayudaEl) {
-        ayudaEl.textContent = fotos.length > 1 ? "Toca la foto para cambiar" : "Imagen de referencia";
-      }
-    }
-
-    document.getElementById("cajaFoto").addEventListener("click", () => {
-      if (fotos.length > 1) {
-        indice = (indice + 1) % fotos.length;
-        actualizarFoto();
-      }
-    });
-
-    function mostrarFicha(rawData, archivoUsado) {
-      const data = extraerObjetoFicha(rawData, obtenerParametroConsulta());
-      if (!data) {
-        mostrarError("El archivo JSON no contiene datos de ficha válidos.", archivoUsado);
+      if (/^ref\s*:/i.test(id)) {
+        if (elEstado) elEstado.textContent = "ID inválido";
+        if (elNombre) elNombre.textContent = "Error: llegó Ref en vez del ID del JSON";
+        if (elRef) elRef.textContent = id;
         return;
       }
 
-      document.getElementById("estadoFuente").textContent = GitHub: ${archivoUsado};
+      id = id.replace(/\.json$/i, "");
 
-      const categoria = data.categoria || data.categoría || data.seccion || data.sección || "PRODUCTO";
-      const titulo = data.titulo || data.nombre || data.producto || archivoUsado.replace(/\.json$/i, "");
-      const ref = data.ref || data.referencia || data.modelo || data.codigo || "";
-      const precioVal = data.precio !== undefined && data.precio !== null && String(data.precio).trim() !== ""
-        ? String(data.precio).trim()
-        : "Consultar";
-
-      document.getElementById("tagCategoria").textContent = categoria;
-      document.getElementById("tituloProd").textContent = titulo;
-      document.title = ${titulo} — SONOELEC;
-
-      const refEl = document.getElementById("refProd");
-      refEl.textContent = ref ? Referencia: ${ref} : "";
-      refEl.style.display = ref ? "block" : "none";
-
-      const precioEl = document.getElementById("precioProd");
-      precioEl.textContent = /^precio\s*:/i.test(precioVal) ? precioVal : Precio: ${precioVal};
-
-      fotos = extraerFotos(data);
-      indice = 0;
-      actualizarFoto();
-
-      const listaEl = document.getElementById("listaSpecs");
-      const specs = extraerSpecs(data);
-      listaEl.innerHTML = specs.length > 0
-        ? specs.map((item) => <li>${item}</li>).join("")
-        : "<li>Sin especificaciones registradas.</li>";
-
-      const msgWa = Hola Sonoelec, quiero consultar por: ${titulo}${ref ? ` (Ref: ${ref}) : ""}`;
-      document.getElementById("btnWhatsApp").href =
-        https://wa.me/${WHATSAPP_NUM}?text=${encodeURIComponent(msgWa)};
-    }
-
-    function mostrarError(detalle, archivo) {
-      document.getElementById("estadoFuente").textContent = archivo ? Error: ${archivo} : "Sin datos";
-      document.getElementById("tituloProd").textContent = "No se pudo cargar la ficha";
-      const info = document.querySelector(".info-producto");
-      let errBox = document.getElementById("cajaErrorFicha");
-      if (!errBox) {
-        errBox = document.createElement("div");
-        errBox.id = "cajaErrorFicha";
-        errBox.className = "estado-error";
-        info.appendChild(errBox);
-      }
-      errBox.textContent = detalle;
-    }
-
-    async function cargarFicha() {
-      const param = obtenerParametroConsulta();
-      if (!param) {
-        mostrarError("Falta el parámetro ?id= o ?ref= en la dirección.", "");
+      const directo = await buscarJsonDirecto(id);
+      if (directo && directo.data) {
+        pintarFicha(directo.data, id, "GitHub: " + directo.archivo);
         return;
       }
 
-      const slug = normalizarSlug(param);
-      const candidatosArchivo = Array.from(new Set([
-        ${param}.json,
-        ${slug}.json
-      ])).filter((n) => n !== ".json");
-
-      const stamp = Date.now();
-      const urls = [];
-      for (const nombre of candidatosArchivo) {
-        urls.push({ nombre, url: ./${CARPETA_JSON}/${encodeURIComponent(nombre)}?t=${stamp} });
-        urls.push({ nombre, url: https://raw.githubusercontent.com/${USUARIO}/${REPO}/main/${CARPETA_JSON}/${encodeURIComponent(nombre)}?t=${stamp} });
+      const enCatalogo = await buscarEnCatalogo(id);
+      if (enCatalogo && enCatalogo.data) {
+        pintarFicha(enCatalogo.data, id, enCatalogo.fuente);
+        return;
       }
 
-      let ultimoFallo = "";
-      for (const item of urls) {
-        try {
-          const res = await fetch(item.url, { cache: "no-store" });
-          if (res.ok) {
-            const json = await res.json();
-            mostrarFicha(json, item.nombre);
-            return;
-          }
-          ultimoFallo = HTTP ${res.status} al leer ${item.nombre};
-        } catch (e) {
-          ultimoFallo = ${e.message || e} al leer ${item.nombre};
-        }
-      }
-
-      mostrarError(No se encontró la ficha (${ultimoFallo})., candidatosArchivo[0] || ${slug}.json);
-    }
-
-    cargarFicha();
+      pintarFicha({ nombre: id }, id, "Sin ficha JSON en GitHub");
+    })();
   </script>
 </body>
 </html>
