@@ -1,221 +1,251 @@
-
 <!DOCTYPE html>
 <html lang="es">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Ficha del producto — Sonoelec</title>
+  <title>SONOELEC — Ficha del producto</title>
   <style>
     :root {
-      --bg: #0f172a;
-      --card: #182234;
-      --card-2: #1e293b;
-      --text: #f8fafc;
-      --muted: #94a3b8;
-      --accent: #22c55e;
-      --badge: #b91c1c;
-      --border: rgba(148, 163, 184, 0.18);
+      --vino: #780c21;
+      --vino-oscuro: #580818;
+      --fondo: #0f172a;
+      --tarjeta: #1e293b;
+      --texto: #f8fafc;
+      --suave: #cbd5e1;
+      --borde: #334155;
+      --verde: #198754;
     }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: Arial, sans-serif; }
     body {
-      background: var(--bg);
-      color: var(--text);
-      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      padding: 16px 14px 85px;
+      background: var(--fondo);
+      color: var(--texto);
+      padding: 14px 12px 60px;
     }
 
-    .wrap {
-      max-width: 520px;
+    .contenedor {
+      max-width: 780px;
       margin: 0 auto;
     }
 
-    .topbar {
+    .barra-superior {
       display: flex;
       align-items: center;
       justify-content: space-between;
+      margin-bottom: 12px;
       gap: 10px;
-      margin-bottom: 16px;
-      flex-wrap: wrap;
     }
 
-    .btn-back {
-      background: var(--card-2);
-      color: var(--text);
-      border: 1px solid var(--border);
-      border-radius: 999px;
-      padding: 9px 15px;
-      font-size: 0.95rem;
-      font-weight: 600;
+    .btn-volver {
+      background: var(--tarjeta);
+      color: var(--texto);
+      border: 1px solid var(--borde);
+      padding: 8px 14px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: bold;
       cursor: pointer;
     }
 
-    .btn-back:hover {
-      background: #273549;
+    .btn-volver:hover {
+      background: #334155;
     }
 
-    .source-tag {
-      font-size: 0.85rem;
-      color: var(--muted);
-      word-break: break-all;
+    .ficha {
+      background: var(--tarjeta);
+      border: 1px solid var(--borde);
+      border-radius: 14px;
+      padding: 16px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.25);
     }
 
-    .panel {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 18px;
-      padding: 18px 16px;
-      margin-bottom: 18px;
-    }
-
-    .foto-titulo {
+    .encabezado-foto {
       text-align: center;
-      font-size: 1.05rem;
-      font-weight: 700;
-      margin-bottom: 4px;
-    }
-
-    .foto-sub {
-      text-align: center;
-      font-size: 0.85rem;
-      color: var(--muted);
       margin-bottom: 14px;
     }
 
-    .img-box {
-      background: #ffffff;
-      border-radius: 14px;
-      padding: 12px;
+    .titulo-foto {
+      font-size: 15px;
+      font-weight: bold;
+      margin-bottom: 4px;
+    }
+
+    .ayuda-foto {
+      font-size: 12px;
+      color: var(--suave);
+      margin-bottom: 10px;
+    }
+
+    .caja-imagen {
+      background: #0b1120;
+      border: 1px solid var(--borde);
+      border-radius: 12px;
+      padding: 10px;
       display: flex;
+      flex-direction: column;
       align-items: center;
       justify-content: center;
-      min-height: 230px;
       cursor: pointer;
       user-select: none;
     }
 
-    .img-box img {
+    .caja-imagen img {
       max-width: 100%;
-      max-height: 290px;
+      max-height: 360px;
       object-fit: contain;
+      border-radius: 8px;
       display: block;
     }
 
-    .contador-pill {
-      display: inline-block;
-      margin: 14px auto 0;
-      background: var(--card-2);
-      color: var(--text);
-      border: 1px solid var(--border);
+    .contador-fotos {
+      margin-top: 8px;
+      font-size: 12px;
+      color: var(--suave);
+      background: rgba(15, 23, 42, 0.85);
+      padding: 4px 10px;
       border-radius: 999px;
-      padding: 6px 14px;
-      font-size: 0.85rem;
-      font-weight: 600;
+      border: 1px solid var(--borde);
     }
 
-    .center {
-      text-align: center;
+    .info-producto {
+      margin-top: 14px;
     }
 
-    .categoria-badge {
+    .categoria-tag {
       display: inline-block;
-      background: var(--badge);
-      color: #ffffff;
-      font-size: 0.78rem;
-      font-weight: 800;
-      letter-spacing: 0.04em;
-      text-transform: uppercase;
-      padding: 6px 12px;
-      border-radius: 8px;
-      margin-bottom: 12px;
-    }
-
-    h1.prod-titulo {
-      font-size: 1.55rem;
-      line-height: 1.25;
+      background: var(--vino);
+      color: #fff;
+      font-size: 12px;
+      font-weight: bold;
+      padding: 4px 10px;
+      border-radius: 6px;
       margin-bottom: 8px;
     }
 
-    .prod-ref {
-      color: #cbd5e1;
-      font-size: 0.98rem;
+    .nombre-prod {
+      font-size: 20px;
+      font-weight: bold;
+      margin-bottom: 6px;
+      line-height: 1.3;
+    }
+
+    .ref-prod {
+      font-size: 13px;
+      color: var(--suave);
       margin-bottom: 10px;
     }
 
-    .prod-precio {
-      color: var(--accent);
-      font-size: 1.25rem;
-      font-weight: 800;
-      margin-bottom: 18px;
+    .precio-prod {
+      font-size: 16px;
+      font-weight: bold;
+      color: #4ade80;
+      margin-bottom: 14px;
     }
 
-    .sec-titulo {
-      font-size: 1.05rem;
-      font-weight: 700;
-      margin-bottom: 12px;
-      color: #e2e8f0;
+    .subtitulo-specs {
+      font-size: 15px;
+      font-weight: bold;
+      margin-bottom: 8px;
+      padding-bottom: 5px;
+      border-bottom: 1px solid var(--borde);
     }
 
-    .specs-list {
+    .lista-specs {
+      list-style: none;
       display: flex;
       flex-direction: column;
-      gap: 10px;
+      gap: 7px;
+      margin-bottom: 16px;
     }
 
-    .spec-item {
-      background: var(--card-2);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 13px 14px;
-      font-size: 0.96rem;
+    .lista-specs li {
+      background: #0f172a;
+      border: 1px solid var(--borde);
+      padding: 9px 12px;
+      border-radius: 8px;
+      font-size: 13px;
       line-height: 1.45;
-      color: #f1f5f9;
+      color: var(--texto);
     }
 
-    .estado-msg {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 18px;
-      text-align: center;
-      color: var(--muted);
-      line-height: 1.5;
+    .acciones {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 10px;
     }
 
-    .estado-detalle {
-      margin-top: 8px;
-      font-size: 0.85rem;
-      color: #f87171;
-      word-break: break-all;
+    .btn-wa {
+      background: var(--verde);
+      color: #fff;
+      text-decoration: none;
+      padding: 11px 16px;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: bold;
+      display: inline-block;
     }
 
-    .btn-reintentar {
+    .btn-pdf {
+      background: var(--vino);
+      color: #fff;
+      text-decoration: none;
+      padding: 11px 16px;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: bold;
+      display: inline-block;
+    }
+
+    .estado-error {
       margin-top: 12px;
-      background: var(--card-2);
-      color: var(--text);
-      border: 1px solid var(--border);
-      border-radius: 999px;
-      padding: 8px 16px;
-      font-size: 0.9rem;
-      font-weight: 600;
-      cursor: pointer;
+      background: rgba(120, 12, 33, 0.25);
+      border: 1px solid var(--vino);
+      color: #fecdd3;
+      padding: 10px 12px;
+      border-radius: 8px;
+      font-size: 13px;
+      word-break: break-word;
     }
   </style>
 </head>
 <body>
-  <div class="wrap">
-    <div class="topbar">
-      <button class="btn-back" type="button" onclick="volverAtras()">← Volver</button>
-      <div class="source-tag" id="etiquetaArchivo">GitHub: cargando...</div>
+  <div class="contenedor">
+    <div class="barra-superior">
+      <a class="btn-volver" href="javascript:history.back()">← Volver</a>
+      <span id="estadoFuente" style="font-size: 12px; color: #94a3b8;">Cargando...</span>
     </div>
 
-    <div id="contenido">
-      <div class="estado-msg">Cargando ficha del producto...</div>
+    <div id="contenidoFicha" class="ficha">
+      <div class="encabezado-foto">
+        <div class="titulo-foto">Foto del producto</div>
+        <div class="ayuda-foto">Toca la foto para cambiar</div>
+      </div>
+
+      <div class="caja-imagen" id="cajaFoto" title="Toca para cambiar de foto">
+        <img id="imgProducto" src="" alt="" />
+        <div class="contador-fotos" id="contadorFotos"></div>
+      </div>
+
+      <div class="info-producto">
+        <div class="categoria-tag" id="tagCategoria"></div>
+        <h1 class="nombre-prod" id="tituloProd">Cargando ficha...</h1>
+        <div class="ref-prod" id="refProd"></div>
+        <div class="precio-prod" id="precioProd"></div>
+
+        <div class="subtitulo-specs">Especificaciones y detalles</div>
+        <ul class="lista-specs" id="listaSpecs"></ul>
+      </div>
+
+      <div class="acciones" id="accionesFicha">
+        <a
+          id="btnWhatsApp"
+          class="btn-wa"
+          href="https://wa.me/593979917676?text=Hola%20Sonoelec%2C%20quiero%20consultar%20un%20producto"
+          target="_blank"
+          rel="noopener noreferrer"
+        >Consultar por WhatsApp</a>
+      </div>
     </div>
   </div>
 
@@ -224,68 +254,89 @@
     const REPO = "sonoelec";
     const CARPETA_JSON = "pdf";
     const BASE_PAGES = https://${USUARIO}.github.io/${REPO};
+    const WHATSAPP_NUM = "593979917676";
 
-    let fotosActuales = [];
-    let indiceFoto = 0;
+    let fotos = [];
+    let indice = 0;
 
-    function obtenerId() {
+    function normalizarTexto(val) {
+      return String(val || "")
+        .normalize("NFD")
+        .replace(/[\u0300-\u036f]/g, "")
+        .toLowerCase()
+        .trim();
+    }
+
+    function normalizarSlug(val) {
+      return normalizarTexto(val)
+        .replace(/\.json$/i, "")
+        .replace(/[^a-z0-9]+/g, "-")
+        .replace(/^-+|-+$/g, "");
+    }
+
+    function obtenerParametroConsulta() {
       const params = new URLSearchParams(window.location.search);
-      return (params.get("id") || "").trim();
+      const raw = (
+        params.get("id") ||
+        params.get("ref") ||
+        params.get("slug") ||
+        params.get("codigo") ||
+        ""
+      ).trim();
+      return raw.replace(/\.json$/i, "");
     }
 
-    function volverAtras() {
-      if (window.history.length > 1) {
-        window.history.back();
-      } else {
-        window.location.href = "https://sites.google.com/view/sonoelec";
-      }
-    }
-
-    function corregirTextoVisual(texto) {
-      if (typeof texto !== "string") return "";
-      return texto.replace(/\bCONWCTORES\b/gi, "CONECTORES");
-    }
-
-    function normalizarUrlImagen(url) {
+    function normalizarUrl(url) {
       const limpio = String(url || "").trim();
       if (!limpio) return "";
       if (/^(https?:\/\/|data:|blob:)/i.test(limpio)) return limpio;
-      const sinBarraInicial = limpio.replace(/^\/+/, "");
-      return ${BASE_PAGES}/${sinBarraInicial};
+      return ${BASE_PAGES}/${limpio.replace(/^\/+/, "")};
     }
 
-    function desenrollarDatos(raw) {
-      if (!raw || typeof raw !== "object") return {};
-      if (raw.producto && typeof raw.producto === "object" && !Array.isArray(raw.producto)) {
-        return { ...raw, ...raw.producto };
+    function extraerObjetoFicha(raw, slugBuscado) {
+      if (!raw) return null;
+      if (Array.isArray(raw)) {
+        const objetivo = normalizarSlug(slugBuscado);
+        const match = raw.find((item) => {
+          if (!item || typeof item !== "object") return false;
+          const candidatos = [item.id, item.slug, item.ref, item.referencia, item.codigo, item.nombre, item.titulo];
+          return candidatos.some((c) => normalizarSlug(c) === objetivo);
+        });
+        return match || raw[0] || null;
       }
-      if (raw.ficha && typeof raw.ficha === "object" && !Array.isArray(raw.ficha)) {
-        return { ...raw, ...raw.ficha };
+      if (typeof raw === "object") {
+        if (raw.producto && typeof raw.producto === "object" && !Array.isArray(raw.producto)) {
+          return { ...raw, ...raw.producto };
+        }
+        if (raw.ficha && typeof raw.ficha === "object" && !Array.isArray(raw.ficha)) {
+          return { ...raw, ...raw.ficha };
+        }
+        return raw;
       }
-      return raw;
+      return null;
     }
 
     function extraerFotos(data) {
       const lista = [];
-      const posiblesArrays = [data.fotos, data.imagenes, data.images, data.galeria];
-      for (const arr of posiblesArrays) {
+      const arrays = [data.fotos, data.imagenes, data.images, data.galeria];
+      for (const arr of arrays) {
         if (Array.isArray(arr)) {
           for (const item of arr) {
             if (typeof item === "string" && item.trim()) {
-              lista.push(normalizarUrlImagen(item));
+              const u = normalizarUrl(item);
+              if (!lista.includes(u)) lista.push(u);
             } else if (item && typeof item === "object") {
-              const url = item.url || item.src || item.imagen || item.foto;
-              if (typeof url === "string" && url.trim()) lista.push(normalizarUrlImagen(url));
+              const u = normalizarUrl(item.url || item.src || item.imagen || item.foto || "");
+              if (u && !lista.includes(u)) lista.push(u);
             }
           }
         }
       }
-
-      const posiblesCampos = [data.foto, data.imagen, data.image, data.img, data.foto_url, data.imagen_url];
-      for (const campo of posiblesCampos) {
-        if (typeof campo === "string" && campo.trim()) {
-          const urlNorm = normalizarUrlImagen(campo);
-          if (!lista.includes(urlNorm)) lista.push(urlNorm);
+      const campos = [data.foto, data.imagen, data.image, data.img, data.foto_url, data.imagen_url];
+      for (const c of campos) {
+        if (typeof c === "string" && c.trim()) {
+          const u = normalizarUrl(c);
+          if (!lista.includes(u)) lista.push(u);
         }
       }
       return lista;
@@ -294,163 +345,154 @@
     function extraerSpecs(data) {
       if (Array.isArray(data.especificaciones) && data.especificaciones.length > 0) {
         return data.especificaciones.map((s) => {
-          if (typeof s === "string") return corregirTextoVisual(s);
+          if (typeof s === "string") return s;
           if (s && typeof s === "object") {
             const k = s.nombre || s.titulo || s.label || s.clave || "";
             const v = s.valor || s.detalle || s.descripcion || "";
-            return corregirTextoVisual(k && v ? ${k}: ${v} : (v || k || JSON.stringify(s)));
+            return k && v ? ${k}: ${v} : (v || k || JSON.stringify(s));
           }
           return String(s);
         });
       }
-
       if (data.especificaciones && typeof data.especificaciones === "object") {
-        return Object.entries(data.especificaciones).map(([k, v]) =>
-          corregirTextoVisual(${k}: ${v})
-        );
+        return Object.entries(data.especificaciones).map(([k, v]) => ${k}: ${v});
       }
-
       if (Array.isArray(data.detalles) && data.detalles.length > 0) {
-        return data.detalles.map((d) => corregirTextoVisual(typeof d === "string" ? d : JSON.stringify(d)));
+        return data.detalles.map((d) => (typeof d === "string" ? d : JSON.stringify(d)));
       }
-
-      const camposClave = ["tipo", "conexion", "conexión", "uso", "voltaje", "corriente", "potencia", "pinout", "dimensiones", "descripcion", "descripción"];
-      const resultado = [];
-      for (const clave of camposClave) {
-        if (data[clave] !== undefined && data[clave] !== null && String(data[clave]).trim() !== "") {
-          const etiqueta = clave.charAt(0).toUpperCase() + clave.slice(1);
-          resultado.push(corregirTextoVisual(${etiqueta}: ${data[clave]}));
+      const claves = ["tipo", "conexion", "conexión", "uso", "voltaje", "corriente", "potencia", "pinout", "dimensiones", "descripcion", "descripción"];
+      const out = [];
+      for (const k of claves) {
+        if (data[k] !== undefined && data[k] !== null && String(data[k]).trim() !== "") {
+          out.push(${k.charAt(0).toUpperCase() + k.slice(1)}: ${data[k]});
         }
       }
-      return resultado;
+      return out;
     }
 
-    function cambiarFoto() {
-      if (fotosActuales.length <= 1) return;
-      indiceFoto = (indiceFoto + 1) % fotosActuales.length;
-      const imgEl = document.getElementById("fotoProducto");
-      const contEl = document.getElementById("contadorFoto");
-      if (imgEl) imgEl.src = fotosActuales[indiceFoto];
-      if (contEl) contEl.textContent = Foto ${indiceFoto + 1} de ${fotosActuales.length};
-    }
+    function actualizarFoto() {
+      const imgEl = document.getElementById("imgProducto");
+      const contEl = document.getElementById("contadorFotos");
+      const ayudaEl = document.querySelector(".ayuda-foto");
+      if (!imgEl || !contEl) return;
 
-    function renderFicha(rawData, nombreArchivo) {
-      const data = desenrollarDatos(rawData);
-      document.getElementById("etiquetaArchivo").textContent = GitHub: ${nombreArchivo};
-
-      const categoria = corregirTextoVisual(
-        data.categoria || data.categoría || data.seccion || data.sección || "PRODUCTO"
-      );
-      const titulo = corregirTextoVisual(
-        data.titulo || data.nombre || data.producto || nombreArchivo.replace(/\.json$/i, "")
-      );
-      const ref = corregirTextoVisual(
-        data.ref || data.referencia || data.modelo || data.codigo || ""
-      );
-      const precioRaw = data.precio !== undefined && data.precio !== null && String(data.precio).trim() !== ""
-        ? String(data.precio).trim()
-        : "Consultar";
-      const precioTexto = /^precio\s*:/i.test(precioRaw)
-        ? corregirTextoVisual(precioRaw)
-        : Precio: ${corregirTextoVisual(precioRaw)};
-
-      fotosActuales = extraerFotos(data);
-      indiceFoto = 0;
-      const specs = extraerSpecs(data);
-
-      const fotoHtml = fotosActuales.length > 0
-        ? `
-          <div class="panel">
-            <div class="foto-titulo">Foto del producto</div>
-            <div class="foto-sub">${fotosActuales.length > 1 ? "Toca la foto para cambiar" : "Imagen de referencia"}</div>
-            <div class="img-box" onclick="cambiarFoto()">
-              <img id="fotoProducto" src="${fotosActuales[0]}" alt="${titulo}" />
-            </div>
-            <div class="center">
-              <span class="contador-pill" id="contadorFoto">Foto 1 de ${fotosActuales.length}</span>
-            </div>
-          </div>
-        `
-        : "";
-
-      const specsHtml = specs.length > 0
-        ? `
-          <div class="sec-titulo">Especificaciones y detalles</div>
-          <div class="specs-list">
-            ${specs.map((item) => <div class="spec-item">${item}</div>).join("")}
-          </div>
-        `
-        : "";
-
-      document.getElementById("contenido").innerHTML = `
-        ${fotoHtml}
-        <div class="panel">
-          <div class="categoria-badge">${categoria}</div>
-          <h1 class="prod-titulo">${titulo}</h1>
-          ${ref ? <div class="prod-ref">${ref}</div> : ""}
-          <div class="prod-precio">${precioTexto}</div>
-          ${specsHtml}
-        </div>
-      `;
-    }
-
-    async function fetchConTimeout(url, ms = 6000) {
-      const controller = new AbortController();
-      const timer = setTimeout(() => controller.abort(), ms);
-      try {
-        return await fetch(url, { cache: "no-store", signal: controller.signal });
-      } finally {
-        clearTimeout(timer);
-      }
-    }
-
-    async function iniciar() {
-      const id = obtenerId();
-      if (!id) {
-        document.getElementById("etiquetaArchivo").textContent = "GitHub: sin ID";
-        document.getElementById("contenido").innerHTML =
-          <div class="estado-msg">Falta el parámetro <strong>?id=</strong> en la dirección.</div>;
+      if (fotos.length === 0) {
+        imgEl.removeAttribute("src");
+        imgEl.alt = "Sin imagen";
+        contEl.textContent = "Sin fotos";
+        if (ayudaEl) ayudaEl.textContent = "Sin imagen disponible";
         return;
       }
 
-      const slugLimpio = id.replace(/\.json$/i, "").trim();
-      const nombreArchivo = ${slugLimpio}.json;
+      imgEl.src = fotos[indice];
+      contEl.textContent = Foto ${indice + 1} de ${fotos.length};
+      if (ayudaEl) {
+        ayudaEl.textContent = fotos.length > 1 ? "Toca la foto para cambiar" : "Imagen de referencia";
+      }
+    }
+
+    document.getElementById("cajaFoto").addEventListener("click", () => {
+      if (fotos.length > 1) {
+        indice = (indice + 1) % fotos.length;
+        actualizarFoto();
+      }
+    });
+
+    function mostrarFicha(rawData, archivoUsado) {
+      const data = extraerObjetoFicha(rawData, obtenerParametroConsulta());
+      if (!data) {
+        mostrarError("El archivo JSON no contiene datos de ficha válidos.", archivoUsado);
+        return;
+      }
+
+      document.getElementById("estadoFuente").textContent = GitHub: ${archivoUsado};
+
+      const categoria = data.categoria || data.categoría || data.seccion || data.sección || "PRODUCTO";
+      const titulo = data.titulo || data.nombre || data.producto || archivoUsado.replace(/\.json$/i, "");
+      const ref = data.ref || data.referencia || data.modelo || data.codigo || "";
+      const precioVal = data.precio !== undefined && data.precio !== null && String(data.precio).trim() !== ""
+        ? String(data.precio).trim()
+        : "Consultar";
+
+      document.getElementById("tagCategoria").textContent = categoria;
+      document.getElementById("tituloProd").textContent = titulo;
+      document.title = ${titulo} — SONOELEC;
+
+      const refEl = document.getElementById("refProd");
+      refEl.textContent = ref ? Referencia: ${ref} : "";
+      refEl.style.display = ref ? "block" : "none";
+
+      const precioEl = document.getElementById("precioProd");
+      precioEl.textContent = /^precio\s*:/i.test(precioVal) ? precioVal : Precio: ${precioVal};
+
+      fotos = extraerFotos(data);
+      indice = 0;
+      actualizarFoto();
+
+      const listaEl = document.getElementById("listaSpecs");
+      const specs = extraerSpecs(data);
+      listaEl.innerHTML = specs.length > 0
+        ? specs.map((item) => <li>${item}</li>).join("")
+        : "<li>Sin especificaciones registradas.</li>";
+
+      const msgWa = Hola Sonoelec, quiero consultar por: ${titulo}${ref ? ` (Ref: ${ref}) : ""}`;
+      document.getElementById("btnWhatsApp").href =
+        https://wa.me/${WHATSAPP_NUM}?text=${encodeURIComponent(msgWa)};
+    }
+
+    function mostrarError(detalle, archivo) {
+      document.getElementById("estadoFuente").textContent = archivo ? Error: ${archivo} : "Sin datos";
+      document.getElementById("tituloProd").textContent = "No se pudo cargar la ficha";
+      const info = document.querySelector(".info-producto");
+      let errBox = document.getElementById("cajaErrorFicha");
+      if (!errBox) {
+        errBox = document.createElement("div");
+        errBox.id = "cajaErrorFicha";
+        errBox.className = "estado-error";
+        info.appendChild(errBox);
+      }
+      errBox.textContent = detalle;
+    }
+
+    async function cargarFicha() {
+      const param = obtenerParametroConsulta();
+      if (!param) {
+        mostrarError("Falta el parámetro ?id= o ?ref= en la dirección.", "");
+        return;
+      }
+
+      const slug = normalizarSlug(param);
+      const candidatosArchivo = Array.from(new Set([
+        ${param}.json,
+        ${slug}.json
+      ])).filter((n) => n !== ".json");
+
       const stamp = Date.now();
-      const rutasCandidatas = [
-        ./${CARPETA_JSON}/${encodeURIComponent(nombreArchivo)}?t=${stamp},
-        https://raw.githubusercontent.com/${USUARIO}/${REPO}/main/${CARPETA_JSON}/${encodeURIComponent(nombreArchivo)}?t=${stamp},
-        https://raw.githubusercontent.com/${USUARIO}/${REPO}/master/${CARPETA_JSON}/${encodeURIComponent(nombreArchivo)}?t=${stamp}
-      ];
+      const urls = [];
+      for (const nombre of candidatosArchivo) {
+        urls.push({ nombre, url: ./${CARPETA_JSON}/${encodeURIComponent(nombre)}?t=${stamp} });
+        urls.push({ nombre, url: https://raw.githubusercontent.com/${USUARIO}/${REPO}/main/${CARPETA_JSON}/${encodeURIComponent(nombre)}?t=${stamp} });
+      }
 
-      document.getElementById("etiquetaArchivo").textContent = GitHub: ${nombreArchivo};
-      document.getElementById("contenido").innerHTML =
-        <div class="estado-msg">Cargando ficha del producto...</div>;
-
-      let ultimoError = "";
-      for (const ruta of rutasCandidatas) {
+      let ultimoFallo = "";
+      for (const item of urls) {
         try {
-          const res = await fetchConTimeout(ruta);
+          const res = await fetch(item.url, { cache: "no-store" });
           if (res.ok) {
-            const data = await res.json();
-            renderFicha(data, nombreArchivo);
+            const json = await res.json();
+            mostrarFicha(json, item.nombre);
             return;
           }
-          ultimoError = HTTP ${res.status} en ${ruta.split("?")[0]};
-        } catch (err) {
-          ultimoError = ${err.name === "AbortError" ? "Tiempo agotado" : (err.message || err)} en ${ruta.split("?")[0]};
+          ultimoFallo = HTTP ${res.status} al leer ${item.nombre};
+        } catch (e) {
+          ultimoFallo = ${e.message || e} al leer ${item.nombre};
         }
       }
 
-      document.getElementById("contenido").innerHTML = `
-        <div class="estado-msg">
-          No se pudo cargar la ficha <strong>${nombreArchivo}</strong> desde GitHub.
-          <div class="estado-detalle">${ultimoError}</div>
-          <button class="btn-reintentar" type="button" onclick="iniciar()">Reintentar</button>
-        </div>
-      `;
+      mostrarError(No se encontró la ficha (${ultimoFallo})., candidatosArchivo[0] || ${slug}.json);
     }
 
-    iniciar();
+    cargarFicha();
   </script>
 </body>
 </html>
