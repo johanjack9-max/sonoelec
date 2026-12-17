@@ -195,7 +195,7 @@
       "lineas": [
         "Encuentra módulos decodificadores MP3, Bluetooth y amplificadores listos para conectar, ideales para armar o reparar tus equipos de sonido con excelente potencia y claridad."
       ],
-      "ref": "Ref: Módulos de sonido y reproducción"
+      "ref": ""
     }
   },
   "tituloBienvenida": "Bienvenidos a Sonoelec",
@@ -208,8 +208,8 @@
   "refBienvenida": "Ref: Variedad en electrónica - Envíos a todo el Ecuador",
   "urlDescarga": "https://sites.google.com/view/sonoelec",
   "bannerOverlay": {
-    "texto": "Rastreo de envios",
-    "imagen": "https://github.com/johanjack9-max/sonoelec/blob/main/img/envios.png?raw=true",
+    "texto": "Módulos amplificados mp3",
+    "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/7beec5b5199e79825b88acdbe68d169803277ab4/img/modulo-mp3-fondoo.png",
     "visible": true,
     "carrusel": [],
     "modoCarrusel": "auto",
@@ -217,8 +217,8 @@
   },
   "bannersSeccion": {
     "Página principal": {
-      "texto": "Rastreo de envios",
-      "imagen": "https://github.com/johanjack9-max/sonoelec/blob/main/img/envios.png?raw=true",
+      "texto": "Módulos amplificados mp3",
+      "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/7beec5b5199e79825b88acdbe68d169803277ab4/img/modulo-mp3-fondoo.png",
       "visible": true,
       "carrusel": [],
       "modoCarrusel": "auto",
