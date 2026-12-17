@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -192,6 +193,18 @@
       color: #f87171;
       word-break: break-all;
     }
+
+    .btn-reintentar {
+      margin-top: 12px;
+      background: var(--card-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 8px 16px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
   </style>
 </head>
 <body>
@@ -239,6 +252,17 @@
       if (/^(https?:\/\/|data:|blob:)/i.test(limpio)) return limpio;
       const sinBarraInicial = limpio.replace(/^\/+/, "");
       return ${BASE_PAGES}/${sinBarraInicial};
+    }
+
+    function desenrollarDatos(raw) {
+      if (!raw || typeof raw !== "object") return {};
+      if (raw.producto && typeof raw.producto === "object" && !Array.isArray(raw.producto)) {
+        return { ...raw, ...raw.producto };
+      }
+      if (raw.ficha && typeof raw.ficha === "object" && !Array.isArray(raw.ficha)) {
+        return { ...raw, ...raw.ficha };
+      }
+      return raw;
     }
 
     function extraerFotos(data) {
@@ -310,7 +334,8 @@
       if (contEl) contEl.textContent = Foto ${indiceFoto + 1} de ${fotosActuales.length};
     }
 
-    function renderFicha(data, nombreArchivo) {
+    function renderFicha(rawData, nombreArchivo) {
+      const data = desenrollarDatos(rawData);
       document.getElementById("etiquetaArchivo").textContent = GitHub: ${nombreArchivo};
 
       const categoria = corregirTextoVisual(
@@ -369,6 +394,16 @@
       `;
     }
 
+    async function fetchConTimeout(url, ms = 6000) {
+      const controller = new AbortController();
+      const timer = setTimeout(() => controller.abort(), ms);
+      try {
+        return await fetch(url, { cache: "no-store", signal: controller.signal });
+      } finally {
+        clearTimeout(timer);
+      }
+    }
+
     async function iniciar() {
       const id = obtenerId();
       if (!id) {
@@ -380,18 +415,21 @@
 
       const slugLimpio = id.replace(/\.json$/i, "").trim();
       const nombreArchivo = ${slugLimpio}.json;
+      const stamp = Date.now();
       const rutasCandidatas = [
-        ./${CARPETA_JSON}/${encodeURIComponent(nombreArchivo)}?t=${Date.now()},
-        https://raw.githubusercontent.com/${USUARIO}/${REPO}/main/${CARPETA_JSON}/${encodeURIComponent(nombreArchivo)}?t=${Date.now()},
-        https://raw.githubusercontent.com/${USUARIO}/${REPO}/master/${CARPETA_JSON}/${encodeURIComponent(nombreArchivo)}?t=${Date.now()}
+        ./${CARPETA_JSON}/${encodeURIComponent(nombreArchivo)}?t=${stamp},
+        https://raw.githubusercontent.com/${USUARIO}/${REPO}/main/${CARPETA_JSON}/${encodeURIComponent(nombreArchivo)}?t=${stamp},
+        https://raw.githubusercontent.com/${USUARIO}/${REPO}/master/${CARPETA_JSON}/${encodeURIComponent(nombreArchivo)}?t=${stamp}
       ];
 
       document.getElementById("etiquetaArchivo").textContent = GitHub: ${nombreArchivo};
+      document.getElementById("contenido").innerHTML =
+        <div class="estado-msg">Cargando ficha del producto...</div>;
 
       let ultimoError = "";
       for (const ruta of rutasCandidatas) {
         try {
-          const res = await fetch(ruta, { cache: "no-store" });
+          const res = await fetchConTimeout(ruta);
           if (res.ok) {
             const data = await res.json();
             renderFicha(data, nombreArchivo);
@@ -399,7 +437,7 @@
           }
           ultimoError = HTTP ${res.status} en ${ruta.split("?")[0]};
         } catch (err) {
-          ultimoError = ${err.message || err} en ${ruta.split("?")[0]};
+          ultimoError = ${err.name === "AbortError" ? "Tiempo agotado" : (err.message || err)} en ${ruta.split("?")[0]};
         }
       }
 
@@ -407,6 +445,7 @@
         <div class="estado-msg">
           No se pudo cargar la ficha <strong>${nombreArchivo}</strong> desde GitHub.
           <div class="estado-detalle">${ultimoError}</div>
+          <button class="btn-reintentar" type="button" onclick="iniciar()">Reintentar</button>
         </div>
       `;
     }
