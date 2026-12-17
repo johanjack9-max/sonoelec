@@ -257,8 +257,8 @@
       "modulo-mp3-bluetooth-fm-7v-12v": "modulo-mp3-bluetooth-fm-7v-12v.json"
     };
 
-    function normId(s) {
-      return String(s || "")
+    function normId(valor) {
+      return String(valor || "")
         .toLowerCase()
         .normalize("NFD")
         .replace(/[\u0300-\u036f]/g, "")
@@ -287,20 +287,19 @@
 
       const item = data || {};
       const titulo = item.nombre || idFallback || "Sin nombre";
+      const refTexto = item.ref || item.referencia || item.codigo || "";
 
       if (elEstado) elEstado.textContent = fuenteTexto || "";
       if (elCategoria) elCategoria.textContent = item.categoria || "";
       if (elNombre) elNombre.textContent = titulo;
-      if (elRef) elRef.textContent = item.ref ? "Ref: " + item.ref : "";
+      if (elRef) elRef.textContent = refTexto ? "Ref: " + refTexto : "";
       if (elPrecio) {
         elPrecio.textContent = item.precio ? "Precio: " + item.precio : "";
       }
 
       if (elBtnWa) {
-        const textoConsulta = item.ref
-          ? ${titulo} (Ref: ${item.ref})
-          : titulo;
-        const msg = encodeURIComponent("Hola Sonoelec, quiero consultar por: " + textoConsulta);
+        const consulta = refTexto ? ${titulo} (Ref: ${refTexto}) : titulo;
+        const msg = encodeURIComponent("Hola Sonoelec, quiero consultar por: " + consulta);
         elBtnWa.href = "https://wa.me/593979917676?text=" + msg;
       }
 
@@ -342,7 +341,7 @@
       if (elSpecs) {
         elSpecs.innerHTML = "";
         if (Array.isArray(item.especificaciones) && item.especificaciones.length > 0) {
-          item.especificaciones.forEach((txt) => {
+          item.especificaciones.forEach(function (txt) {
             const li = document.createElement("li");
             li.textContent = txt;
             elSpecs.appendChild(li);
@@ -356,7 +355,7 @@
         const res = await fetch(url, { cache: "no-store" });
         if (!res.ok) return null;
         return await res.json();
-      } catch (_) {
+      } catch (err) {
         return null;
       }
     }
@@ -386,9 +385,7 @@
     async function buscarEnCatalogo(id) {
       const targetNorm = normId(id);
       const bust = "?v=" + Date.now();
-      const cat = await fetchJsonSeguro(
-        BASE_RAW_REPO + "catalogo.json" + bust
-      );
+      const cat = await fetchJsonSeguro(BASE_RAW_REPO + "catalogo.json" + bust);
       if (!cat) return null;
 
       const secs = Array.isArray(cat.secciones) ? cat.secciones : [];
@@ -400,7 +397,7 @@
         for (const prod of lista) {
           const idProdNorm = normId(prod.id || "");
           const nomProdNorm = normId(prod.nombre || "");
-          const refProdNorm = normId(prod.ref || prod.referencia || "");
+          const refProdNorm = normId(prod.ref || prod.referencia || prod.codigo || "");
           if (
             (idProdNorm && idProdNorm === targetNorm) ||
             (nomProdNorm && nomProdNorm === targetNorm) ||
