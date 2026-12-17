@@ -297,7 +297,7 @@
       }
 
       if (elBtnWa) {
-        const consulta = refTexto ? (titulo + " (Ref: " + refTexto + ")") : titulo;
+       const consulta = refTexto ? (titulo + " (Ref: " + refTexto + ")") : titulo;
         const msg = encodeURIComponent("Hola Sonoelec, quiero consultar por: " + consulta);
         elBtnWa.href = "https://wa.me/593979917676?text=" + msg;
       }
@@ -455,19 +455,6 @@
 
       pintarFicha({ nombre: id }, id, "Sin ficha JSON en GitHub");
     })();
-
-    const btnVolver = document.getElementById("btnVolver");
-    if (btnVolver) {
-      btnVolver.addEventListener("click", function (e) {
-        if (document.referrer && document.referrer !== window.location.href) {
-          e.preventDefault();
-          window.location.href = document.referrer;
-        } else if (window.history.length > 1) {
-          e.preventDefault();
-          window.history.back();
-        }
-      });
-    }
   </script>
 </body>
 </html>
