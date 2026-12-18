@@ -7,189 +7,226 @@
   <style>
     * { box-sizing: border-box; font-family: Arial, sans-serif; }
     body { margin: 0; padding: 16px; background: #f4f5f7; color: #111; }
-    .panel { max-width: 780px; margin: 0 auto 18px; background: #fff; padding: 16px; border-radius: 10px; border: 1px solid #ddd; }
+    .panel { max-width: 780px; margin: 0 auto 18px; background: #fff; padding: 16px; border-radius: 8px; border: 1px solid #ddd; }
+    .panel-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 10px; }
     .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; }
     label { font-size: 12px; font-weight: bold; display: block; margin-bottom: 4px; }
-    input, textarea { width: 100%; padding: 8px; border: 1px solid #ccc; border-radius: 6px; font-family: Arial, sans-serif; }
+    input, textarea { width: 100%; padding: 8px; border: 1px solid #bbb; border-radius: 6px; font-size: 14px; }
     textarea { min-height: 72px; resize: vertical; }
     .btns { margin-top: 12px; display: flex; gap: 8px; flex-wrap: wrap; }
-    button { padding: 10px 14px; border: 0; border-radius: 6px; font-weight: bold; cursor: pointer; }
-    .btn-vino { background: #7a1426; color: #fff; }
-    .btn-verde { background: #1ebe5d; color: #fff; }
-    .btn-gris { background: #e4e4e7; color: #111; }
-    .link-box { margin-top: 10px; font-size: 12px; word-break: break-all; background: #fafafa; padding: 8px; border-radius: 6px; border: 1px solid #e4e4e7; }
+    button { padding: 10px 14px; border: none; border-radius: 6px; cursor: pointer; font-weight: bold; font-size: 14px; }
+    .btn-wa { background: #1ea952; color: #fff; }
+    .btn-pdf { background: #6b1d2f; color: #fff; }
+    .btn-copy { background: #e5e7eb; color: #111; }
+    .btn-code { background: #1f2937; color: #fff; padding: 7px 11px; font-size: 12px; }
+    .link-box { margin-top: 10px; font-size: 12px; word-break: break-all; background: #f9fafb; padding: 8px; border-radius: 6px; border: 1px dashed #ccc; }
 
-    .etiqueta {
-      width: 10cm; min-height: 14.5cm; margin: 0 auto; background: #fff;
-      border: 2.5px solid #111; padding: 14px; display: flex; flex-direction: column; justify-content: space-between;
-    }
-    .cabecera { display: flex; align-items: center; justify-content: space-between; border-bottom: 2px solid #111; padding-bottom: 8px; gap: 10px; }
-    .cabecera img { max-height: 54px; max-width: 170px; object-fit: contain; }
-    .titulo-etq { font-size: 13px; font-weight: 900; text-align: right; }
-    .bloque { border: 1.5px solid #111; padding: 10px; margin-top: 9px; }
-    .bloque-titulo { font-size: 11px; font-weight: 900; text-transform: uppercase; background: #111; color: #fff; padding: 2px 6px; display: inline-block; margin-bottom: 6px; }
-    .dato { font-size: 12.5px; margin: 3px 0; white-space: pre-line; }
-    .destinatario-nombre { font-size: 16.5px; font-weight: 900; margin: 4px 0; }
-    .pie { border-top: 2px dashed #111; padding-top: 8px; font-size: 10.5px; display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+    .label-sheet { max-width: 520px; margin: 0 auto; background: #fff; border: 2px solid #111; padding: 14px; }
+    .label-head { display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #111; padding-bottom: 10px; gap: 12px; }
+    .label-head img { max-height: 68px; max-width: 150px; object-fit: contain; }
+    .order-box { text-align: right; font-weight: bold; }
+    .order-box .brand { font-size: 16px; letter-spacing: 0.5px; }
+    .order-box .code { font-size: 18px; }
+    .sec { border: 1.5px solid #111; margin-top: 12px; padding: 10px; }
+    .sec-title { background: #111; color: #fff; font-size: 12px; font-weight: bold; padding: 4px 8px; display: inline-block; margin-bottom: 8px; }
+    .dest-name { font-size: 18px; font-weight: bold; margin-bottom: 4px; }
+    .dest-line { font-size: 13px; margin: 2px 0; }
+    .remitente { margin-top: 16px; border-top: 2px dashed #111; padding-top: 8px; font-size: 12px; line-height: 1.45; }
 
     @media print {
       body { background: #fff; padding: 0; }
-      .panel, .no-print { display: none; }
-      .etiqueta { margin: 0; }
+      .panel { display: none !important; }
+      .label-sheet { border: 1.5px solid #000; max-width: 100%; }
     }
   </style>
 </head>
 <body>
-  <div class="panel no-print">
-    <h2>Datos de envío • Etiqueta Sonoelec</h2>
+  <div class="panel" id="panelForm">
+    <div class="panel-top">
+      <h2 style="margin:0; font-size:18px;">Datos de envío • Etiqueta Sonoelec</h2>
+      <button type="button" class="btn-code" id="btnNuevaOrden">Nuevo código de orden</button>
+    </div>
+
     <div class="grid">
-      <div><label>Nombre del cliente</label><input id="fNombre" placeholder="Ej: Carlos Vera"></div>
-      <div><label>Cédula / RUC</label><input id="fCedula" placeholder="Ej: 1300000000"></div>
-      <div><label>Teléfono / WhatsApp</label><input id="fTel" placeholder="Ej: 0990000000"></div>
-      <div><label>Ciudad / Cantón / Provincia</label><input id="fCiudad" placeholder="Ej: Quito, Pichincha"></div>
-      <div><label>Dirección</label><input id="fDir" placeholder="Calle principal y secundaria"></div>
-      <div><label>Referencia</label><input id="fRef" placeholder="Ej: Frente a la farmacia"></div>
-      <div><label>Bultos / Nota</label><input id="fNota" value="1 bulto • Frágil"></div>
-      <div style="grid-column: 1 / -1;">
-        <label>Productos / Cantidades (opcional)</label>
-        <textarea id="fProductos" placeholder="Ej: 2x Condensadores Axiales 225J • 1x Módulo CA-901"></textarea>
+      <div>
+        <label for="orden">Código de orden</label>
+        <input id="orden" type="text" readonly />
+      </div>
+      <div>
+        <label for="nombre">Nombre del cliente</label>
+        <input id="nombre" type="text" placeholder="Ej: Carlos Vera" />
+      </div>
+      <div>
+        <label for="ci">Cédula / RUC</label>
+        <input id="ci" type="text" placeholder="Ej: 1309876543" />
+      </div>
+      <div>
+        <label for="tel">Teléfono / WhatsApp</label>
+        <input id="tel" type="text" placeholder="Ej: 0991234567" />
+      </div>
+      <div>
+        <label for="ciudad">Ciudad / Cantón / Provincia</label>
+        <input id="ciudad" type="text" placeholder="Ej: Manta, Manabí" />
+      </div>
+      <div>
+        <label for="dir">Dirección</label>
+        <input id="dir" type="text" placeholder="Calle principal y secundaria" />
+      </div>
+      <div>
+        <label for="ref">Referencia</label>
+        <input id="ref" type="text" placeholder="Ej: Frente a la farmacia" />
+      </div>
+      <div>
+        <label for="nota">Bultos / Nota</label>
+        <input id="nota" type="text" value="1 bulto • Frágil" />
       </div>
     </div>
-    <div class="btns">
-      <button class="btn-verde" type="button" onclick="enviarWhatsApp()">Enviar datos + enlace por WhatsApp</button>
-      <button class="btn-vino" type="button" onclick="window.print()">Descargar / Imprimir PDF</button>
-      <button class="btn-gris" type="button" onclick="copiarEnlace()">Copiar enlace</button>
+
+    <div style="margin-top:10px;">
+      <label for="prod">Productos / Cantidades (opcional)</label>
+      <textarea id="prod" placeholder="Ej: 2x Condensadores Axiales 225J • 1x Módulo CA-901"></textarea>
     </div>
-    <div class="link-box" id="linkGenerado"></div>
+
+    <div class="btns">
+      <button type="button" class="btn-wa" id="btnWa">Enviar datos + enlace por WhatsApp</button>
+      <button type="button" class="btn-pdf" id="btnPrint" onclick="window.print()" style="display:none;">Descargar / Imprimir PDF</button>
+      <button type="button" class="btn-copy" id="btnCopy">Copiar enlace</button>
+    </div>
+
+    <div class="link-box" id="linkPreview"></div>
   </div>
 
-  <div class="etiqueta">
-    <div>
-      <div class="cabecera">
-        <img id="eLogo" src="" alt="Sonoelec" crossorigin="anonymous" onerror="this.style.display='none'">
-        <div class="titulo-etq">SONOELEC<br><span id="eOrden">ORDEN #0001</span></div>
-      </div>
-
-      <div class="bloque">
-        <div class="bloque-titulo">Para / Destinatario</div>
-        <div class="destinatario-nombre" id="eNombre">---</div>
-        <div class="dato"><b>CI/RUC:</b> <span id="eCedula">---</span></div>
-        <div class="dato"><b>Tel:</b> <span id="eTel">---</span></div>
-        <div class="dato"><b>Ciudad:</b> <span id="eCiudad">---</span></div>
-        <div class="dato"><b>Dirección:</b> <span id="eDir">---</span></div>
-        <div class="dato"><b>Referencia:</b> <span id="eRef">---</span></div>
-      </div>
-
-      <div class="bloque">
-        <div class="bloque-titulo">Detalle del paquete</div>
-        <div class="dato" id="eNota">1 bulto • Frágil</div>
-        <div class="dato" id="eProductos"></div>
+  <div class="label-sheet">
+    <div class="label-head">
+      <img src="https://raw.githubusercontent.com/johanjack9-max/sonoelec/ff0886de2795a4fcf1ea25f442ce2f9f6ecd0bc3/img/etiqueta-envios-sonoelec.png" alt="Sonoelec" />
+      <div class="order-box">
+        <div class="brand">SONOELEC</div>
+        <div class="code" id="lblOrden">SONO-000000</div>
       </div>
     </div>
 
-    <div class="pie">
-      <span id="eRemitente"><b>De:</b> Johan Ortiz - Sonoelec (Esmeraldas, Ecuador) • CI: 0802296640</span>
-      <span id="eWa"><b>WA:</b> 593979917676</span>
+    <div class="sec">
+      <div class="sec-title">PARA / DESTINATARIO</div>
+      <div class="dest-name" id="lblNombre">—</div>
+      <div class="dest-line">CI/RUC: <span id="lblCi">—</span></div>
+      <div class="dest-line">Tel: <span id="lblTel">—</span></div>
+      <div class="dest-line">Ciudad: <span id="lblCiudad">—</span></div>
+      <div class="dest-line">Dirección: <span id="lblDir">—</span></div>
+      <div class="dest-line">Referencia: <span id="lblRef">—</span></div>
+    </div>
+
+    <div class="sec">
+      <div class="sec-title">DETALLE DEL PAQUETE</div>
+      <div class="dest-line" id="lblNota">—</div>
+      <div class="dest-line" id="lblProd" style="margin-top:6px;"></div>
+    </div>
+
+    <div class="remitente">
+      De: Johan Ortiz - Sonoelec (Esmeraldas, Ecuador) • CI: 0802296640<br />
+      WA: 593979917676
     </div>
   </div>
 
   <script>
-    // Datos fijos del remitente (no editables por el cliente)
-    var REMITENTE_NOMBRE = "Johan Ortiz - Sonoelec (Esmeraldas, Ecuador)";
-    var REMITENTE_CI = "0802296640";
-    var REMITENTE_WA = "593979917676";
-    var REMITENTE_LOGO = "https://raw.githubusercontent.com/johanjack9-max/sonoelec/ff0886de2795a4fcf1ea25f442ce2f9f6ecd0bc3/img/etiqueta-envios-sonoelec.png";
+    const ADMIN_KEY = "sonoelec";
+    const WA_DESTINO = "593979917676";
+    const BASE_URL = "https://johanjack9-max.github.io/sonoelec/etiqueta_envio.html";
 
-    var params = new URLSearchParams(window.location.search);
-    var orden = params.get("orden") || ("SONO-" + String(Date.now()).slice(-6));
+    const fields = ["orden", "nombre", "ci", "tel", "ciudad", "dir", "ref", "nota", "prod"];
+    const el = (id) => document.getElementById(id);
 
-    function setVal(id, key, def) {
-      var el = document.getElementById(id);
-      if (params.has(key)) el.value = params.get(key);
-      else if (def !== undefined) el.value = def;
+    function generarCodigoOrden() {
+      const n = Math.floor(100000 + Math.random() * 900000);
+      return "SONO-" + n;
     }
 
-    setVal("fNombre", "nombre", "");
-    setVal("fCedula", "ci", "");
-    setVal("fTel", "tel", "");
-    setVal("fCiudad", "ciudad", "");
-    setVal("fDir", "dir", "");
-    setVal("fRef", "ref", "");
-    setVal("fNota", "nota", "1 bulto • Frágil");
-    setVal("fProductos", "prod", "");
-
-    function construirEnlace() {
-      var base = window.location.origin + window.location.pathname;
-      var q = new URLSearchParams({
-        orden: orden,
-        nombre: document.getElementById("fNombre").value.trim(),
-        ci: document.getElementById("fCedula").value.trim(),
-        tel: document.getElementById("fTel").value.trim(),
-        ciudad: document.getElementById("fCiudad").value.trim(),
-        dir: document.getElementById("fDir").value.trim(),
-        ref: document.getElementById("fRef").value.trim(),
-        nota: document.getElementById("fNota").value.trim(),
-        prod: document.getElementById("fProductos").value.trim()
-      });
-      return base + "?" + q.toString();
+    function construirUrl(incluirAdmin = false) {
+      const p = new URLSearchParams();
+      fields.forEach((k) => p.set(k, el(k).value.trim()));
+      if (incluirAdmin) p.set("admin", ADMIN_KEY);
+      return ${BASE_URL}?${p.toString()};
     }
 
-    function actualizarEtiqueta() {
-      document.getElementById("eOrden").textContent = orden;
-      document.getElementById("eRemitente").innerHTML =
-        "<b>De:</b> " + REMITENTE_NOMBRE + " • CI: " + REMITENTE_CI;
-      document.getElementById("eWa").innerHTML = "<b>WA:</b> " + REMITENTE_WA;
+    function render() {
+      const v = (id) => el(id).value.trim();
+      el("lblOrden").textContent = v("orden") || "SONO-000000";
+      el("lblNombre").textContent = v("nombre") || "—";
+      el("lblCi").textContent = v("ci") || "—";
+      el("lblTel").textContent = v("tel") || "—";
+      el("lblCiudad").textContent = v("ciudad") || "—";
+      el("lblDir").textContent = v("dir") || "—";
+      el("lblRef").textContent = v("ref") || "—";
+      el("lblNota").textContent = v("nota") || "—";
+      el("lblProd").textContent = v("prod") ? "Productos: " + v("prod") : "";
 
-      document.getElementById("eNombre").textContent = document.getElementById("fNombre").value.trim() || "---";
-      document.getElementById("eCedula").textContent = document.getElementById("fCedula").value.trim() || "---";
-      document.getElementById("eTel").textContent = document.getElementById("fTel").value.trim() || "---";
-      document.getElementById("eCiudad").textContent = document.getElementById("fCiudad").value.trim() || "---";
-      document.getElementById("eDir").textContent = document.getElementById("fDir").value.trim() || "---";
-      document.getElementById("eRef").textContent = document.getElementById("fRef").value.trim() || "---";
-      document.getElementById("eNota").textContent = document.getElementById("fNota").value.trim() || "---";
-
-      var prodTxt = document.getElementById("fProductos").value.trim();
-      var eProd = document.getElementById("eProductos");
-      eProd.textContent = prodTxt ? ("Items: " + prodTxt) : "";
-
-      var img = document.getElementById("eLogo");
-      img.style.display = "block";
-      img.src = REMITENTE_LOGO;
-
-      document.getElementById("linkGenerado").textContent = construirEnlace();
+      el("linkPreview").textContent = construirUrl(false);
     }
 
-    function copiarEnlace() {
-      var url = construirEnlace();
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(url);
+    function aplicarPermisosAdmin() {
+      const params = new URLSearchParams(window.location.search);
+      const btnPrint = el("btnPrint");
+      if (!btnPrint) return;
+
+      if (params.get("admin") === ADMIN_KEY) {
+        btnPrint.style.display = "inline-block";
+      } else {
+        btnPrint.remove();
       }
-      alert("Enlace copiado.");
     }
 
-    function enviarWhatsApp() {
-      actualizarEtiqueta();
-      var url = construirEnlace();
-      var prod = document.getElementById("fProductos").value.trim();
-      var msg =
-        "Hola Sonoelec, envío mis datos para despacho (" + orden + "):\n" +
-        "Nombre: " + document.getElementById("fNombre").value.trim() + "\n" +
-        "CI/RUC: " + document.getElementById("fCedula").value.trim() + "\n" +
-        "Tel: " + document.getElementById("fTel").value.trim() + "\n" +
-        "Ciudad: " + document.getElementById("fCiudad").value.trim() + "\n" +
-        "Dirección: " + document.getElementById("fDir").value.trim() + "\n" +
-        "Referencia: " + document.getElementById("fRef").value.trim() + "\n" +
-        "Nota: " + document.getElementById("fNota").value.trim() +
-        (prod ? ("\nProductos: " + prod) : "") +
-        "\nEtiqueta PDF: " + url;
-      window.open("https://wa.me/" + REMITENTE_WA + "?text=" + encodeURIComponent(msg), "_blank");
+    function cargarDesdeUrl() {
+      const params = new URLSearchParams(window.location.search);
+      fields.forEach((k) => {
+        if (params.has(k)) el(k).value = params.get(k);
+      });
+      if (!el("orden").value.trim()) {
+        el("orden").value = generarCodigoOrden();
+      }
     }
 
-    ["fNombre","fCedula","fTel","fCiudad","fDir","fRef","fNota","fProductos"].forEach(function(id){
-      document.getElementById(id).addEventListener("input", actualizarEtiqueta);
+    fields.forEach((k) => el(k).addEventListener("input", render));
+
+    el("btnNuevaOrden").addEventListener("click", () => {
+      el("orden").value = generarCodigoOrden();
+      render();
     });
 
-    actualizarEtiqueta();
+    el("btnWa").addEventListener("click", () => {
+      render();
+      const v = (id) => el(id).value.trim();
+      const urlRevision = construirUrl(false);
+      const texto = [
+        Hola Sonoelec, envío mis datos para despacho (${v("orden")}):,
+        Nombre: ${v("nombre")},
+        CI/RUC: ${v("ci")},
+        Tel: ${v("tel")},
+        Ciudad: ${v("ciudad")},
+        Dirección: ${v("dir")},
+        Referencia: ${v("ref")},
+        Nota: ${v("nota")},
+        v("prod") ? Productos: ${v("prod")} : "",
+        Abrir etiqueta para revisar: ${urlRevision}
+      ].filter(Boolean).join("\n");
+
+      const waUrl = https://api.whatsapp.com/send/?phone=${WA_DESTINO}&text=${encodeURIComponent(texto)};
+      window.open(waUrl, "_blank");
+    });
+
+    el("btnCopy").addEventListener("click", async () => {
+      render();
+      const url = construirUrl(false);
+      try {
+        await navigator.clipboard.writeText(url);
+        el("btnCopy").textContent = "¡Copiado!";
+        setTimeout(() => (el("btnCopy").textContent = "Copiar enlace"), 1500);
+      } catch {
+        prompt("Copia el enlace:", url);
+      }
+    });
+
+    cargarDesdeUrl();
+    aplicarPermisosAdmin();
+    render();
   </script>
 </body>
 </html>
