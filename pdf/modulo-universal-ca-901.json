@@ -1,0 +1,32 @@
+{
+  "id": "modulo-universal-ca-901",
+  "categoria": "Módulos de fuente universal LCD",
+  "nombre": "Módulo universal CA-901 (15\" a 46\" / 5 cables)",
+  "ref": "Módulo universal CA-901 oscilador y conmutador de fuente tv lcd (15\" a 46\")",
+  "precio": "Consultar",
+  "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/main/img/modulo-ca-901-1.png",
+  "fotos": [
+    "https://raw.githubusercontent.com/johanjack9-max/sonoelec/main/img/modulo-ca-901-1.png",
+    "https://raw.githubusercontent.com/johanjack9-max/sonoelec/main/img/modulo-ca-901-2.png",
+    "https://raw.githubusercontent.com/johanjack9-max/sonoelec/ec76a4eb5c3a18e8ddd52eb1ae8da0f5328b742f/img/modulo-ca901-3.png",
+    "https://raw.githubusercontent.com/johanjack9-max/sonoelec/924f23cd6ffc1466b83d9ef40dfd8f284340dd73/img/modulo-ca-901-4.png",
+    "https://raw.githubusercontent.com/johanjack9-max/sonoelec/ad041f0974b581c64bfec400823f206be9d1a6ec/img/modulo-ca-901-5.png"
+  ],
+  "especificaciones": [
+    "Módulo universal de reemplazo para fuentes conmutadas (SMPS) de 12V o 24V",
+    "Compatible con transistores de efecto de campo (FET / D) y transistores de potencia de película gruesa o internos (C)",
+    "Circuito normal de absorción anti-pico integrado para un rendimiento confiable y estable",
+    "Conexión directa a un condensador de filtro de alta potencia para mayor estabilidad",
+    "Opciones de cableado versátiles adaptables a diferentes configuraciones de fuente y transformadores",
+    "Instalación sencilla con fijación segura del módulo en el radiador o disipador original",
+    "Material: PCB + componentes electrónicos",
+    "Paso 1: Retire el transistor de conmutación original o el módulo grueso y fije este módulo de forma segura en el radiador original",
+    "Paso 2: Compruebe que el circuito de absorción anti-pico esté normal y que la carga secundaria del transformador no esté en cortocircuito",
+    "Paso 3: Conecte el cable rojo al punto de soldadura del polo C del transistor original (o polo D para transistores de efecto de campo)",
+    "Paso 4: Conecte el cable negro a tierra (terminal negativo del condensador de filtro de alta potencia)",
+    "Paso 5: Conecte el cable amarillo al terminal negativo del diodo rectificador secundario del transformador y al terminal positivo del condensador de filtro de la fuente principal (12V o 24V)",
+    "Contenido del paquete: 1 unidad (solo incluye el módulo, sin accesorios adicionales)",
+    "Nota: El color real puede variar ligeramente por la iluminación o la pantalla; margen de error de medición permitido de +/- 1 a 3 cm"
+  ],
+  "pdf_url": ""
+}
