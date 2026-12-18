@@ -1,6 +1,45 @@
 {
   "waNumero": "593979917676",
   "fondoPorDefecto": "fondo_sonoelec.jpg",
+  "urlDescarga": "https://sites.google.com/view/sonoelec",
+  "tituloBienvenida": "Bienvenidos a Sonoelec",
+  "lineasBienvenida": [
+    "Variedad en electrónica y",
+    "componentes con envíos a todo el Ecuador.",
+    "Consulta disponibilidad y precios directamente",
+    "por WhatsApp."
+  ],
+  "refBienvenida": "Ref: Variedad en electrónica - Envíos a todo el Ecuador",
+  "bannerOverlay": {
+    "texto": "",
+    "imagen": "",
+    "visible": true,
+    "carrusel": [],
+    "modoCarrusel": "auto",
+    "intervaloCarrusel": 3500
+  },
+  "bannersSeccion": {
+    "Página principal": {
+      "texto": "",
+      "imagen": "",
+      "visible": true,
+      "carrusel": [],
+      "modoCarrusel": "auto",
+      "intervaloCarrusel": 3500
+    }
+  },
+  "esloganesSeccion": {
+    "Página principal": {
+      "titulo": "Bienvenidos a Sonoelec",
+      "lineas": [
+        "Variedad en electrónica y",
+        "componentes con envíos a todo el Ecuador.",
+        "Consulta disponibilidad y precios directamente",
+        "por WhatsApp."
+      ],
+      "ref": "Ref: Variedad en electrónica - Envíos a todo el Ecuador"
+    }
+  },
   "secciones": [
     {
       "nombre": "Página principal",
@@ -45,279 +84,7 @@
     {
       "nombre": "Tarjetas amplificadas",
       "fondo": "fondo_sonoelec.jpg"
-    },
-    {
-      "nombre": "Módulos amplificados mp3",
-      "fondo": "fondo_sonoelec.jpg"
     }
   ],
-  "productos": [
-    {
-      "nombre": "Conector Micro USB Hembra",
-      "categoria": "Conectores USB para placas",
-      "ref": "Ref: 5 pines SMD (tipo V8) para soldar en placa",
-      "precio": "Consultar",
-      "imagen": "https://i.postimg.cc/fRfnFZGc/file-000000000d4881f5b1b2e92a259c05cb.png"
-    },
-    {
-      "nombre": "Conector Mini USB Hembra",
-      "categoria": "Conectores USB para placas",
-      "ref": "Ref: 5 pines SMD para montaje en placa electronica.",
-      "precio": "Consultar",
-      "imagen": "https://i.postimg.cc/0Q648qBQ/file-00000000072081f58b77b6e4f8140ef9.png"
-    },
-    {
-      "nombre": "Conector USB Tipo A Hembra",
-      "categoria": "Conectores USB para placas",
-      "ref": "Ref: Puerto estándar de 4 pines para placa",
-      "precio": "Consultar",
-      "imagen": "https://i.postimg.cc/hvLpj4by/file-00000000dd7481f5a567cdc8b743ff2a.png"
-    },
-    {
-      "nombre": "Tarjetas amplificadas",
-      "categoria": "Página principal",
-      "ref": "",
-      "precio": "Consultar",
-      "imagen": "https://github.com/johanjack9-max/sonoelec/blob/main/img/unnamed.jpg?raw=true"
-    },
-    {
-      "nombre": "Módulos amplificados mp3",
-      "categoria": "Página principal",
-      "ref": "",
-      "precio": "Consultar",
-      "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/8c6f40f485ab9447934b3e529b95b5522afae709/img/unnamed%20(1).jpg"
-    },
-    {
-      "nombre": "Módulos de fuente universal LCD",
-      "categoria": "Página principal",
-      "ref": "",
-      "precio": "Consultar",
-      "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/35e6ca1a464daf9f6c039a48873871a79b60143c/img/modulos%20de%20fuente%20universal%20lcd.jpg"
-    },
-    {
-      "nombre": "Condensadores axiales",
-      "categoria": "Página principal",
-      "ref": "",
-      "precio": "Consultar",
-      "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/929bf793d0ecdfa6688bb124576434919dfa0372/img/condensadores%20axiales.jpg"
-    },
-    {
-      "nombre": "Condensadores electrolíticos",
-      "categoria": "Página principal",
-      "ref": "",
-      "precio": "Consultar",
-      "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/28f377492ca4245cf4a7fc5852b437102fc7b260/img/condensadores%20electroliticos.jpg"
-    },
-    {
-      "nombre": "Interruptores y Switches",
-      "categoria": "Página principal",
-      "ref": "",
-      "precio": "Consultar",
-      "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/8865ee7c615dcd722f4aa51c0e47f3dd2abd5f89/img/interruptores%20y%20switches.jpg"
-    },
-    {
-      "nombre": "Potenciometro de Volumen",
-      "categoria": "Página principal",
-      "ref": "",
-      "precio": "Consultar",
-      "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/7f99607b6018544dcba01b9b332dcd27f07e80bb/img/potenciometro.jpg"
-    },
-    {
-      "nombre": "Conectores USB para placas",
-      "categoria": "Página principal",
-      "ref": "",
-      "precio": "Consultar",
-      "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/f00c3a0e4fd83fcd5f169606f77338bbc3c882d7/img/conectores%20usb.jpg"
-    },
-    {
-      "nombre": "Memorias  EEPROM",
-      "categoria": "Página principal",
-      "ref": "",
-      "precio": "Consultar",
-      "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/03e187d78f9b2e68a2fed685409e887c9fd37e5a/img/memorias%20eeprom.jpg"
-    },
-    {
-      "nombre": "Módulo Amplificador Estéreo 100W + 100W (8V–26V /  2-5A)",
-      "categoria": "Módulos amplificados mp3",
-      "ref": "Ref: Módulo Amplificado 2x100W con Doble Chip TPA3116, USB, Bluetooth, MP3 y Radio",
-      "precio": "Consultar",
-      "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/dca6f025a75f2d850fd02afcd3c65f6d13999f0f/img/Screenshot_20261215_121310_com.facebook.katana_edit_84130528205390.jpg"
-    },
-    {
-      "nombre": "Módulo Amplificador Estéreo MP3 160W",
-      "categoria": "Módulos amplificados mp3",
-      "ref": "Ref: Módulo Amplificador Estéreo 2x80W DC 8V-24V con USB, FM y Control (Solo Ecuador)",
-      "precio": "Consultar",
-      "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/09faa698c810a9b175b6c42b4555113ae3aa2587/img/modulo%20mp3%20160w%20principal.jpg"
-    },
-    {
-      "nombre": "Módulo Amplificador Estéreo mp3  80w",
-      "categoria": "Módulos amplificados mp3",
-      "ref": "Ref: Módulo Amplificador Estéreo 2x40W DC 8V-24V con Bluetooth 5.0, USB, TF, AUX, FM y Control Remoto (Solo Ecuador)",
-      "precio": "Consultar",
-      "imagen": "https://github.com/johanjack9-max/sonoelec/blob/main/img/modulo%2080w%20principal.jpg?raw=true"
-    },
-    {
-      "nombre": "Módulo Reproductor MP3 Bluetooth 5.0 USB/TF (no amplificado)",
-      "categoria": "Módulos amplificados mp3",
-      "ref": "Ref: Funciones: Bluetooth 5.0, reproductor MP3, radio FM, puerto USB, ranura para tarjeta TF/SD y control remoto",
-      "precio": "Consultar",
-      "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/e265d12b1757f833f6f25ce5798347649beee715/img/modulo%20mp3%20no%20am%20cuadrado%20pequ%C3%B1o%201.jpg"
-    },
-    {
-      "nombre": "Módulo reproductor MP3 Bluetooth / FM / USB / TF / MIC (no amplificado)",
-      "categoria": "Módulos amplificados mp3",
-      "ref": "Ref: Decodificador de audio digital con reproducción por Bluetooth, USB y tarjeta TF (hasta 32 GB, formato FAT32), radio FM",
-      "precio": "Consultar",
-      "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/c4a0930b36750b7aa6ab1323656434a647e79b76/img/m%C3%B3dulo%20no%20a%20pli%20mp3%20cuadrado%201.jpg"
-    },
-    {
-      "nombre": "Módulo universal CA-888 (15\" a 32\" / 5 cables)",
-      "categoria": "Módulos de fuente universal LCD",
-      "ref": "Ref: CA-888 • Módulo universal oscilador/conmutador para reparar fuentes conmutadas de TV LCD de 15\" a 32\" (5 cables)",
-      "precio": "Consultar",
-      "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/74c46590ed3b18666f3f16f8e2f7f514d0cfc4a0/img/modulo-ca-888-1.png"
-    },
-    {
-      "nombre": "Módulo universal CA-901 (15\" a 46\" / 5 cables)",
-      "categoria": "Módulos de fuente universal LCD",
-      "ref": "Ref: Módulo universal CA-901 oscilador y conmutador de fuente tv lcd (15\" a 46\")",
-      "precio": "Consultar",
-      "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/1f9ac40faadff7b220523acc8583c63b92bc01b4/img/modulo-ca-901-1.png"
-    },
-    {
-      "nombre": "Condensadores Axiales 225J / 250V (2.2uF)",
-      "categoria": "Condensadores axiales",
-      "ref": "Ref: Capacitores axiales 225J (2.2uF) POWER 250V. Envíos a todo el Ecuador",
-      "precio": "Consultar",
-      "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/215f487b139bd41e89ca51039de63217027f6f25/img/condensadores-axial-225-j.jpg"
-    },
-    {
-      "nombre": "Condensadores Axiales 335J / 250V (3.3uF)",
-      "categoria": "Condensadores axiales",
-      "ref": "Ref: Capacitores axiales 335J (3.3uF) 250V. Envíos a todo el Ecuador",
-      "precio": "Consultar",
-      "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/9792f46c71f34b3f66243ffd9853f5c9e8ec5cfe/img/condensadores-axial-335-j.png"
-    }
-  ],
-  "esloganesSeccion": {
-    "Página principal": {
-      "titulo": "Bienvenidos a Sonoelec",
-      "lineas": [
-        "Variedad en electrónica y",
-        "componentes con envíos a todo el Ecuador.",
-        "Consulta disponibilidad y precios directamente",
-        "por WhatsApp."
-      ],
-      "ref": "Ref: Variedad en electrónica - Envíos a todo el Ecuador"
-    },
-    "Conectores USB para placas": {
-      "titulo": "Puertos y conectores USB",
-      "lineas": [
-        "Nuestra tecnologia es lo mejor. Disponible en Mini USB, Micro USB y USB tipo A para proyectos audio y electrónica. Envíos a todo Ecuador."
-      ],
-      "ref": ""
-    },
-    "Módulos amplificados mp3": {
-      "titulo": "Módulos amplificados mp3",
-      "lineas": [
-        "Encuentra módulos decodificadores MP3, Bluetooth y amplificadores listos para conectar, ideales para armar o reparar tus equipos de sonido con excelente potencia y claridad."
-      ],
-      "ref": ""
-    },
-    "Módulos de fuente universal LCD": {
-      "titulo": "Modelos disponibles para reparación y adaptación en fuentes conmutadas de TV. LCD",
-      "lineas": [],
-      "ref": ""
-    },
-    "Condensadores axiales": {
-      "titulo": "Condensadores axiales",
-      "lineas": [
-        "Condensadores axiales para reparación de fuentes, audio y proyectos electrónicos."
-      ],
-      "ref": ""
-    }
-  },
-  "tituloBienvenida": "Bienvenidos a Sonoelec",
-  "lineasBienvenida": [
-    "Variedad en electrónica y",
-    "componentes con envíos a todo el Ecuador.",
-    "Consulta disponibilidad y precios directamente",
-    "por WhatsApp."
-  ],
-  "refBienvenida": "Ref: Variedad en electrónica - Envíos a todo el Ecuador",
-  "urlDescarga": "https://sites.google.com/view/sonoelec",
-  "bannerOverlay": {
-    "texto": "Electrónica y Componentes",
-    "imagen": "",
-    "visible": true,
-    "carrusel": [
-      "https://raw.githubusercontent.com/johanjack9-max/sonoelec/409ea553c97afd18adfc9e0ef8ad34cd9131b1e2/img/principal-fondo-1.png",
-      "https://raw.githubusercontent.com/johanjack9-max/sonoelec/258af3c4c108064bd2168f93098f63c398bfc052/img/principal-fondo-2.png",
-      "https://raw.githubusercontent.com/johanjack9-max/sonoelec/03adf14ec1498c798d5afb5802a561296bce0cdd/img/principal-fondo-3.jpg",
-      "https://raw.githubusercontent.com/johanjack9-max/sonoelec/8a651a586af16c8b2ce35c48e80aa7e80de2e64c/img/principal-fondo-4.png"
-    ],
-    "modoCarrusel": "auto",
-    "intervaloCarrusel": 3500
-  },
-  "bannersSeccion": {
-    "Página principal": {
-      "texto": "Electrónica y Componentes",
-      "imagen": "",
-      "visible": true,
-      "carrusel": [
-        "https://raw.githubusercontent.com/johanjack9-max/sonoelec/409ea553c97afd18adfc9e0ef8ad34cd9131b1e2/img/principal-fondo-1.png",
-        "https://raw.githubusercontent.com/johanjack9-max/sonoelec/258af3c4c108064bd2168f93098f63c398bfc052/img/principal-fondo-2.png",
-        "https://raw.githubusercontent.com/johanjack9-max/sonoelec/03adf14ec1498c798d5afb5802a561296bce0cdd/img/principal-fondo-3.jpg",
-        "https://raw.githubusercontent.com/johanjack9-max/sonoelec/8a651a586af16c8b2ce35c48e80aa7e80de2e64c/img/principal-fondo-4.png"
-      ],
-      "modoCarrusel": "auto",
-      "intervaloCarrusel": 3500
-    },
-    "Rastreo de Envíos": {
-      "texto": "Rastreo de Envíos",
-      "imagen": "https://i.postimg.cc/hGdWY0sT/envios.png",
-      "visible": true
-    },
-    "Memorias EEPROM": {
-      "texto": "",
-      "imagen": "",
-      "visible": true,
-      "carrusel": [],
-      "modoCarrusel": "auto",
-      "intervaloCarrusel": 3500
-    },
-    "Conectores USB para placas": {
-      "texto": "Conectores USB para placas",
-      "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/97b05ea2ff98836e454a0f99c01330f1f95d7040/img/conectores%20usb.png",
-      "visible": true,
-      "carrusel": [],
-      "modoCarrusel": "auto",
-      "intervaloCarrusel": 3500
-    },
-    "Módulos amplificados mp3": {
-      "texto": "Módulos amplificados mp3",
-      "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/7beec5b5199e79825b88acdbe68d169803277ab4/img/modulo-mp3-fondoo.png",
-      "visible": true,
-      "carrusel": [],
-      "modoCarrusel": "auto",
-      "intervaloCarrusel": 3500
-    },
-    "Módulos de fuente universal LCD": {
-      "texto": "Módulos de fuente universal LCD",
-      "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/140e46de2862d99ab2b49c30356f6bbfe680da60/img/modulo-univesal-fondo.png",
-      "visible": true,
-      "carrusel": [],
-      "modoCarrusel": "auto",
-      "intervaloCarrusel": 3500
-    },
-    "Condensadores axiales": {
-      "texto": "Condensadores axiales",
-      "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/6d4c3bff4249e1643ddd9131e4c667bcfbd5b0c2/img/condensadores-axiales-fondo.png",
-      "visible": true,
-      "carrusel": [],
-      "modoCarrusel": "auto",
-      "intervaloCarrusel": 3500
-    }
-  }
+  "productos": []
 }
