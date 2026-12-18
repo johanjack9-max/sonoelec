@@ -184,6 +184,20 @@
       "ref": "Ref: Módulo universal CA-901 oscilador y conmutador de fuente tv lcd (15\" a 46\")",
       "precio": "Consultar",
       "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/1f9ac40faadff7b220523acc8583c63b92bc01b4/img/modulo-ca-901-1.png"
+    },
+    {
+      "nombre": "Condensadores Axiales 225J / 250V (2.2uF)",
+      "categoria": "Condensadores axiales",
+      "ref": "Ref: Capacitores axiales 225J (2.2uF) POWER 250V. Envíos a todo el Ecuador",
+      "precio": "Consultar",
+      "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/215f487b139bd41e89ca51039de63217027f6f25/img/condensadores-axial-225-j.jpg"
+    },
+    {
+      "nombre": "Condensadores Axiales 335J / 250V (3.3uF)",
+      "categoria": "Condensadores axiales",
+      "ref": "Ref: Capacitores axiales 335J (3.3uF) 250V. Envíos a todo el Ecuador",
+      "precio": "Consultar",
+      "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/9792f46c71f34b3f66243ffd9853f5c9e8ec5cfe/img/condensadores-axial-335-j.png"
     }
   ],
   "esloganesSeccion": {
@@ -214,6 +228,13 @@
     "Módulos de fuente universal LCD": {
       "titulo": "Modelos disponibles para reparación y adaptación en fuentes conmutadas de TV. LCD",
       "lineas": [],
+      "ref": ""
+    },
+    "Condensadores axiales": {
+      "titulo": "Condensadores axiales",
+      "lineas": [
+        "Condensadores axiales para reparación de fuentes, audio y proyectos electrónicos."
+      ],
       "ref": ""
     }
   },
