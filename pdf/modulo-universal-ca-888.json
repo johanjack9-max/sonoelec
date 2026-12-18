@@ -1,0 +1,32 @@
+{
+  "id": "modulo-universal-ca-888",
+  "categoria": "Módulos de fuente universal LCD",
+  "nombre": "Módulo universal CA-888 (15\" a 32\" / 5 cables)",
+  "ref": "Módulos de fuente universal LCD • Ref: CA-888 • Módulo universal oscilador/conmutador para reparar fuentes conmutadas de TV LCD de 15\" a 32\" (5 cables)",
+  "precio": "Consultar",
+  "imagen": "https://github.com/johanjack9-max/sonoelec/blob/main/img/modulo-ca-888-1.png?raw=true",
+  "fotos": [
+    "https://github.com/johanjack9-max/sonoelec/blob/main/img/modulo-ca-888-1.png?raw=true",
+    "https://raw.githubusercontent.com/johanjack9-max/sonoelec/761fee04ec58aead89acc03eb1cb397f32b7d24e/img/modulo-ca-888-2.png",
+    "https://raw.githubusercontent.com/johanjack9-max/sonoelec/3ff97c702380d0f9c33073129aeb7b92baab0386/img/modulo-ca-888-3.png",
+    "https://raw.githubusercontent.com/johanjack9-max/sonoelec/ef419c805f60af7a23220f1f5bb5c6c696eee772/img/modulo-ca-888-4.png",
+    "https://raw.githubusercontent.com/johanjack9-max/sonoelec/4cf20cb4dfade3f80c04d3e4c1cc1b007930f328/img/modulo-ca-888-5.png"
+  ],
+  "especificaciones": [
+    "Modelo: ca888",
+    "Tamaño universal: 15-32 pulgadas",
+    "Se utiliza para resolver el problema de la falla de energía del monitor.",
+    "​Módulo 5 parámetros de cableado:",
+    "Cable amarillo: conectado al interruptor nivel D",
+    "Cable negro: conectado al polo negativo de un condensador de 300 V.",
+    "Línea roja: fuente de alimentación de 12-18V",
+    "Línea blanca: FB conectado al cuarto pin del optoacoplador",
+    "Línea Verde: Inicio",
+    "​Cable amarillo: DRAIN, terminal de control de potencia, conectado al terminal D del transistor de potencia MOS original de alta potencia, generalmente el pin medio del transistor de interruptor de alimentación.",
+    "​Conecte el cable negro al terminal negativo, que se puede conectar al terminal negativo del condensador filtrante en la placa de alimentación.",
+    "​Electrodo positivo de línea roja entre 12-18V",
+    "​Blanco: FB, retroalimentación de estabilización de voltaje, conectado al pin 4 del optoacoplador. Confirme ese el pin 3 del optoacoplador está conectado al suelo caliente. Si no es el optoacoplador debe conectar al suelo caliente y el circuito periférico del pin 4 necesita ser desconecta.",
+    "​Línea verde: inicio del pin y el conectarlo al terminal positivo de un condensador de 300 V"
+  ],
+  "pdf_url": ""
+}
