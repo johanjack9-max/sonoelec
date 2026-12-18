@@ -13,11 +13,12 @@
     label { font-size: 12px; font-weight: bold; display: block; margin-bottom: 4px; }
     input, textarea { width: 100%; padding: 8px; border: 1px solid #bbb; border-radius: 6px; font-size: 14px; }
     textarea { min-height: 72px; resize: vertical; }
-    .btns { margin-top: 12px; display: flex; gap: 8px; flex-wrap: wrap; }
+    .btns { margin-top: 12px; display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
     button { padding: 10px 14px; border: none; border-radius: 6px; cursor: pointer; font-weight: bold; font-size: 14px; }
     .btn-wa { background: #1ea952; color: #fff; }
-    .btn-pdf { background: #6b1d2f; color: #fff; }
+    .btn-pdf { background: #6b1d2f; color: #fff; display: none; }
     .btn-copy { background: #e5e7eb; color: #111; }
+    .btn-admin { background: #374151; color: #fff; }
     .link-box { margin-top: 10px; font-size: 12px; word-break: break-all; background: #f9fafb; padding: 8px; border-radius: 6px; border: 1px dashed #ccc; }
 
     .label-sheet { max-width: 520px; margin: 0 auto; background: #fff; border: 2px solid #111; padding: 14px; }
@@ -83,8 +84,9 @@
 
     <div class="btns">
       <button type="button" class="btn-wa" id="btnWa">Enviar datos + enlace por WhatsApp</button>
-      <button type="button" class="btn-pdf" id="btnPrint" onclick="window.print()" style="display:none;">Descargar / Imprimir PDF</button>
       <button type="button" class="btn-copy" id="btnCopy">Copiar enlace</button>
+      <button type="button" class="btn-admin" id="btnAdmin">Modo admin</button>
+      <button type="button" class="btn-pdf" id="btnPrint" onclick="window.print()">Descargar / Imprimir PDF</button>
     </div>
 
     <div class="link-box" id="linkPreview"></div>
@@ -150,12 +152,33 @@
       });
 
       const btnPrint = el("btnPrint");
-      if (btnPrint) {
-        if (params.get("admin") === ADMIN_KEY) {
-          btnPrint.style.display = "inline-block";
-        } else {
-          btnPrint.remove();
-        }
+      const btnAdmin = el("btnAdmin");
+
+      function activarAdminUI() {
+        if (btnPrint) btnPrint.style.display = "inline-block";
+        if (btnAdmin) btnAdmin.textContent = "Admin activo";
+      }
+
+      if (params.get("admin") === ADMIN_KEY || sessionStorage.getItem("sonoelec_admin") === "1") {
+        activarAdminUI();
+      }
+
+      if (btnAdmin) {
+        btnAdmin.addEventListener("click", function () {
+          if (sessionStorage.getItem("sonoelec_admin") === "1") {
+            sessionStorage.removeItem("sonoelec_admin");
+            if (btnPrint) btnPrint.style.display = "none";
+            btnAdmin.textContent = "Modo admin";
+            return;
+          }
+          const clave = prompt("Ingresa la clave de administrador:");
+          if (clave === ADMIN_KEY) {
+            sessionStorage.setItem("sonoelec_admin", "1");
+            activarAdminUI();
+          } else if (clave !== null) {
+            alert("Clave incorrecta.");
+          }
+        });
       }
 
       function construirUrl(incluirAdmin) {
