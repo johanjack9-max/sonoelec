@@ -18,7 +18,6 @@
     .btn-wa { background: #1ea952; color: #fff; }
     .btn-pdf { background: #6b1d2f; color: #fff; }
     .btn-copy { background: #e5e7eb; color: #111; }
-    .btn-code { background: #1f2937; color: #fff; padding: 7px 11px; font-size: 12px; }
     .link-box { margin-top: 10px; font-size: 12px; word-break: break-all; background: #f9fafb; padding: 8px; border-radius: 6px; border: 1px dashed #ccc; }
 
     .label-sheet { max-width: 520px; margin: 0 auto; background: #fff; border: 2px solid #111; padding: 14px; }
@@ -44,14 +43,9 @@
   <div class="panel" id="panelForm">
     <div class="panel-top">
       <h2 style="margin:0; font-size:18px;">Datos de envío • Etiqueta Sonoelec</h2>
-      <button type="button" class="btn-code" id="btnNuevaOrden">Nuevo código de orden</button>
     </div>
 
     <div class="grid">
-      <div>
-        <label for="orden">Código de orden</label>
-        <input id="orden" type="text" readonly />
-      </div>
       <div>
         <label for="nombre">Nombre del cliente</label>
         <input id="nombre" type="text" placeholder="Ej: Carlos Vera" />
@@ -128,105 +122,126 @@
   </div>
 
   <script>
-    const ADMIN_KEY = "sonoelec";
-    const WA_DESTINO = "593979917676";
-    const BASE_URL = "https://johanjack9-max.github.io/sonoelec/etiqueta_envio.html";
+    (function () {
+      const ADMIN_KEY = "sonoelec";
+      const WA_DESTINO = "593979917676";
+      const BASE_URL = "https://johanjack9-max.github.io/sonoelec/etiqueta_envio.html";
+      const inputIds = ["nombre", "ci", "tel", "ciudad", "dir", "ref", "nota", "prod"];
 
-    const fields = ["orden", "nombre", "ci", "tel", "ciudad", "dir", "ref", "nota", "prod"];
-    const el = (id) => document.getElementById(id);
-
-    function generarCodigoOrden() {
-      const n = Math.floor(100000 + Math.random() * 900000);
-      return "SONO-" + n;
-    }
-
-    function construirUrl(incluirAdmin = false) {
-      const p = new URLSearchParams();
-      fields.forEach((k) => p.set(k, el(k).value.trim()));
-      if (incluirAdmin) p.set("admin", ADMIN_KEY);
-      return ${BASE_URL}?${p.toString()};
-    }
-
-    function render() {
-      const v = (id) => el(id).value.trim();
-      el("lblOrden").textContent = v("orden") || "SONO-000000";
-      el("lblNombre").textContent = v("nombre") || "—";
-      el("lblCi").textContent = v("ci") || "—";
-      el("lblTel").textContent = v("tel") || "—";
-      el("lblCiudad").textContent = v("ciudad") || "—";
-      el("lblDir").textContent = v("dir") || "—";
-      el("lblRef").textContent = v("ref") || "—";
-      el("lblNota").textContent = v("nota") || "—";
-      el("lblProd").textContent = v("prod") ? "Productos: " + v("prod") : "";
-
-      el("linkPreview").textContent = construirUrl(false);
-    }
-
-    function aplicarPermisosAdmin() {
-      const params = new URLSearchParams(window.location.search);
-      const btnPrint = el("btnPrint");
-      if (!btnPrint) return;
-
-      if (params.get("admin") === ADMIN_KEY) {
-        btnPrint.style.display = "inline-block";
-      } else {
-        btnPrint.remove();
+      function el(id) {
+        return document.getElementById(id);
       }
-    }
 
-    function cargarDesdeUrl() {
+      function generarOrden() {
+        return "SONO-" + Math.floor(100000 + Math.random() * 900000);
+      }
+
       const params = new URLSearchParams(window.location.search);
-      fields.forEach((k) => {
-        if (params.has(k)) el(k).value = params.get(k);
+      let codigoOrden = (params.get("orden") || "").trim();
+      if (!codigoOrden) {
+        codigoOrden = generarOrden();
+      }
+
+      inputIds.forEach(function (id) {
+        const node = el(id);
+        if (node && params.has(id)) {
+          node.value = params.get(id);
+        }
       });
-      if (!el("orden").value.trim()) {
-        el("orden").value = generarCodigoOrden();
+
+      const btnPrint = el("btnPrint");
+      if (btnPrint) {
+        if (params.get("admin") === ADMIN_KEY) {
+          btnPrint.style.display = "inline-block";
+        } else {
+          btnPrint.remove();
+        }
       }
-    }
 
-    fields.forEach((k) => el(k).addEventListener("input", render));
-
-    el("btnNuevaOrden").addEventListener("click", () => {
-      el("orden").value = generarCodigoOrden();
-      render();
-    });
-
-    el("btnWa").addEventListener("click", () => {
-      render();
-      const v = (id) => el(id).value.trim();
-      const urlRevision = construirUrl(false);
-      const texto = [
-        Hola Sonoelec, envío mis datos para despacho (${v("orden")}):,
-        Nombre: ${v("nombre")},
-        CI/RUC: ${v("ci")},
-        Tel: ${v("tel")},
-        Ciudad: ${v("ciudad")},
-        Dirección: ${v("dir")},
-        Referencia: ${v("ref")},
-        Nota: ${v("nota")},
-        v("prod") ? Productos: ${v("prod")} : "",
-        Abrir etiqueta para revisar: ${urlRevision}
-      ].filter(Boolean).join("\n");
-
-      const waUrl = https://api.whatsapp.com/send/?phone=${WA_DESTINO}&text=${encodeURIComponent(texto)};
-      window.open(waUrl, "_blank");
-    });
-
-    el("btnCopy").addEventListener("click", async () => {
-      render();
-      const url = construirUrl(false);
-      try {
-        await navigator.clipboard.writeText(url);
-        el("btnCopy").textContent = "¡Copiado!";
-        setTimeout(() => (el("btnCopy").textContent = "Copiar enlace"), 1500);
-      } catch {
-        prompt("Copia el enlace:", url);
+      function construirUrl(incluirAdmin) {
+        const p = new URLSearchParams();
+        p.set("orden", codigoOrden);
+        inputIds.forEach(function (id) {
+          const node = el(id);
+          p.set(id, node ? node.value.trim() : "");
+        });
+        if (incluirAdmin) {
+          p.set("admin", ADMIN_KEY);
+        }
+        return BASE_URL + "?" + p.toString();
       }
-    });
 
-    cargarDesdeUrl();
-    aplicarPermisosAdmin();
-    render();
+      function val(id) {
+        const node = el(id);
+        return node ? node.value.trim() : "";
+      }
+
+      function render() {
+        el("lblOrden").textContent = codigoOrden;
+        el("lblNombre").textContent = val("nombre") || "—";
+        el("lblCi").textContent = val("ci") || "—";
+        el("lblTel").textContent = val("tel") || "—";
+        el("lblCiudad").textContent = val("ciudad") || "—";
+        el("lblDir").textContent = val("dir") || "—";
+        el("lblRef").textContent = val("ref") || "—";
+        el("lblNota").textContent = val("nota") || "—";
+        el("lblProd").textContent = val("prod") ? "Productos: " + val("prod") : "";
+        el("linkPreview").textContent = construirUrl(false);
+      }
+
+      inputIds.forEach(function (id) {
+        const node = el(id);
+        if (node) {
+          node.addEventListener("input", render);
+        }
+      });
+
+      const btnWa = el("btnWa");
+      if (btnWa) {
+        btnWa.addEventListener("click", function () {
+          render();
+          const urlRevision = construirUrl(false);
+          const lineas = [
+            "Hola Sonoelec, envío mis datos para despacho (" + codigoOrden + "):",
+            "Nombre: " + val("nombre"),
+            "CI/RUC: " + val("ci"),
+            "Tel: " + val("tel"),
+            "Ciudad: " + val("ciudad"),
+            "Dirección: " + val("dir"),
+            "Referencia: " + val("ref"),
+            "Nota: " + val("nota")
+          ];
+          if (val("prod")) {
+            lineas.push("Productos: " + val("prod"));
+          }
+          lineas.push("Abrir etiqueta para revisar: " + urlRevision);
+          const waUrl = "https://api.whatsapp.com/send/?phone=" + WA_DESTINO + "&text=" + encodeURIComponent(lineas.join("\n"));
+          window.open(waUrl, "_blank");
+        });
+      }
+
+      const btnCopy = el("btnCopy");
+      if (btnCopy) {
+        btnCopy.addEventListener("click", function () {
+          render();
+          const url = construirUrl(false);
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(url).then(function () {
+              btnCopy.textContent = "¡Copiado!";
+              setTimeout(function () {
+                btnCopy.textContent = "Copiar enlace";
+              }, 1500);
+            }).catch(function () {
+              prompt("Copia el enlace:", url);
+            });
+          } else {
+            prompt("Copia el enlace:", url);
+          }
+        });
+      }
+
+      render();
+    })();
   </script>
 </body>
 </html>
