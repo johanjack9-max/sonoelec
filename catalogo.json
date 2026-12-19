@@ -134,6 +134,13 @@
         "Tarjetas amplificadas de audio para proyectos y sistemas de sonido"
       ],
       "ref": ""
+    },
+    "Potenciometro de Volumen": {
+      "titulo": "Potenciometro de Volumen",
+      "lineas": [
+        "Potenciómetro de volumen para amplificadores, consolas, radios y equipos de audio."
+      ],
+      "ref": ""
     }
   },
   "secciones": [
