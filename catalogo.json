@@ -410,6 +410,13 @@
       "ref": "Ref: Control de Volumen  10k * Eje / Caña: Larga (estriada / media caña) ​Ref. 10 | Cód: AC/POT-103",
       "precio": "Consultar",
       "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/7642965fdce047a892a7995077eab482b25e7268/img/potenciometro-ca%C3%B1a-larga-negro-10k.png"
+    },
+    {
+      "nombre": "​Control de Volumen / Potenciómetro 50K con Interruptor",
+      "categoria": "Potenciometro de Volumen",
+      "ref": "Ref: Tipo: 6 Pines con switch (encendido/apagado)                     ​Ref. 10 | Cód: Poten-ver",
+      "precio": "Consultar",
+      "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/4474922768ab4ad57953f78270a3873e602aff86/img/poptemciometr-verde-1.jpg"
     }
   ]
 }
