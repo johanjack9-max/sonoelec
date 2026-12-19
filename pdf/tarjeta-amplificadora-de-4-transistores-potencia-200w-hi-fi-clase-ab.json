@@ -1,0 +1,22 @@
+{
+  "id": "tarjeta-amplificadora-de-4-transistores-potencia-200w-hi-fi-clase-ab",
+  "categoria": "Tarjetas amplificadas",
+  "nombre": "Tarjeta amplificadora de 4 transistores potencia 200W Hi-Fi Clase AB",
+  "ref": "200W Hi-Fi · Clase AB · Fuente simétrica (filtros 50V) · Requiere disipador",
+  "precio": "Consultar",
+  "imagen": "https://github.com/johanjack9-max/sonoelec/blob/main/img/arjeta-amplificadora-de-4-transistores-200W-Hi-Fi-1.png?raw=true",
+  "fotos": [
+    "https://github.com/johanjack9-max/sonoelec/blob/main/img/arjeta-amplificadora-de-4-transistores-200W-Hi-Fi-1.png?raw=true",
+    "https://raw.githubusercontent.com/johanjack9-max/sonoelec/e59648118584c48804fc0a1064163b0ddd1d7973/img/arjeta-amplificadora-de-4-transistores-200W-Hi-Fi-2.png",
+    "https://raw.githubusercontent.com/johanjack9-max/sonoelec/6265b76498fb6d68c43b2ab7c10fdd5ed8e3e8b5/img/arjeta-amplificadora-de-4-transistores-200W-Hi-Fi-3.png",
+    "https://raw.githubusercontent.com/johanjack9-max/sonoelec/20f6f306e2277a36b7b023f334b6198765033e3b/img/tarjeta-amplificadora-de-4-transistores-200W-Hi-Fi-4.jpg"
+  ],
+  "especificaciones": [
+    "Potencia: hasta 200W en etapa de potencia de alta fidelidad",
+    "Alimentación: fuente simétrica V+ GND V- con capacitores de filtro de 50V",
+    "Salida: para parlantes y bafles de potencia (requiere disipador en los transistores)",
+    "Ideal para armado y reparación de amplificadores de audio",
+    "Envíos a todo Ecuador - Consulta disponibilidad por WhatsApp"
+  ],
+  "pdf_url": ""
+}
