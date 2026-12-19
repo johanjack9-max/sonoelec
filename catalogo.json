@@ -89,6 +89,14 @@
       "carrusel": [],
       "modoCarrusel": "auto",
       "intervaloCarrusel": 3500
+    },
+    "Potenciometro de Volumen": {
+      "texto": "Potenciómetro de Volumen",
+      "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/50cd51a0a2d55fa1aade68fd347e2ac6f7b32df2/img/potenciomwtro-fondo.png",
+      "visible": true,
+      "carrusel": [],
+      "modoCarrusel": "auto",
+      "intervaloCarrusel": 3500
     }
   },
   "esloganesSeccion": {
