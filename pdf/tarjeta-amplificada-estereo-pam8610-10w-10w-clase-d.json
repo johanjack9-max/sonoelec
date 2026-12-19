@@ -1,0 +1,21 @@
+{
+  "id": "tarjeta-amplificada-estereo-pam8610-10w-10w-clase-d",
+  "categoria": "Tarjetas amplificadas",
+  "nombre": "Tarjeta amplificada estéreo PAM8610 10W+10W Clase D",
+  "ref": "Estéreo 10W+10W · DC 7.5V–15V · 1.5A–2A · 4–8 Ω · PAM8610",
+  "precio": "Consultar",
+  "imagen": "https://github.com/johanjack9-max/sonoelec/blob/main/img/tarjeta-amplificada-est%C3%A9reo-pam8610-1.png?raw=true",
+  "fotos": [
+    "https://github.com/johanjack9-max/sonoelec/blob/main/img/tarjeta-amplificada-est%C3%A9reo-pam8610-1.png?raw=true",
+    "https://raw.githubusercontent.com/johanjack9-max/sonoelec/92643375b5473d19c65c725d38edcfe42f7ec4a1/img/tarjeta-amplificada-est%C3%A9reo-pam8610-2.png"
+  ],
+  "especificaciones": [
+    "Potencia: 10W + 10W en 2 canales estéreo",
+    "Alimentación: DC 7.5V - 15V (recomendado 12V)",
+    "Amperaje recomendado: 1.5A a 2A",
+    "Impedancia de salida: 4 a 8 ohmios",
+    "Medidas ultra compactas: 25 mm x 30 mm",
+    "Envíos a todo Ecuador."
+  ],
+  "pdf_url": ""
+}
