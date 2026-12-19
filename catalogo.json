@@ -346,6 +346,20 @@
       "ref": "Ref: Alimentación: DC 12V – 26V  - Potencia según voltaje: 50W (12V) / 100W (20V) / 150W (24V)  - Relación señal/ruido (SNR): 100 dB",
       "precio": "Consultar",
       "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/a500cdbc8f6ee166318dcb9fbc4a90a0a786f24b/img/tarjeta-ampliducada-mono-tpa-3116-1.png"
+    },
+    {
+      "nombre": "Tarjeta amplificada mono TPA3118 60W Clase D",
+      "categoria": "Tarjetas amplificadas",
+      "ref": "Ref: Tarjeta amplificada mono TPA3118 60W Clase D  Potencia: hasta 60W en 1 canal mono  Alimentación: DC 8V - 24V  Amperaje recomendado: 2A a 3A",
+      "precio": "Consultar",
+      "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/0be9321baf91e4e2c3599f2e7c7c9241a2a8bc3b/img/tarjeta-amplificada-mono-toa3118-3.png"
+    },
+    {
+      "nombre": "Tarjeta amplificada estéreo PAM8610 10W+10W Clase D",
+      "categoria": "Tarjetas amplificadas",
+      "ref": "Ref: Tarjeta amplificada estéreo PAM8610 10W+10W Clase D  Potencia: 10W + 10W en 2 canales estéreo  Alimentación: DC 7.5V - 15V (recomendado 12V)",
+      "precio": "Consultar",
+      "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/b1493b747090875bf18802fe7c31c9b7f3f484ca/img/tarjeta-amplificada-est%C3%A9reo-pam8610-1.png"
     }
   ]
 }
