@@ -1,0 +1,25 @@
+{
+  "id": "tarjeta-amplificada-mono-tpa3116da-100w",
+  "categoria": "Tarjetas amplificadas",
+  "nombre": "Tarjeta amplificada mono TPA3116DA 100W (Clase D)",
+  "ref": "Mono 150W máx. · DC 12V–26V · TPA3116D2 · 77×73×16 mm",
+  "precio": "Consultar",
+  "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/main/img/tarjeta-ampliducada-mono-tpa-3116-1.png",
+  "fotos": [
+    "https://raw.githubusercontent.com/johanjack9-max/sonoelec/main/img/tarjeta-ampliducada-mono-tpa-3116-1.png",
+    "https://raw.githubusercontent.com/johanjack9-max/sonoelec/main/img/tarjeta-ampliducada-mono-tpa-3116-2.png",
+    "https://raw.githubusercontent.com/johanjack9-max/sonoelec/main/img/tarjeta-ampliducada-mono-tpa-3116-3.jpg"
+  ],
+  "especificaciones": [
+    "Alimentación: DC 12V – 26V",
+    "Potencia según voltaje: 50W (12V) / 100W (20V) / 150W (24V)",
+    "Relación señal/ruido (SNR): 100 dB",
+    "Características: canal único, preamplificador integrado, supresión de pop/impacto al encender mejorada y menor ruido en cable de audio",
+    "Material: metal",
+    "Color: rojo + dorado",
+    "Dimensiones: 77 × 73 × 16 mm",
+    "Incluye: 1 × placa amplificadora TPA3116D2 Mono 150W",
+    "Envíos a todo Ecuador - Consulta disponibilidad por WhatsApp"
+  ],
+  "pdf_url": ""
+}
