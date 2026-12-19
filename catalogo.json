@@ -318,6 +318,20 @@
       "ref": "Ref: Capacitores axiales 335J (3.3uF) 250V. Envíos a todo el Ecuador",
       "precio": "Consultar",
       "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/9792f46c71f34b3f66243ffd9853f5c9e8ec5cfe/img/condensadores-axial-335-j.png"
+    },
+    {
+      "nombre": "Módulo receptor de audio Bluetooth estéreo 5V",
+      "categoria": "Tarjetas amplificadas",
+      "ref": "Ref: Módulo receptor de audio Bluetooth estéreo 5V  Función: receptor inalámbrico de audio Bluetooth para proyectos y amplificadores",
+      "precio": "Consultar",
+      "imagen": "https://github.com/johanjack9-max/sonoelec/blob/main/img/tarjeta-receptor-bluetooth-estereo-1.png?raw=true"
+    },
+    {
+      "nombre": "Tarjeta amplificada estéreo TPA3116D2 120W+120W (Clase D)",
+      "categoria": "Tarjetas amplificadas",
+      "ref": "Ref: Tarjeta amplificada estéreo TPA3116D2 (Clase D)  Potencia: hasta 120W + 120W (2 canales estéreo, Left y Right)[span_1](start_span)[span_1](end_span)",
+      "precio": "Consultar",
+      "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/c83ac98ea6e6bde3d664291a62ea259016a9adc0/img/tarjeta-amplificada-estereo-tpa3116-1.jpg"
     }
   ]
 }
