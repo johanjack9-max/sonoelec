@@ -81,6 +81,14 @@
       "carrusel": [],
       "modoCarrusel": "auto",
       "intervaloCarrusel": 3500
+    },
+    "Tarjetas amplificadas": {
+      "texto": "Tarjetas amplificadas",
+      "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/dea272d0004af83b701222f67bbb6cb679fd809f/img/tarjetas-amplificdas-fondo.png",
+      "visible": true,
+      "carrusel": [],
+      "modoCarrusel": "auto",
+      "intervaloCarrusel": 3500
     }
   },
   "esloganesSeccion": {
