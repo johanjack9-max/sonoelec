@@ -1,0 +1,32 @@
+{
+  "id": "tarjeta-amplificada-mono-150w-2-transistores-2sc5200-2sa1943-hi-fi",
+  "categoria": "Tarjetas amplificadas",
+  "nombre": "Tarjeta amplificada mono 150W 2 transistores 2SC5200 + 2SA1943 Hi-Fi",
+  "ref": "Mono Hi-Fi · 2SC5200 + 2SA1943 · Offset <50 mV · Transistores desmontados",
+  "precio": "Consultar",
+  "imagen": "https://github.com/johanjack9-max/sonoelec/blob/main/img/tarjeta-amplificada-mono-150W-1.png?raw=true",
+  "fotos": [
+    "https://github.com/johanjack9-max/sonoelec/blob/main/img/tarjeta-amplificada-mono-150W-1.png?raw=true",
+    "https://raw.githubusercontent.com/johanjack9-max/sonoelec/90876336154e69e230933bb7ea365039729d2f9e/img/tarjeta-amplificada-mono-150W-2.jpg",
+    "https://raw.githubusercontent.com/johanjack9-max/sonoelec/65483f7bf897a18f6ec657f21569d914eeb8b16e/img/tarjeta-amplificada-mono-150W-3.jpg"
+  ],
+  "especificaciones": [
+    ". El ruido del interruptor es pequeño y no tiene mucho impacto en el altavoz. Se recomienda agregar un circuito de protección de bocina. El circuito de protección de bocina no puede recibir solo el ruido de impacto de la máquina de interruptor del amplificador de potencia, pero también evita que el CC de salida queme la bocina cuando el amplificador de potencia está dañado.",
+    "2. El ruido inferior es pequeño. Flotador cero pequeño, no necesita hacer ninguna depuración después de la instalación, la tensión de deriva cero de salida generalmente no supera 50 mV y es relativamente estable.",
+    "3. Depuración gratuita. Como la conexión es correcta, no es lo incorrecto, básicamente es un éxito, no es necesario ninguna depuración, los principiantes también tienen una tasa de éxito muy alta.",
+    "Nota:",
+    "1. 2SC5200 + 2SA1943 son piezas desmontadas, pero en buenas condiciones.",
+    "2. La placa PCB tiene cambio a negro, pero la función es igual.",
+    "Especificaciones:",
+    "- Voltaje de funcionamiento: Dual DC 10 - 45V recomendado Dual DC 35V",
+    "- Potencia de salida nominal: 100W (4 Ohm ± 35V)",
+    "- Máxima potencia de salida: 150W (4 Ohm ± 45V) enorme calor, no se recomienda",
+    "- Tamaño del PCB: 80 x 50 x 35 mm",
+    "- Paso: 5,08 mm",
+    "- Distancia del orificio entre dos tubos de alimentación: 47 mm",
+    "Paquete incluido:",
+    "1 placa amplificadora monoaudio.",
+    "Envíos a todo Ecuador"
+  ],
+  "pdf_url": ""
+}
