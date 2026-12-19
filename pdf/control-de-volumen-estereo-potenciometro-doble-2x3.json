@@ -1,0 +1,21 @@
+{
+  "id": "control-de-volumen-estereo-potenciometro-doble-2x3",
+  "categoria": "Potenciómetro de Volumen",
+  "nombre": "Control de Volumen Estéreo / Potenciómetro Doble 2x3 (10K - 20K)",
+  "ref": "10K / 20K (103/203) · Estéreo doble 2x3 (6 pines) · Eje estriado",
+  "precio": "Consultar",
+  "imagen": "https://github.com/johanjack9-max/sonoelec/blob/main/img/%C2%B4potenciometro-doble-50-100k.jpg?raw=true",
+  "fotos": [
+    "https://github.com/johanjack9-max/sonoelec/blob/main/img/%C2%B4potenciometro-doble-50-100k.jpg?raw=true",
+    "https://raw.githubusercontent.com/johanjack9-max/sonoelec/d111fc8a99023ca4be920018c133fe38150643ac/img/potenciometro-doble-3%7E2.jpg",
+    "https://raw.githubusercontent.com/johanjack9-max/sonoelec/b490659cc7f9c454c291b81f516d0bceacad5215/img/potenciometro-doble-2.png"
+  ],
+  "especificaciones": [
+    "Valores disponibles: 10KΩ (103) / 20KΩ (203)",
+    "* Tipo: Doble / Estéreo 2x3 pines (6 terminales en total)",
+    "* Eje: Estriado metálico con rosca y tuerca para montaje en panel",
+    "* Aplicación: Audio estéreo, amplificadores, preamplificadores y mezcladoras",
+    "​Ref. 10 | Cód: POT-2X3 (Indicar valor deseado al pedir)"
+  ],
+  "pdf_url": ""
+}
