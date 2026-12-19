@@ -431,6 +431,13 @@
       "ref": "Ref: Valores disponibles: 10KΩ (103) / 50KΩ (503) / 100KΩ (104",
       "precio": "Consultar",
       "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/a8d6a8f3f3d18c531f4868f2b6ec98f98f581405/img/potenciometro-simple-10-50-100k.jpg"
+    },
+    {
+      "nombre": "Control de Volumen Estéreo / Potenciómetro Doble 2x3 (10K - 20K)",
+      "categoria": "Potenciometro de Volumen",
+      "ref": "Ref: Valores disponibles: 10KΩ (103) / 20KΩ (203)  * Tipo: Doble / Estéreo 2x3 pines   ​Ref. 10 | Cód: POT-2X3 (Indicar valor deseado al pedir)",
+      "precio": "Consultar",
+      "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/69cdc012c4029c43e237e67383a1f916291d39bf/img/%C2%B4potenciometro-doble-10-20k.jpg"
     }
   ]
 }
