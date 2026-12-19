@@ -1,0 +1,20 @@
+{
+  "id": "control-de-volumen-potenciometro-10k-cana-larga",
+  "categoria": "Potenciómetro de Volumen",
+  "nombre": "Control de Volumen / Potenciómetro 10K - Caña Larga",
+  "ref": "10K · Caña larga (estriada / media caña) · 3 pines PCB · AC/POT-103",
+  "precio": "Consultar",
+  "imagen": "https://github.com/johanjack9-max/sonoelec/blob/main/img/potenciometro-ca%C3%B1a-larga-negro-10k.png?raw=true",
+  "fotos": [
+    "https://github.com/johanjack9-max/sonoelec/blob/main/img/potenciometro-ca%C3%B1a-larga-negro-10k.png?raw=true",
+    "https://raw.githubusercontent.com/johanjack9-max/sonoelec/731cefbb0ac0bc3fab327568d8a8b573e1f821b3/img/potenciometro-ca%C3%B1a-larga-negro-2.jpg",
+    "https://raw.githubusercontent.com/johanjack9-max/sonoelec/f81ef8e532e21536ad4cbb2a29cdc3e7e90fe054/img/potenciometro-ca%C3%B1a-larga-3.jpg"
+  ],
+  "especificaciones": [
+    "Control de Volumen  10k * Eje / Caña: Larga (estriada / media caña)",
+    "* Pines: 3 terminales verticales para placa (PCB)",
+    "* Aplicación: Control de volumen, tonos, mezcladoras y amplificadores",
+    "​Ref. 10 | Cód: AC/POT-103"
+  ],
+  "pdf_url": ""
+}
