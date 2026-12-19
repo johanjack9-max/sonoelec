@@ -1,0 +1,22 @@
+{
+  "id": "modulo-receptor-de-audio-bluetooth-estereo-5v",
+  "categoria": "Tarjetas amplificadas",
+  "nombre": "Módulo receptor de audio Bluetooth estéreo 5V",
+  "ref": "Estereo DC 5V 1A-2A Receptor Bluetooth",
+  "precio": "Consultar",
+  "imagen": "https://github.com/johanjack9-max/sonoelec/blob/main/img/tarjeta-receptor-bluetooth-estereo-1.png?raw=true",
+  "fotos": [
+    "https://github.com/johanjack9-max/sonoelec/blob/main/img/tarjeta-receptor-bluetooth-estereo-1.png?raw=true",
+    "https://raw.githubusercontent.com/johanjack9-max/sonoelec/de3e92610f97d75bad072922b8a85029a10a447b/img/tarjeta-receptor-bluetooth-3.png",
+    "https://raw.githubusercontent.com/johanjack9-max/sonoelec/0aef4d00bca4a1f5d762a37de801b7114b5ebce0/img/tarjeta-receptor-bluetooth-2.jpg"
+  ],
+  "especificaciones": [
+    "Módulo receptor de audio Bluetooth estéreo 5V",
+    "Función: receptor inalámbrico de audio Bluetooth para proyectos y amplificadores",
+    "Alimentación: DC 5V",
+    "Amperaje recomendado: 1A a 2A con filtro de alimentación limpio",
+    "Incluye diagrama de conexión y circuito de filtro de entrada",
+    "Envíos a todo Ecuador - Consulta disponibilidad por WhatsApp"
+  ],
+  "pdf_url": ""
+}
