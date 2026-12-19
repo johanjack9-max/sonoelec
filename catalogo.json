@@ -360,6 +360,20 @@
       "ref": "Ref: Tarjeta amplificada estéreo PAM8610 10W+10W Clase D  Potencia: 10W + 10W en 2 canales estéreo  Alimentación: DC 7.5V - 15V (recomendado 12V)",
       "precio": "Consultar",
       "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/b1493b747090875bf18802fe7c31c9b7f3f484ca/img/tarjeta-amplificada-est%C3%A9reo-pam8610-1.png"
+    },
+    {
+      "nombre": "Tarjeta amplificadora de 4 transistores potencia 200W Hi-Fi Clase AB",
+      "categoria": "Tarjetas amplificadas",
+      "ref": "Ref: Tarjeta amplificadora de potencia 200W Hi-Fi Clase AB  Potencia: hasta 200W en etapa de potencia de alta fidelidad  Alimentación: fuente simétrica V+ GND V- con capacitores de filtro de 50V",
+      "precio": "Consultar",
+      "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/44ec46ed1c96c9b7f518d3daab856b9f941466cc/img/arjeta-amplificadora-de-4-transistores-200W-Hi-Fi-1.png"
+    },
+    {
+      "nombre": "Tarjeta amplificada American Xtreme 200W de 4 transistores",
+      "categoria": "Tarjetas amplificadas",
+      "ref": "Ref: Tarjeta amplificada American Xtreme 200W de 4 transistores  Marca: American Xtreme  Potencia: 200W",
+      "precio": "Consultar",
+      "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/7ef52b5ad6786a18e285f0d67ab9a2dac906af49/img/tarjeta-amplificada-american-xtreme-200W-1.png"
     }
   ]
 }
