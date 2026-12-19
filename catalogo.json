@@ -332,6 +332,20 @@
       "ref": "Ref: Tarjeta amplificada estéreo TPA3116D2 (Clase D)  Potencia: hasta 120W + 120W (2 canales estéreo, Left y Right)[span_1](start_span)[span_1](end_span)",
       "precio": "Consultar",
       "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/c83ac98ea6e6bde3d664291a62ea259016a9adc0/img/tarjeta-amplificada-estereo-tpa3116-1.jpg"
+    },
+    {
+      "nombre": "Tarjeta preamplificadora de audio estéreo AD828",
+      "categoria": "Tarjetas amplificadas",
+      "ref": "Ref: Tarjeta preamplificadora de audio estéreo AD828  Función: preamplificador de señal de audio estéreo de alta fidelidad",
+      "precio": "Consultar",
+      "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/68a7e0ef21a6a6eee68eb4da4003c666c60941bd/img/tarjeta-preamplificadora-estereo-ad828-1.jpg"
+    },
+    {
+      "nombre": "Tarjeta amplificada mono TPA3116DA 100W (Clase D)",
+      "categoria": "Tarjetas amplificadas",
+      "ref": "Ref: Alimentación: DC 12V – 26V  - Potencia según voltaje: 50W (12V) / 100W (20V) / 150W (24V)  - Relación señal/ruido (SNR): 100 dB",
+      "precio": "Consultar",
+      "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/a500cdbc8f6ee166318dcb9fbc4a90a0a786f24b/img/tarjeta-ampliducada-mono-tpa-3116-1.png"
     }
   ]
 }
