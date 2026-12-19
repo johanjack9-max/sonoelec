@@ -1,0 +1,22 @@
+{
+  "id": "tarjeta-amplificada-american-xtreme-200w-de-4-transistores",
+  "categoria": "Tarjetas amplificadas",
+  "nombre": "Tarjeta amplificada American Xtreme 200W de 4 transistores",
+  "ref": "200W · American Xtreme · 4 transistores · Fuente simétrica",
+  "precio": "Consultar",
+  "imagen": "https://github.com/johanjack9-max/sonoelec/blob/main/img/tarjeta-amplificada-american-xtreme-200W-1.png?raw=true",
+  "fotos": [
+    "https://github.com/johanjack9-max/sonoelec/blob/main/img/tarjeta-amplificada-american-xtreme-200W-1.png?raw=true",
+    "https://raw.githubusercontent.com/johanjack9-max/sonoelec/ba3c4e075e83e083080fe8024b9b32508174048d/img/tarjeta-amplificada-american-xtreme-200W-2.jpg"
+  ],
+  "especificaciones": [
+    "Tarjeta amplificada American Xtreme 200W de 4 transistores",
+    "Marca: American Xtreme",
+    "Potencia: 200W",
+    "Configuración: etapa de potencia de 4 transistores con resistencias cerámicas y filtros principales en placa",
+    "Alimentación: fuente simétrica con rectificación y filtrado integrado",
+    "Uso: ideal para reparación y armado de cabinas activas y amplificadores de potencia",
+    "Envíos a todo Ecuador"
+  ],
+  "pdf_url": ""
+}
