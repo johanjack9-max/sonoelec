@@ -1,0 +1,21 @@
+{
+  "id": "tarjeta-amplificada-american-xtreme-100w-de-2-transistores",
+  "categoria": "Tarjetas amplificadas",
+  "nombre": "Tarjeta amplificada American Xtreme 100W de 2 transistores",
+  "ref": "100W · American Xtreme · 2 transistores · Filtros 63V",
+  "precio": "Consultar",
+  "imagen": "https://github.com/johanjack9-max/sonoelec/blob/main/img/tarjeta%20amplificada-american-Xtreme-100W-1.jpg?raw=true",
+  "fotos": [
+    "https://github.com/johanjack9-max/sonoelec/blob/main/img/tarjeta%20amplificada-american-Xtreme-100W-1.jpg?raw=true",
+    "https://raw.githubusercontent.com/johanjack9-max/sonoelec/97c181e609f420cf5795631200f632f191beefaf/img/tarjeta%20amplificada-american-Xtreme-100W-2.jpg"
+  ],
+  "especificaciones": [
+    "009 - Tarjeta amplificada American Xtreme 100W de 2 transistores",
+    "Marca: American Xtreme",
+    "Potencia: 100W",
+    "Configuración: etapa de potencia de 2 transistores con resistencias cerámicas y capacitores de filtro de 63V en placa",
+    "Uso: ideal para reparación y armado de cabinas activas y amplificadores de audio",
+    "Envíos a todo Ecuador"
+  ],
+  "pdf_url": ""
+}
