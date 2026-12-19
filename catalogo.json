@@ -403,6 +403,13 @@
       "ref": "Ref: Tarjeta amplificada American Xtreme 100W de 2 transistores  Marca: American Xtreme  Potencia: 100W  Configuración: etapa de potencia de 2 transistores con resistencias cerámicas y capacitores de filtro de 63V en placa",
       "precio": "Consultar",
       "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/2c0535c98b6ffbe0c5d0aed9092d394c6c81828e/img/tarjeta%20amplificada-american-Xtreme-100W-1.jpg"
+    },
+    {
+      "nombre": "Control de Volumen / Potenciómetro 10K - Caña Larga",
+      "categoria": "Potenciometro de Volumen",
+      "ref": "Ref: Control de Volumen  10k * Eje / Caña: Larga (estriada / media caña) ​Ref. 10 | Cód: AC/POT-103",
+      "precio": "Consultar",
+      "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/7642965fdce047a892a7995077eab482b25e7268/img/potenciometro-ca%C3%B1a-larga-negro-10k.png"
     }
   ]
 }
