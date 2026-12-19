@@ -1,0 +1,23 @@
+{
+  "id": "tarjeta-preamplificadora-de-audio-estereo-ad828",
+  "categoria": "Tarjetas amplificadas",
+  "nombre": "Tarjeta preamplificadora de audio estéreo AD828",
+  "ref": "Módulo crossover · DC 5V-15V · AD828 · 33×25 mm",
+  "precio": "Consultar",
+  "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/main/img/tarjeta-preamplificadora-estereo-ad828-1.jpg",
+  "fotos": [
+    "https://raw.githubusercontent.com/johanjack9-max/sonoelec/main/img/tarjeta-preamplificadora-estereo-ad828-1.jpg",
+    "https://raw.githubusercontent.com/johanjack9-max/sonoelec/main/img/tarjeta-preamplificadora-ad828-2.jpg"
+  ],
+  "especificaciones": [
+    "Chip: Amplificador operacional AD828 (proceso SMT completo)",
+    "Voltaje de funcionamiento: DC 5V–15V",
+    "Acoplamiento: Condensadores no polarizados de entrada y salida",
+    "Ganancia por defecto: ~5x (ajustable con resistencias R5 y R7)",
+    "Rango de ajuste: Resistencias de 5 kΩ a 47 kΩ (a mayor resistencia, mayor amplificación)",
+    "Modificación: Se puede retirar el SMD original y soldar resistencia THT en los pads reservados",
+    "Tamaño de la placa: 33 × 25 mm",
+    "Envíos a todo Ecuador - Consulta disponibilidad por WhatsApp"
+  ],
+  "pdf_url": ""
+}
