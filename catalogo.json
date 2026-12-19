@@ -374,6 +374,20 @@
       "ref": "Ref: Tarjeta amplificada American Xtreme 200W de 4 transistores  Marca: American Xtreme  Potencia: 200W",
       "precio": "Consultar",
       "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/7ef52b5ad6786a18e285f0d67ab9a2dac906af49/img/tarjeta-amplificada-american-xtreme-200W-1.png"
+    },
+    {
+      "nombre": "Tarjeta amplificada mono 150W 2 transistores 2SC5200 + 2SA1943 Hi-Fi",
+      "categoria": "Tarjetas amplificadas",
+      "ref": "Ref: Tarjeta amplificada mono 150W 2 transistores 2SC5200 + 2SA1943 Hi-Fi  Potencia: hasta 150W en 1 canal mono Hi-Fi",
+      "precio": "Consultar",
+      "imagen": "https://github.com/johanjack9-max/sonoelec/blob/main/img/tarjeta-amplificada-mono-150W-1.png?raw=true"
+    },
+    {
+      "nombre": "Tarjeta amplificada American Xtreme 100W de 2 transistores",
+      "categoria": "Tarjetas amplificadas",
+      "ref": "Ref: Tarjeta amplificada American Xtreme 100W de 2 transistores  Marca: American Xtreme  Potencia: 100W  Configuración: etapa de potencia de 2 transistores con resistencias cerámicas y capacitores de filtro de 63V en placa",
+      "precio": "Consultar",
+      "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/2c0535c98b6ffbe0c5d0aed9092d394c6c81828e/img/tarjeta%20amplificada-american-Xtreme-100W-1.jpg"
     }
   ]
 }
