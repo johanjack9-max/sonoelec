@@ -1,0 +1,22 @@
+{
+  "id": "tarjeta-amplificada-mono-tpa3118-60w-clase-d",
+  "categoria": "Tarjetas amplificadas",
+  "nombre": "Tarjeta amplificada mono TPA3118 60W Clase D",
+  "ref": "Mono 60W · DC 8V–24V · 2A–3A · 4–8 Ω · TPA3118",
+  "precio": "Consultar",
+  "imagen": "https://github.com/johanjack9-max/sonoelec/blob/main/img/tarjeta-amplificada-mono-toa3118-3.png?raw=true",
+  "fotos": [
+    "https://github.com/johanjack9-max/sonoelec/blob/main/img/tarjeta-amplificada-mono-toa3118-3.png?raw=true",
+    "https://raw.githubusercontent.com/johanjack9-max/sonoelec/0ea737e72ebe452c08417fba9fc3b1b02cc20e96/img/tarjeta-amplificada-mono-toa3118-1.png",
+    "https://raw.githubusercontent.com/johanjack9-max/sonoelec/bb2a1750a4ed1748d14d290a4aa0104539edb7e9/img/tarjeta-amplificada-mono-toa3118-2.png"
+  ],
+  "especificaciones": [
+    "Potencia: hasta 60W en 1 canal mono",
+    "Alimentación: DC 8V - 24V",
+    "Amperaje recomendado: 2A a 3A",
+    "Impedancia de salida: 4 a 8 ohmios",
+    "Diseño compacto ideal para proyectos de audio y parlantes portátiles",
+    "Envíos a todo Ecuador - Consulta disponibilidad por WhatsApp"
+  ],
+  "pdf_url": ""
+}
