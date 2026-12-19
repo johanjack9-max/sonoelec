@@ -4,11 +4,11 @@
   "nombre": "​Control de Volumen / Potenciómetro 50K con Interruptor",
   "ref": "50K (503) · 6 pines con switch · Eje estriado con rosca y tuerca",
   "precio": "Consultar",
-  "imagen": "https://github.com/johanjack9-max/sonoelec/blob/main/img/poptemciometr-verde-1.jpg?raw=true",
+  "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/main/img/poptemciometr-verde-1.jpg",
   "fotos": [
-    "https://github.com/johanjack9-max/sonoelec/blob/main/img/poptemciometr-verde-1.jpg?raw=true",
-    "https://github.com/johanjack9-max/sonoelec/blob/main/img/potenciometro-verde-2.jpg?raw=true",
-    "https://raw.githubusercontent.com/johanjack9-max/sonoelec/41f68703ed5dff6dbe75621da360eb24bc9e804e/img/potenciometro.verde-3.jpg"
+    "https://raw.githubusercontent.com/johanjack9-max/sonoelec/main/img/poptemciometr-verde-1.jpg",
+    "https://raw.githubusercontent.com/johanjack9-max/sonoelec/main/img/potenciometro-verde-2.jpg",
+    "https://raw.githubusercontent.com/johanjack9-max/sonoelec/main/img/potenciometro.verde-3.jpg"
   ],
   "especificaciones": [
     "Tipo: 6 Pines con switch (encendido/apagado)",
