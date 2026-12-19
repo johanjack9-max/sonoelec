@@ -424,6 +424,13 @@
       "ref": "Ref: Control de Volumen  50k * Eje / Caña: Larga (estriada / media caña)       ​Ref. 10 | Cód: AC/POT-503",
       "precio": "Consultar",
       "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/f1eb24b6a4c08110d932d3a80355ef4ad3b7a313/img/potenciometro-ca%C3%B1a-larga-negro-50k.png"
+    },
+    {
+      "nombre": "Control de Volumen / Potenciómetro Estándar 3 Pines (10K - 50K - 100K",
+      "categoria": "Potenciometro de Volumen",
+      "ref": "Ref: Valores disponibles: 10KΩ (103) / 50KΩ (503) / 100KΩ (104",
+      "precio": "Consultar",
+      "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/a8d6a8f3f3d18c531f4868f2b6ec98f98f581405/img/potenciometro-simple-10-50-100k.jpg"
     }
   ]
 }
