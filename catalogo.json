@@ -43,8 +43,8 @@
       "visible": true
     },
     "Memorias EEPROM": {
-      "texto": "",
-      "imagen": "",
+      "texto": "Memorias EEPROM",
+      "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/783a834b21cc88581098d5b01f85b22bb91c5cb3/img/memorias-eeprom-fondo.png",
       "visible": true,
       "carrusel": [],
       "modoCarrusel": "auto",
