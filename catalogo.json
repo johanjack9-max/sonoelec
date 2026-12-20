@@ -296,14 +296,7 @@
       "ref": "",
       "precio": "Consultar",
       "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/f00c3a0e4fd83fcd5f169606f77338bbc3c882d7/img/conectores%20usb.jpg"
-    },
-    {
-      "nombre": "Memorias  EEPROM",
-      "categoria": "Página principal",
-      "ref": "",
-      "precio": "Consultar",
-      "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/03e187d78f9b2e68a2fed685409e887c9fd37e5a/img/memorias%20eeprom.jpg"
-    },
+    },          
     {
       "nombre": "Módulo Amplificador Estéreo 100W + 100W (8V–26V /  2-5A)",
       "categoria": "Módulos amplificados mp3",
