@@ -97,6 +97,14 @@
       "carrusel": [],
       "modoCarrusel": "auto",
       "intervaloCarrusel": 3500
+    },
+    "Interruptores y Switches": {
+      "texto": "Interruptores y Switches",
+      "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/17b0da197229d9f7c5387e8bc461d098af46778a/img/interruptores-y-switches.png",
+      "visible": true,
+      "carrusel": [],
+      "modoCarrusel": "auto",
+      "intervaloCarrusel": 3500
     }
   },
   "esloganesSeccion": {
@@ -147,6 +155,13 @@
       "titulo": "Potenciometro de Volumen",
       "lineas": [
         "Potenciómetro de volumen para amplificadores, consolas, radios y equipos de audio."
+      ],
+      "ref": ""
+    },
+    "Interruptores y Switches": {
+      "titulo": "Interruptores y Switches",
+      "lineas": [
+        "Interruptores y switches para proyectos, paneles de control y equipos electrónicos."
       ],
       "ref": ""
     }
