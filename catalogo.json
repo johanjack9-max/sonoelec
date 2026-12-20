@@ -105,6 +105,14 @@
       "carrusel": [],
       "modoCarrusel": "auto",
       "intervaloCarrusel": 3500
+    },
+    "Condensadores electrolíticos": {
+      "texto": "Condensadores electrolíticos",
+      "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/c02d993078d2c909db58618c723ecf411d2c5815/img/condensadores-electroliticos.png",
+      "visible": true,
+      "carrusel": [],
+      "modoCarrusel": "auto",
+      "intervaloCarrusel": 3500
     }
   },
   "esloganesSeccion": {
@@ -161,7 +169,7 @@
     "Interruptores y Switches": {
       "titulo": "Interruptores y Switches",
       "lineas": [
-        "Interruptores y switches para proyectos, paneles de control y equipos electrónicos."
+        "Interruptores y switches para proyectos, paneles de control y equipCondensadores electrolíticos radiales de alta calidad para reparación de fuentes, amplificadores y electrónica en general.os electrónicos."
       ],
       "ref": ""
     }
