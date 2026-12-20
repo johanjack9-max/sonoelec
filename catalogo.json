@@ -108,7 +108,7 @@
     },
     "Memorias EEPROM": {
       "texto": "Memorias EEPROM",
-      "imagen": "https://github.com/johanjack9-max/sonoelec/blob/main/img/memorias-eeprom-fondo.png?raw=true",
+      "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/main/img/memorias-eeprom-fondo.png",
       "visible": true,
       "carrusel": [],
       "modoCarrusel": "auto",
@@ -169,7 +169,7 @@
     "Interruptores y Switches": {
       "titulo": "Interruptores y Switches",
       "lineas": [
-        "Interruptores y switches para proyectos, paneles de control y equipCondensadores electrolíticos radiales de alta calidad para reparación de fuentes, amplificadores y electrónica en general.os electrónicos."
+        "Interruptores y switches para proyectos, paneles de control y equipos electrónicos."
       ],
       "ref": ""
     },
@@ -183,7 +183,7 @@
     "Memorias EEPROM": {
       "titulo": "Encapsulado DIP para Reparación y Proyectos",
       "lineas": [
-        "Componentes originales DIP de 8 pines (serie 24Cxx, entre otras) para televisores, audio, placas y proyectos. . Envíos a todo el Ecuador."
+        "Componentes originales DIP de 8 pines (serie 24Cxx, entre otras) para televisores, audio, placas y proyectos. Envíos a todo el Ecuador."
       ],
       "ref": ""
     }
@@ -265,7 +265,7 @@
       "categoria": "Página principal",
       "ref": "",
       "precio": "Consultar",
-      "imagen": "https://github.com/johanjack9-max/sonoelec/blob/main/img/unnamed.jpg?raw=true"
+      "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/main/img/unnamed.jpg"
     },
     {
       "nombre": "Módulos amplificados mp3",
@@ -335,7 +335,7 @@
       "categoria": "Módulos amplificados mp3",
       "ref": "Ref: Módulo Amplificador Estéreo 2x40W DC 8V-24V con Bluetooth 5.0, USB, TF, AUX, FM y Control Remoto (Solo Ecuador)",
       "precio": "Consultar",
-      "imagen": "https://github.com/johanjack9-max/sonoelec/blob/main/img/modulo%2080w%20principal.jpg?raw=true"
+      "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/main/img/modulo%2080w%20principal.jpg"
     },
     {
       "nombre": "Módulo Reproductor MP3 Bluetooth 5.0 USB/TF (no amplificado)",
@@ -384,12 +384,12 @@
       "categoria": "Tarjetas amplificadas",
       "ref": "Ref: Módulo receptor de audio Bluetooth estéreo 5V  Función: receptor inalámbrico de audio Bluetooth para proyectos y amplificadores",
       "precio": "Consultar",
-      "imagen": "https://github.com/johanjack9-max/sonoelec/blob/main/img/tarjeta-receptor-bluetooth-estereo-1.png?raw=true"
+      "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/main/img/tarjeta-receptor-bluetooth-estereo-1.png"
     },
     {
       "nombre": "Tarjeta amplificada estéreo TPA3116D2 120W+120W (Clase D)",
       "categoria": "Tarjetas amplificadas",
-      "ref": "Ref: Tarjeta amplificada estéreo TPA3116D2 (Clase D)  Potencia: hasta 120W + 120W (2 canales estéreo, Left y Right)[span_1](start_span)[span_1](end_span)",
+      "ref": "Ref: Tarjeta amplificada estéreo TPA3116D2 (Clase D)  Potencia: hasta 120W + 120W (2 canales estéreo, Left y Right)",
       "precio": "Consultar",
       "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/c83ac98ea6e6bde3d664291a62ea259016a9adc0/img/tarjeta-amplificada-estereo-tpa3116-1.jpg"
     },
@@ -440,7 +440,7 @@
       "categoria": "Tarjetas amplificadas",
       "ref": "Ref: Tarjeta amplificada mono 150W 2 transistores 2SC5200 + 2SA1943 Hi-Fi  Potencia: hasta 150W en 1 canal mono Hi-Fi",
       "precio": "Consultar",
-      "imagen": "https://github.com/johanjack9-max/sonoelec/blob/main/img/tarjeta-amplificada-mono-150W-1.png?raw=true"
+      "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/main/img/tarjeta-amplificada-mono-150W-1.png"
     },
     {
       "nombre": "Tarjeta amplificada American Xtreme 100W de 2 transistores",
@@ -452,44 +452,44 @@
     {
       "nombre": "Control de Volumen / Potenciómetro 10K - Caña Larga",
       "categoria": "Potenciometro de Volumen",
-      "ref": "Ref: Control de Volumen  10k * Eje / Caña: Larga (estriada / media caña) ​Ref. 10 | Cód: AC/POT-103",
+      "ref": "Ref: Control de Volumen  10k * Eje / Caña: Larga (estriada / media caña) Ref. 10 | Cód: AC/POT-103",
       "precio": "Consultar",
       "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/7642965fdce047a892a7995077eab482b25e7268/img/potenciometro-ca%C3%B1a-larga-negro-10k.png"
     },
     {
-      "nombre": "​Control de Volumen / Potenciómetro 50K con Interruptor",
+      "nombre": "Control de Volumen / Potenciómetro 50K con Interruptor",
       "categoria": "Potenciometro de Volumen",
-      "ref": "Ref: Tipo: 6 Pines con switch (encendido/apagado)                     ​Ref. 10 | Cód: Poten-ver",
+      "ref": "Ref: Tipo: 6 Pines con switch (encendido/apagado)                     Ref. 10 | Cód: Poten-ver",
       "precio": "Consultar",
       "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/4474922768ab4ad57953f78270a3873e602aff86/img/poptemciometr-verde-1.jpg"
     },
     {
       "nombre": "Control de Volumen / Potenciómetro 50K - Caña Larga",
       "categoria": "Potenciometro de Volumen",
-      "ref": "Ref: Control de Volumen  50k * Eje / Caña: Larga (estriada / media caña)       ​Ref. 10 | Cód: AC/POT-503",
+      "ref": "Ref: Control de Volumen  50k * Eje / Caña: Larga (estriada / media caña)       Ref. 10 | Cód: AC/POT-503",
       "precio": "Consultar",
       "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/f1eb24b6a4c08110d932d3a80355ef4ad3b7a313/img/potenciometro-ca%C3%B1a-larga-negro-50k.png"
     },
     {
       "nombre": "Control de Volumen Estéreo / Potenciómetro Doble 2x3 (10K - 20K)",
       "categoria": "Potenciometro de Volumen",
-      "ref": "Ref: Valores disponibles: 10KΩ (103) / 20KΩ (203)  * Tipo: Doble / Estéreo 2x3 pines ​Ref. 10 | Cód: POT-2X3 (Indicar valor deseado al pedir)",
+      "ref": "Ref: Valores disponibles: 10KΩ (103) / 20KΩ (203)  * Tipo: Doble / Estéreo 2x3 pines Ref. 10 | Cód: POT-2X3 (Indicar valor deseado al pedir)",
       "precio": "Consultar",
-      "imagen": "https://github.com/johanjack9-max/sonoelec/blob/main/img/%C2%B4potenciometro-doble-50-100k.jpg?raw=true"
+      "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/main/img/%C2%B4potenciometro-doble-50-100k.jpg"
     },
     {
       "nombre": "Control de Volumen Estéreo / Potenciómetro Doble 2x3 - 50K - 100K",
       "categoria": "Potenciometro de Volumen",
-      "ref": "Ref: Valores disponibles: 50KΩ (503) / 100KΩ (104)  * Tipo: Doble / Estéreo 2x3 pines     ​Ref. 10 | Cód: POT-2X3-50/100",
+      "ref": "Ref: Valores disponibles: 50KΩ (503) / 100KΩ (104)  * Tipo: Doble / Estéreo 2x3 pines     Ref. 10 | Cód: POT-2X3-50/100",
       "precio": "Consultar",
-      "imagen": "https://github.com/johanjack9-max/sonoelec/blob/main/img/%C2%B4potenciometro-doble-10-20k.jpg?raw=true"
+      "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/main/img/%C2%B4potenciometro-doble-10-20k.jpg"
     },
     {
-      "nombre": "Control de Volumen / Potenciómetro Estándar 3 Pines (10K - 50K - 100K",
+      "nombre": "Control de Volumen / Potenciómetro Estándar 3 Pines (10K - 50K - 100K)",
       "categoria": "Potenciometro de Volumen",
-      "ref": "Ref: Valores disponibles: 10KΩ (103) / 50KΩ (503) / 100KΩ (104)  * Tipo: 3 Pines (Monofónico     ​Ref. 10 | Cód: POT-3P (Indicar valor deseado al pedir)",
+      "ref": "Ref: Valores disponibles: 10KΩ (103) / 50KΩ (503) / 100KΩ (104)  * Tipo: 3 Pines (Monofónico)     Ref. 10 | Cód: POT-3P (Indicar valor deseado al pedir)",
       "precio": "Consultar",
-      "imagen": "https://github.com/johanjack9-max/sonoelec/blob/main/img/potenciometro-simple-10-50-100k.jpg?raw=true"
+      "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/main/img/potenciometro-simple-10-50-100k.jpg"
     }
   ]
 }
