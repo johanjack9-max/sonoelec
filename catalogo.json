@@ -490,6 +490,13 @@
       "ref": "Ref: Valores disponibles: 10KΩ (103) / 50KΩ (503) / 100KΩ (104)  * Tipo: 3 Pines (Monofónico)     Ref. 10 | Cód: POT-3P (Indicar valor deseado al pedir)",
       "precio": "Consultar",
       "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/main/img/potenciometro-simple-10-50-100k.jpg"
+    },
+    {
+      "nombre": "Memorias EEPROM",
+      "categoria": "Página principal",
+      "ref": "",
+      "precio": "Consultar",
+      "imagen": "https://github.com/johanjack9-max/sonoelec/blob/main/img/memorias%20eeprom.jpg?raw=true"
     }
   ]
 }
