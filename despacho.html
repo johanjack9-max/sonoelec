@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SONOELEC — Orden de Despacho</title>
+  <style>
+    :root {
+      --azul: #1d4ed8;
+      --azul-oscuro: #0f172a;
+      --borde: #cbd5e1;
+      --fondo: #f1f5f9;
+    }
+    * { box-sizing: border-box; font-family: Arial, Helvetica, sans-serif; }
+    body { margin: 0; padding: 16px; background: var(--fondo); color: var(--azul-oscuro); }
+    .hoja {
+      max-width: 760px;
+      margin: 0 auto;
+      background: #fff;
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.12);
+    }
+    .cabecera {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 3px solid var(--azul);
+      padding-bottom: 12px;
+      margin-bottom: 14px;
+      gap: 12px;
+    }
+    .cabecera-izq {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .logo-sonoelec {
+      width: 54px;
+      height: 54px;
+      object-fit: contain;
+      border-radius: 8px;
+      border: 1px solid var(--borde);
+      padding: 3px;
+      background: #fff;
+      flex-shrink: 0;
+    }
+    .cabecera h1 { margin: 0; font-size: 20px; color: var(--azul); }
+    .meta { font-size: 13px; color: #475569; margin-top: 4px; }
+    .badge {
+      background: #dbeafe;
+      color: var(--azul);
+      font-weight: 700;
+      padding: 6px 10px;
+      border-radius: 8px;
+      font-size: 12px;
+      white-space: nowrap;
+    }
+    .datos-cliente {
+      background: #f8fafc;
+      border: 1px solid var(--borde);
+      border-radius: 8px;
+      padding: 10px 12px;
+      margin-bottom: 14px;
+      font-size: 14px;
+    }
+    table { width: 100%; border-collapse: collapse; margin-bottom: 14px; }
+    th, td { border: 1px solid var(--borde); padding: 9px 10px; text-align: left; font-size: 14px; }
+    th { background: #eff6ff; color: var(--azul-oscuro); }
+    .num { text-align: right; white-space: nowrap; }
+    .chk { text-align: center; width: 54px; }
+    .totales { text-align: right; font-size: 16px; font-weight: 700; margin-bottom: 16px; }
+    .acciones { display: flex; flex-wrap: wrap; gap: 10px; }
+    button {
+      border: 0;
+      border-radius: 8px;
+      padding: 10px 16px;
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .btn-imprimir { background: var(--azul); color: #fff; }
+    .btn-copiar { background: #e2e8f0; color: var(--azul-oscuro); }
+    .vacio { padding: 18px; text-align: center; color: #64748b; }
+    @media print {
+      body {
+        background: #fff;
+        padding: 0;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      .hoja { box-shadow: none; border-radius: 0; max-width: 100%; padding: 8px; }
+      .acciones { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="hoja">
+    <div class="cabecera">
+      <div class="cabecera-izq">
+        <img
+          class="logo-sonoelec"
+          src="https://github.com/johanjack9-max/sonoelec/blob/main/img/etiqueta-envios-sonoelec.png?raw=true"
+          alt="Logo Sonoelec"
+          onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='https://johanjack9-max.github.io/sonoelec/img/etiqueta-envios-sonoelec.png';}else{this.style.display='none';}"
+        />
+        <div>
+          <h1>SONOELEC — Orden de Despacho</h1>
+          <div class="meta" id="fechaHora"></div>
+        </div>
+      </div>
+      <div class="badge">REVISIÓN INTERNA</div>
+    </div>
+
+    <div class="datos-cliente">
+      <strong>Cliente / Ciudad:</strong> <span id="clienteTexto">Sin especificar</span>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th class="chk">Listo</th>
+          <th>Ref / Producto</th>
+          <th class="num">Cant.</th>
+          <th class="num">PVP</th>
+          <th class="num">Subtotal</th>
+        </tr>
+      </thead>
+      <tbody id="filasPedido"></tbody>
+    </table>
+
+    <div class="totales" id="totalPedido">Total: $0.00</div>
+
+    <div class="acciones">
+      <button class="btn-imprimir" onclick="window.print()">Imprimir / Guardar PDF</button>
+      <button class="btn-copiar" onclick="copiarChecklist()">Copiar checklist</button>
+    </div>
+  </div>
+
+  <script>
+    (function cargarPedido() {
+      const params = new URLSearchParams(window.location.search);
+      const cliente = params.get("cli") || "Sin especificar";
+      const rawItems = params.get("items") || "";
+
+      document.getElementById("fechaHora").textContent =
+        "Generado: " + new Date().toLocaleString("es-EC");
+      document.getElementById("clienteTexto").textContent = cliente;
+
+      const tbody = document.getElementById("filasPedido");
+      let total = 0;
+
+      if (!rawItems.trim()) {
+        tbody.innerHTML = '<tr><td colspan="5" class="vacio">No llegaron productos en el enlace.</td></tr>';
+        return;
+      }
+
+      const partes = rawItems.split(",").filter(Boolean);
+      partes.forEach((entry) => {
+        const [refEnc, cantStr, pvpStr] = entry.split(":");
+        const ref = decodeURIComponent(refEnc || "");
+        const cant = Math.max(1, parseInt(cantStr || "1", 10) || 1);
+        const pvp = parseFloat(pvpStr || "0") || 0;
+        const sub = cant * pvp;
+        total += sub;
+
+        const tr = document.createElement("tr");
+        tr.innerHTML = `
+          <td class="chk"><input type="checkbox" /></td>
+          <td><strong>${escapeHtml(ref)}</strong></td>
+          <td class="num">${cant}</td>
+          <td class="num">$${pvp.toFixed(2)}</td>
+          <td class="num">$${sub.toFixed(2)}</td>
+        `;
+        tbody.appendChild(tr);
+      });
+
+      document.getElementById("totalPedido").textContent = Total: $${total.toFixed(2)};
+    })();
+
+    function copiarChecklist() {
+      const cliente = document.getElementById("clienteTexto").textContent;
+      const filas = [...document.querySelectorAll("#filasPedido tr")];
+      const lineas = filas.map((tr) => {
+        const celdas = tr.querySelectorAll("td");
+        if (celdas.length < 5) return "";
+        const ref = celdas[1].innerText.trim();
+        const cant = celdas[2].innerText.trim();
+        const sub = celdas[4].innerText.trim();
+        return - [ ] ${ref} x${cant} (${sub});
+      }).filter(Boolean);
+
+      const texto = [
+        "DESPACHO SONOELEC",
+        "Cliente/Ciudad: " + cliente,
+        ...lineas,
+        document.getElementById("totalPedido").innerText
+      ].join("\n");
+
+      navigator.clipboard?.writeText(texto).then(() => {
+        alert("Checklist copiado.");
+      }).catch(() => {
+        prompt("Copia el checklist:", texto);
+      });
+    }
+
+    function escapeHtml(str) {
+      return str.replace(/[&<>"']/g, (m) => ({
+        "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+      }[m]));
+    }
+  </script>
+</body>
+</html>
