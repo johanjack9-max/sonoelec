@@ -1,214 +1,254 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SONOELEC — Orden de Despacho</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SONOELEC — Despacho</title>
+  <link rel="icon" type="image/png" href="https://johanjack9-max.github.io/sonoelec/img/etiqueta-envios-sonoelec.png">
   <style>
-    :root {
-      --azul: #1d4ed8;
-      --azul-oscuro: #0f172a;
-      --borde: #cbd5e1;
-      --fondo: #f1f5f9;
-    }
     * { box-sizing: border-box; font-family: Arial, Helvetica, sans-serif; }
-    body { margin: 0; padding: 16px; background: var(--fondo); color: var(--azul-oscuro); }
-    .hoja {
-      max-width: 760px;
-      margin: 0 auto;
-      background: #fff;
-      border-radius: 12px;
-      padding: 20px;
-      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.12);
+    body { margin: 0; padding: 18px; background: #0f172a; color: #111827; }
+    #hojaVenta {
+      max-width: 680px; margin: 20px auto; background: #ffffff; color: #111827;
+      padding: 24px; border-radius: 12px; box-shadow: 0 12px 32px rgba(0,0,0,.35);
     }
-    .cabecera {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      border-bottom: 3px solid var(--azul);
-      padding-bottom: 12px;
-      margin-bottom: 14px;
-      gap: 12px;
+    .nota-head {
+      display: flex; justify-content: space-between; align-items: center;
+      border-bottom: 2px solid #1e3a8a; padding-bottom: 10px;
     }
-    .cabecera-izq {
-      display: flex;
-      align-items: center;
-      gap: 12px;
+    .nota-brand { display: flex; align-items: center; gap: 12px; }
+    .nota-brand img {
+      width: 48px; height: 48px; max-width: 48px; max-height: 48px;
+      object-fit: contain; border-radius: 8px; background: #000; padding: 3px;
+      border: 1px solid #cbd5e1; flex-shrink: 0;
     }
-    .logo-sonoelec {
-      width: 54px;
-      height: 54px;
-      object-fit: contain;
-      border-radius: 8px;
-      border: 1px solid var(--borde);
-      padding: 3px;
-      background: #fff;
-      flex-shrink: 0;
+    .nota-brand h2 { margin: 0; color: #1e3a8a; font-size: 20px; }
+    .nota-inputs { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 14px 0; }
+    .nota-inputs input {
+      padding: 9px 10px; border: 1px solid #cbd5e1; border-radius: 8px;
+      background: #fff; color: #111827; font-size: 14px; width: 100%;
     }
-    .cabecera h1 { margin: 0; font-size: 20px; color: var(--azul); }
-    .meta { font-size: 13px; color: #475569; margin-top: 4px; }
-    .badge {
-      background: #dbeafe;
-      color: var(--azul);
-      font-weight: 700;
-      padding: 6px 10px;
-      border-radius: 8px;
-      font-size: 12px;
-      white-space: nowrap;
+    table { width: 100%; border-collapse: collapse; margin-top: 8px; }
+    th { border-bottom: 2px solid #1e3a8a; text-align: left; color: #1e3a8a; padding: 6px 4px; font-size: 14px; }
+    td { border-bottom: 1px solid #e5e7eb; padding: 6px 4px; font-size: 14px; }
+    button { padding: 10px 16px; border: 0; border-radius: 8px; font-weight: bold; cursor: pointer; }
+    .btn-qty { padding: 3px 8px; border-radius: 6px; background: #e2e8f0; color: #0f172a; font-weight: bold; }
+    .totales { margin-top: 16px; text-align: right; line-height: 1.85; font-size: 15px; }
+    .nota-foot {
+      margin-top: 14px; padding-top: 10px; border-top: 1px dashed #cbd5e1;
+      font-size: 13px; color: #4b5563; text-align: center;
     }
-    .datos-cliente {
-      background: #f8fafc;
-      border: 1px solid var(--borde);
-      border-radius: 8px;
-      padding: 10px 12px;
-      margin-bottom: 14px;
-      font-size: 14px;
-    }
-    table { width: 100%; border-collapse: collapse; margin-bottom: 14px; }
-    th, td { border: 1px solid var(--borde); padding: 9px 10px; text-align: left; font-size: 14px; }
-    th { background: #eff6ff; color: var(--azul-oscuro); }
-    .num { text-align: right; white-space: nowrap; }
-    .chk { text-align: center; width: 54px; }
-    .totales { text-align: right; font-size: 16px; font-weight: 700; margin-bottom: 16px; }
-    .acciones { display: flex; flex-wrap: wrap; gap: 10px; }
-    button {
-      border: 0;
-      border-radius: 8px;
-      padding: 10px 16px;
-      font-size: 14px;
-      font-weight: 700;
-      cursor: pointer;
-    }
-    .btn-imprimir { background: var(--azul); color: #fff; }
-    .btn-copiar { background: #e2e8f0; color: var(--azul-oscuro); }
-    .vacio { padding: 18px; text-align: center; color: #64748b; }
+    .nota-btns { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 16px; }
+    @media (max-width: 600px) { .nota-inputs { grid-template-columns: 1fr; } }
     @media print {
-      body {
-        background: #fff;
-        padding: 0;
-        -webkit-print-color-adjust: exact;
-        print-color-adjust: exact;
-      }
-      .hoja { box-shadow: none; border-radius: 0; max-width: 100%; padding: 8px; }
-      .acciones { display: none; }
+      body { padding: 0; background: #fff; }
+      #hojaVenta { box-shadow: none; border-radius: 0; max-width: 100%; padding: 8px; }
+      .nota-brand img { background: #fff; border-color: #1e3a8a; }
+      #lblEnv { color: #0284c7 !important; font-weight: 700 !important; }
+      .no-print { display: none !important; }
     }
   </style>
 </head>
 <body>
-  <div class="hoja">
-    <div class="cabecera">
-      <div class="cabecera-izq">
+  <div id="hojaVenta">
+    <div class="nota-head">
+      <div class="nota-brand">
         <img
-          class="logo-sonoelec"
-          src="https://github.com/johanjack9-max/sonoelec/blob/main/img/etiqueta-envios-sonoelec.png?raw=true"
+          src="https://johanjack9-max.github.io/sonoelec/img/etiqueta-envios-sonoelec.png"
           alt="Logo Sonoelec"
-          onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='https://johanjack9-max.github.io/sonoelec/img/etiqueta-envios-sonoelec.png';}else{this.style.display='none';}"
-        />
+          style="width:48px;height:48px;object-fit:contain;"
+          onerror="this.style.display='none'"
+        >
         <div>
-          <h1>SONOELEC — Orden de Despacho</h1>
-          <div class="meta" id="fechaHora"></div>
+          <h2>SONOELEC — Despacho</h2>
+          <small id="fechaNota" style="color:#4b5563;"></small>
         </div>
       </div>
-      <div class="badge">REVISIÓN INTERNA</div>
     </div>
 
-    <div class="datos-cliente">
-      <strong>Cliente / Ciudad:</strong> <span id="clienteTexto">Sin especificar</span>
+    <div class="nota-inputs no-print">
+      <input id="cliNombre" type="text" placeholder="Cliente / Ciudad (ej. Esmeraldas, Quito)">
+      <input id="envioCosto" type="number" step="0.01" min="0" value="0" placeholder="Envío manual opcional ($)" oninput="renderNota()">
     </div>
 
     <table>
       <thead>
         <tr>
-          <th class="chk">Listo</th>
           <th>Ref / Producto</th>
-          <th class="num">Cant.</th>
-          <th class="num">PVP</th>
-          <th class="num">Subtotal</th>
+          <th>Cant.</th>
+          <th>PVP</th>
+          <th>Subtotal</th>
+          <th class="no-print"></th>
         </tr>
       </thead>
-      <tbody id="filasPedido"></tbody>
+      <tbody id="tbodyNota"></tbody>
     </table>
 
-    <div class="totales" id="totalPedido">Total: $0.00</div>
+    <div class="totales">
+      <div>Subtotal productos: <strong id="lblSub">$0.00</strong></div>
+      <div>Envío: <strong id="lblEnv" style="color:#0284c7;">No incluido</strong></div>
+      <div style="font-size:20px;color:#1e3a8a;">Total: <strong id="lblTot">$0.00</strong></div>
+    </div>
 
-    <div class="acciones">
-      <button class="btn-imprimir" onclick="window.print()">Imprimir / Guardar PDF</button>
-      <button class="btn-copiar" onclick="copiarChecklist()">Copiar checklist</button>
+    <div class="nota-foot">
+      Sonoelec • WhatsApp: 0979917676 • Envíos a todo el Ecuador
+    </div>
+
+    <div class="nota-btns no-print">
+      <button type="button" onclick="enviarWhatsApp()" style="background:#16a34a;color:#fff;">Enviar por WhatsApp</button>
+      <button type="button" onclick="window.print()" style="background:#1e3a8a;color:#fff;">Imprimir / PDF</button>
+      <button type="button" onclick="limpiarNota()" style="background:#e5e7eb;color:#111827;">Vaciar</button>
     </div>
   </div>
 
   <script>
-    (function cargarPedido() {
-      const params = new URLSearchParams(window.location.search);
-      const cliente = params.get("cli") || "Sin especificar";
-      const rawItems = params.get("items") || "";
+    var WHATSAPP_NUM = "593979917676";
+    var notaItems = cargarInicial();
 
-      document.getElementById("fechaHora").textContent =
-        "Generado: " + new Date().toLocaleString("es-EC");
-      document.getElementById("clienteTexto").textContent = cliente;
+    function esc(v) {
+      return String(v == null ? "" : v)
+        .replace(/&/g, "&amp;").replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    }
 
-      const tbody = document.getElementById("filasPedido");
-      let total = 0;
+    function decodeSeguro(s) {
+      var out = String(s || "");
+      for (var i = 0; i < 2; i++) {
+        try {
+          var dec = decodeURIComponent(out);
+          if (dec === out) break;
+          out = dec;
+        } catch (e) { break; }
+      }
+      return out;
+    }
 
-      if (!rawItems.trim()) {
-        tbody.innerHTML = '<tr><td colspan="5" class="vacio">No llegaron productos en el enlace.</td></tr>';
-        return;
+    function cargarInicial() {
+      var params = new URLSearchParams(window.location.search);
+      var cli = params.get("cli") || params.get("cliente");
+      if (cli) {
+        setTimeout(function() {
+          var el = document.getElementById("cliNombre");
+          if (el) el.value = decodeSeguro(cli).trim();
+        }, 0);
+      }
+      var env = params.get("env") || params.get("envio");
+      if (env !== null && env !== "") {
+        var envNum = Math.max(0, parseFloat(String(env).replace(/[^0-9.]/g, "")) || 0);
+        setTimeout(function() {
+          var el = document.getElementById("envioCosto");
+          if (el) { el.value = envNum.toFixed(2); renderNota(); }
+        }, 0);
+      }
+      var rawItems = params.get("items") || params.get("productos") || "";
+      if (rawItems.trim()) {
+        var parsed = decodeSeguro(rawItems).split(",").filter(Boolean).map(function(entry, idx) {
+          var p = entry.split(":");
+          return {
+            key: "url_" + idx,
+            ref: decodeSeguro(p[0] || "Producto").trim(),
+            prod: "",
+            cant: Math.max(1, parseInt(p[1] || "1", 10) || 1),
+            pvp: Math.max(0, parseFloat(p[2] || "0") || 0)
+          };
+        });
+        if (parsed.length) {
+          try { localStorage.setItem("sonoelec_nota", JSON.stringify(parsed)); } catch (e) {}
+          return parsed;
+        }
+      }
+      try {
+        var raw = JSON.parse(localStorage.getItem("sonoelec_nota") || "[]");
+        return Array.isArray(raw) ? raw : [];
+      } catch (e) { return []; }
+    }
+
+    function guardarNota() {
+      try { localStorage.setItem("sonoelec_nota", JSON.stringify(notaItems)); } catch (e) {}
+    }
+
+    function cambiarCant(idx, delta) {
+      notaItems[idx].cant += delta;
+      if (notaItems[idx].cant <= 0) notaItems.splice(idx, 1);
+      guardarNota();
+      renderNota();
+    }
+
+    function eliminarItem(idx) {
+      notaItems.splice(idx, 1);
+      guardarNota();
+      renderNota();
+    }
+
+    function limpiarNota() {
+      notaItems = [];
+      guardarNota();
+      renderNota();
+    }
+
+    function calcularTotales() {
+      var sub = notaItems.reduce(function(a, b) { return a + ((parseFloat(b.pvp) || 0) * (parseInt(b.cant, 10) || 1)); }, 0);
+      var env = Math.max(0, parseFloat(document.getElementById("envioCosto").value || "0") || 0);
+      return { sub: sub, env: env, tot: sub + env };
+    }
+
+    function renderNota() {
+      document.getElementById("fechaNota").textContent = new Date().toLocaleString("es-EC");
+      var tbody = document.getElementById("tbodyNota");
+      if (!notaItems.length) {
+        tbody.innerHTML = '<tr><td colspan="5" style="text-align:center;color:#6b7280;padding:16px;">Sin productos.</td></tr>';
+      } else {
+        tbody.innerHTML = notaItems.map(function(it, idx) {
+          var pvp = parseFloat(it.pvp) || 0;
+          var cant = parseInt(it.cant, 10) || 1;
+          return '<tr>' +
+            '<td><strong>' + esc(it.ref) + '</strong>' + (it.prod ? '<br><small style="color:#4b5563;">' + esc(it.prod) + '</small>' : '') + '</td>' +
+            '<td style="white-space:nowrap;">' +
+              '<button class="btn-qty no-print" type="button" onclick="cambiarCant(' + idx + ', -1)">-</button>' +
+              '<span style="margin:0 6px;">' + cant + '</span>' +
+              '<button class="btn-qty no-print" type="button" onclick="cambiarCant(' + idx + ', 1)">+</button>' +
+            '</td>' +
+            '<td>$' + pvp.toFixed(2) + '</td>' +
+            '<td>$' + (pvp * cant).toFixed(2) + '</td>' +
+            '<td class="no-print"><button class="btn-qty" type="button" onclick="eliminarItem(' + idx + ')">🗑️</button></td>' +
+          '</tr>';
+        }).join("");
       }
 
-      const partes = rawItems.split(",").filter(Boolean);
-      partes.forEach((entry) => {
-        const [refEnc, cantStr, pvpStr] = entry.split(":");
-        const ref = decodeURIComponent(refEnc || "");
-        const cant = Math.max(1, parseInt(cantStr || "1", 10) || 1);
-        const pvp = parseFloat(pvpStr || "0") || 0;
-        const sub = cant * pvp;
-        total += sub;
+      var t = calcularTotales();
+      var lblEnv = document.getElementById("lblEnv");
+      document.getElementById("lblSub").textContent = "$" + t.sub.toFixed(2);
+      if (t.env > 0) {
+        lblEnv.textContent = "$" + t.env.toFixed(2);
+        lblEnv.style.color = "#0f172a";
+      } else {
+        lblEnv.textContent = "No incluido";
+        lblEnv.style.color = "#0284c7";
+      }
+      document.getElementById("lblTot").textContent = "$" + t.tot.toFixed(2);
+    }
 
-        const tr = document.createElement("tr");
-        tr.innerHTML = `
-          <td class="chk"><input type="checkbox" /></td>
-          <td><strong>${escapeHtml(ref)}</strong></td>
-          <td class="num">${cant}</td>
-          <td class="num">$${pvp.toFixed(2)}</td>
-          <td class="num">$${sub.toFixed(2)}</td>
-        `;
-        tbody.appendChild(tr);
+    function enviarWhatsApp() {
+      if (!notaItems.length) return;
+      var cli = (document.getElementById("cliNombre").value || "Sin especificar").trim();
+      var t = calcularTotales();
+      var lineas = notaItems.map(function(it) {
+        var pvp = parseFloat(it.pvp) || 0;
+        var cant = parseInt(it.cant, 10) || 1;
+        return "• " + cant + "x " + it.ref + " ($" + pvp.toFixed(2) + ") = $" + (cant * pvp).toFixed(2);
       });
-
-      document.getElementById("totalPedido").textContent = Total: $${total.toFixed(2)};
-    })();
-
-    function copiarChecklist() {
-      const cliente = document.getElementById("clienteTexto").textContent;
-      const filas = [...document.querySelectorAll("#filasPedido tr")];
-      const lineas = filas.map((tr) => {
-        const celdas = tr.querySelectorAll("td");
-        if (celdas.length < 5) return "";
-        const ref = celdas[1].innerText.trim();
-        const cant = celdas[2].innerText.trim();
-        const sub = celdas[4].innerText.trim();
-        return - [ ] ${ref} x${cant} (${sub});
-      }).filter(Boolean);
-
-      const texto = [
-        "DESPACHO SONOELEC",
-        "Cliente/Ciudad: " + cliente,
-        ...lineas,
-        document.getElementById("totalPedido").innerText
+      var msg = [
+        "DESPACHO — SONOELEC",
+        "Cliente/Ciudad: " + cli,
+        lineas.join("\n"),
+        "Envío: " + (t.env > 0 ? "$" + t.env.toFixed(2) : "No incluido"),
+        "Total: $" + t.tot.toFixed(2),
+        window.location.href
       ].join("\n");
-
-      navigator.clipboard?.writeText(texto).then(() => {
-        alert("Checklist copiado.");
-      }).catch(() => {
-        prompt("Copia el checklist:", texto);
-      });
+      window.open("https://wa.me/" + WHATSAPP_NUM + "?text=" + encodeURIComponent(msg), "_blank");
     }
 
-    function escapeHtml(str) {
-      return str.replace(/[&<>"']/g, (m) => ({
-        "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
-      }[m]));
-    }
+    renderNota();
   </script>
 </body>
 </html>
