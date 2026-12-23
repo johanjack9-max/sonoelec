@@ -497,6 +497,13 @@
       "ref": "",
       "precio": "Consultar",
       "imagen": "https://github.com/johanjack9-max/sonoelec/blob/main/img/memorias%20eeprom.jpg?raw=true"
+    },
+    {
+      "nombre": "Módulo Elevador / Refuerzo DC-DC XL6009 ( Boost Ajustable)",
+      "categoria": "Módulos de fuente universal LCD",
+      "ref": "Ref: XL6009-BOOST | 3-32V a 5-35V DC 4A",
+      "precio": "Consultar",
+      "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/d1914ba2484de7c3bb287f830d306abdac0bc3ef/img/m%C3%B3dulo-elevador-boost-1.png"
     }
   ]
 }
