@@ -123,6 +123,11 @@
       return out;
     }
 
+    function splitPipeParam(paramVal) {
+      if (!paramVal) return [];
+      return decodeSeguro(paramVal).split("|").map(function(v) { return decodeSeguro(v).trim(); });
+    }
+
     function cargarInicial() {
       var params = new URLSearchParams(window.location.search);
       var cli = params.get("cli") || params.get("cliente");
@@ -141,15 +146,10 @@
         }, 0);
       }
 
-      var rawNamesParam = params.get("names") || params.get("nombres") || "";
-      var namesList = rawNamesParam
-        ? decodeSeguro(rawNamesParam).split("|").map(function(n) { return decodeSeguro(n).trim(); })
-        : [];
-
-      var rawBoxesParam = params.get("boxes") || params.get("cajas") || "";
-      var boxesList = rawBoxesParam
-        ? decodeSeguro(rawBoxesParam).split("|").map(function(b) { return decodeSeguro(b).trim(); })
-        : [];
+      var namesList = splitPipeParam(params.get("names") || params.get("nombres") || "");
+      var boxesList = splitPipeParam(params.get("boxes") || params.get("cajas") || "");
+      var refBoxesList = splitPipeParam(params.get("refboxes") || params.get("ref_cajas") || "");
+      var locsList = splitPipeParam(params.get("locs") || params.get("ubicaciones") || "");
 
       var rawItems = params.get("items") || params.get("productos") || "";
       if (rawItems.trim()) {
@@ -158,12 +158,16 @@
           var ref = decodeSeguro(p[0] || "Producto").trim();
           var nom = (namesList[idx] || "").trim();
           var caja = (boxesList[idx] || decodeSeguro(p[3] || "")).trim();
+          var refCaja = (refBoxesList[idx] || "").trim();
+          var ubicacion = (locsList[idx] || "").trim();
           return {
             key: "url_" + idx,
             ref: ref,
             prod: nom,
             nombre: nom,
             caja: caja,
+            refCaja: refCaja,
+            ubicacion: ubicacion,
             cant: Math.max(1, parseInt(p[1] || "1", 10) || 1),
             pvp: Math.max(0, parseFloat(p[2] || "0") || 0)
           };
@@ -219,13 +223,18 @@
           var cant = parseInt(it.cant, 10) || 1;
           var ref = String(it.ref || it.codigo || "").trim();
           var nom = String(it.prod || it.producto || it.nombre || ref || "Producto").trim();
-          var caja = String(it.caja || it.refCaja || it.ubicacion || "").trim();
+          var caja = String(it.caja || "").trim();
+          var refCaja = String(it.refCaja || it.ref_caja || "").trim();
+          var ubicacion = String(it.ubicacion || it.ubi || "").trim();
           var mostrarRef = ref && ref.toUpperCase() !== nom.toUpperCase();
-          var mostrarCaja = caja ? '<br><small class="caja-info" style="color:#0369a1;">Caja: ' + esc(caja) + '</small>' : '';
+          var extrasHtml = "";
+          if (caja) extrasHtml += '<br><small class="caja-info" style="color:#0369a1;">Caja: ' + esc(caja) + '</small>';
+          if (refCaja) extrasHtml += '<br><small class="caja-info" style="color:#0369a1;">Ref. Caja: ' + esc(refCaja) + '</small>';
+          if (ubicacion) extrasHtml += '<br><small class="caja-info" style="color:#0f766e;">Ubicación: ' + esc(ubicacion) + '</small>';
           return '<tr>' +
             '<td><strong>' + esc(nom) + '</strong>' +
               (mostrarRef ? '<br><small style="color:#4b5563;">Ref: ' + esc(ref) + '</small>' : '') +
-              mostrarCaja +
+              extrasHtml +
             '</td>' +
             '<td style="white-space:nowrap;">' +
               '<button class="btn-qty no-print" type="button" onclick="cambiarCant(' + idx + ', -1)">-</button>' +
@@ -261,10 +270,16 @@
         var cant = parseInt(it.cant, 10) || 1;
         var ref = String(it.ref || it.codigo || "").trim();
         var nom = String(it.prod || it.producto || it.nombre || ref || "Producto").trim();
-        var caja = String(it.caja || it.refCaja || it.ubicacion || "").trim();
+        var caja = String(it.caja || "").trim();
+        var refCaja = String(it.refCaja || it.ref_caja || "").trim();
+        var ubicacion = String(it.ubicacion || it.ubi || "").trim();
         var refTxt = (ref && ref.toUpperCase() !== nom.toUpperCase()) ? " (Ref: " + ref + ")" : "";
-        var cajaTxt = caja ? " [Caja: " + caja + "]" : "";
-        return "• " + cant + "x " + nom + refTxt + cajaTxt + " ($" + pvp.toFixed(2) + ") = $" + (cant * pvp).toFixed(2);
+        var partes = [];
+        if (caja) partes.push("Caja: " + caja);
+        if (refCaja) partes.push("Ref. Caja: " + refCaja);
+        if (ubicacion) partes.push("Ubi: " + ubicacion);
+        var extraTxt = partes.length ? " [" + partes.join(" | ") + "]" : "";
+        return "• " + cant + "x " + nom + refTxt + extraTxt + " ($" + pvp.toFixed(2) + ") = $" + (cant * pvp).toFixed(2);
       });
       var msg = [
         "DESPACHO — SONOELEC",
