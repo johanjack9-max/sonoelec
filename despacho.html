@@ -45,7 +45,7 @@
       #hojaVenta { box-shadow: none; border-radius: 0; max-width: 100%; padding: 8px; }
       .nota-brand img { background: #fff; border-color: #1e3a8a; }
       #lblEnv { color: #0284c7 !important; font-weight: 700 !important; }
-      .no-print { display: none !important; }
+      .caja-info, .no-print { display: none !important; }
     }
   </style>
 </head>
@@ -146,17 +146,24 @@
         ? decodeSeguro(rawNamesParam).split("|").map(function(n) { return decodeSeguro(n).trim(); })
         : [];
 
+      var rawBoxesParam = params.get("boxes") || params.get("cajas") || "";
+      var boxesList = rawBoxesParam
+        ? decodeSeguro(rawBoxesParam).split("|").map(function(b) { return decodeSeguro(b).trim(); })
+        : [];
+
       var rawItems = params.get("items") || params.get("productos") || "";
       if (rawItems.trim()) {
         var parsed = decodeSeguro(rawItems).split(",").filter(Boolean).map(function(entry, idx) {
           var p = entry.split(":");
           var ref = decodeSeguro(p[0] || "Producto").trim();
           var nom = (namesList[idx] || "").trim();
+          var caja = (boxesList[idx] || decodeSeguro(p[3] || "")).trim();
           return {
             key: "url_" + idx,
             ref: ref,
             prod: nom,
             nombre: nom,
+            caja: caja,
             cant: Math.max(1, parseInt(p[1] || "1", 10) || 1),
             pvp: Math.max(0, parseFloat(p[2] || "0") || 0)
           };
@@ -212,9 +219,14 @@
           var cant = parseInt(it.cant, 10) || 1;
           var ref = String(it.ref || it.codigo || "").trim();
           var nom = String(it.prod || it.producto || it.nombre || ref || "Producto").trim();
+          var caja = String(it.caja || it.refCaja || it.ubicacion || "").trim();
           var mostrarRef = ref && ref.toUpperCase() !== nom.toUpperCase();
+          var mostrarCaja = caja ? '<br><small class="caja-info" style="color:#0369a1;">Caja: ' + esc(caja) + '</small>' : '';
           return '<tr>' +
-            '<td><strong>' + esc(nom) + '</strong>' + (mostrarRef ? '<br><small style="color:#4b5563;">Ref: ' + esc(ref) + '</small>' : '') + '</td>' +
+            '<td><strong>' + esc(nom) + '</strong>' +
+              (mostrarRef ? '<br><small style="color:#4b5563;">Ref: ' + esc(ref) + '</small>' : '') +
+              mostrarCaja +
+            '</td>' +
             '<td style="white-space:nowrap;">' +
               '<button class="btn-qty no-print" type="button" onclick="cambiarCant(' + idx + ', -1)">-</button>' +
               '<span style="margin:0 6px;">' + cant + '</span>' +
@@ -249,8 +261,10 @@
         var cant = parseInt(it.cant, 10) || 1;
         var ref = String(it.ref || it.codigo || "").trim();
         var nom = String(it.prod || it.producto || it.nombre || ref || "Producto").trim();
+        var caja = String(it.caja || it.refCaja || it.ubicacion || "").trim();
         var refTxt = (ref && ref.toUpperCase() !== nom.toUpperCase()) ? " (Ref: " + ref + ")" : "";
-        return "• " + cant + "x " + nom + refTxt + " ($" + pvp.toFixed(2) + ") = $" + (cant * pvp).toFixed(2);
+        var cajaTxt = caja ? " [Caja: " + caja + "]" : "";
+        return "• " + cant + "x " + nom + refTxt + cajaTxt + " ($" + pvp.toFixed(2) + ") = $" + (cant * pvp).toFixed(2);
       });
       var msg = [
         "DESPACHO — SONOELEC",
