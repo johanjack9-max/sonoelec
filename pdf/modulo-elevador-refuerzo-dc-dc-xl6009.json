@@ -1,0 +1,28 @@
+{
+  "id": "modulo-elevador-refuerzo-dc-dc-xl6009",
+  "categoria": "Módulos de fuente universal",
+  "nombre": "Módulo Elevador / Refuerzo DC-DC XL6009 ( Boost Ajustable)",
+  "ref": "XL6009-BOOST | 3-32V a 5-35V DC 4A • Con foto",
+  "precio": "Consultar",
+  "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/d1914ba2484de7c3bb287f830d306abdac0bc3ef/img/m%C3%B3dulo-elevador-boost-1.png",
+  "fotos": [
+    "https://raw.githubusercontent.com/johanjack9-max/sonoelec/d1914ba2484de7c3bb287f830d306abdac0bc3ef/img/m%C3%B3dulo-elevador-boost-1.png",
+    "https://raw.githubusercontent.com/johanjack9-max/sonoelec/68f02bee5f1890268947277ac853a4b73d8de27e/img/m%C3%B3dulo-elevador-boost-2.png",
+    "https://raw.githubusercontent.com/johanjack9-max/sonoelec/69809d852b78f754a0b9e20f6540539f0d0ebebb/img/m%C3%B3dulo-elevador-boost-3.png"
+  ],
+  "especificaciones": [
+    "Módulo convertidor elevador (Boost / Step-Up) DC-DC con chip XL6009E1",
+    "Voltaje de entrada: 3V a 32V DC (recomendado de 5V a 32V DC)",
+    "Voltaje de salida: 5V a 35V DC (salida ajustable mediante potenciómetro multivuelta)",
+    "Nota importante: El voltaje de salida siempre debe ser mayor al de entrada (no es reductor)",
+    "Corriente de entrada máxima: 4A (se recomienda usar disipador si trabaja a alta corriente)",
+    "Eficiencia de conversión: Hasta 94% según la relación de entrada y salida",
+    "Frecuencia de conmutación: 400 kHz para menor rizado y mejor respuesta",
+    "Regulación de carga: ±0.5% / Regulación de voltaje: ±0.5%",
+    "Temperatura de trabajo: -40 °C a +85 °C",
+    "Componentes integrados: Diodo Schottky SS34, bobina de potencia e incluye capacitores de filtro",
+    "Ideal para: Fuentes reguladas, alimentación de equipos portátiles, proyectos con baterías, tiras LED y electrónica en general",
+    "Dimensiones aproximadas: 43 mm x 21 mm x 14 mm"
+  ],
+  "pdf_url": ""
+}
