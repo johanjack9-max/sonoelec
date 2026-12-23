@@ -140,23 +140,17 @@
           if (el) { el.value = envNum.toFixed(2); renderNota(); }
         }, 0);
       }
-
-      var rawNames = params.get("names") || params.get("prod") || "";
-      var namesArr = rawNames ? decodeSeguro(rawNames).split("|") : [];
-
       var rawItems = params.get("items") || params.get("productos") || "";
       if (rawItems.trim()) {
         var parsed = decodeSeguro(rawItems).split(",").filter(Boolean).map(function(entry, idx) {
           var p = entry.split(":");
-          var p0 = decodeSeguro(p[0] || "Producto").trim();
-          var cant = Math.max(1, parseInt(p[1] || "1", 10) || 1);
-          var pvp = Math.max(0, parseFloat(p[2] || "0") || 0);
-          var fromParam = namesArr[idx] ? decodeSeguro(namesArr[idx]).trim() : "";
-          var fromItem = p[3] ? decodeSeguro(p.slice(3).join(":")).trim() : "";
-          var prod = fromParam || fromItem || "";
-          // Si p0 ya parece nombre y no hay ref separada, se respeta sin duplicar
-          var ref = p0;
-          return { key: "url_" + idx, ref: ref, prod: prod, cant: cant, pvp: pvp };
+          return {
+            key: "url_" + idx,
+            ref: decodeSeguro(p[0] || "Producto").trim(),
+            prod: "",
+            cant: Math.max(1, parseInt(p[1] || "1", 10) || 1),
+            pvp: Math.max(0, parseFloat(p[2] || "0") || 0)
+          };
         });
         if (parsed.length) {
           try { localStorage.setItem("sonoelec_nota", JSON.stringify(parsed)); } catch (e) {}
@@ -207,12 +201,8 @@
         tbody.innerHTML = notaItems.map(function(it, idx) {
           var pvp = parseFloat(it.pvp) || 0;
           var cant = parseInt(it.cant, 10) || 1;
-          var principal = (it.prod && it.prod.trim()) ? it.prod.trim() : it.ref;
-          var secundaria = (it.prod && it.prod.trim() && it.ref && it.prod.trim() !== it.ref)
-            ? '<br><small style="color:#4b5563;">' + esc(it.ref) + '</small>'
-            : '';
           return '<tr>' +
-            '<td><strong>' + esc(principal) + '</strong>' + secundaria + '</td>' +
+            '<td><strong>' + esc(it.ref) + '</strong>' + (it.prod ? '<br><small style="color:#4b5563;">' + esc(it.prod) + '</small>' : '') + '</td>' +
             '<td style="white-space:nowrap;">' +
               '<button class="btn-qty no-print" type="button" onclick="cambiarCant(' + idx + ', -1)">-</button>' +
               '<span style="margin:0 6px;">' + cant + '</span>' +
@@ -245,11 +235,7 @@
       var lineas = notaItems.map(function(it) {
         var pvp = parseFloat(it.pvp) || 0;
         var cant = parseInt(it.cant, 10) || 1;
-        var nom = (it.prod && it.prod.trim()) ? it.prod.trim() : it.ref;
-        var etiqueta = (it.prod && it.prod.trim() && it.ref && it.prod.trim() !== it.ref)
-          ? (nom + " [" + it.ref + "]")
-          : nom;
-        return "• " + cant + "x " + etiqueta + " ($" + pvp.toFixed(2) + ") = $" + (cant * pvp).toFixed(2);
+        return "• " + cant + "x " + it.ref + " ($" + pvp.toFixed(2) + ") = $" + (cant * pvp).toFixed(2);
       });
       var msg = [
         "DESPACHO — SONOELEC",
