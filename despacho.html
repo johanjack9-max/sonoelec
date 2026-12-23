@@ -74,7 +74,7 @@
     <table>
       <thead>
         <tr>
-          <th>Ref / Producto</th>
+          <th>Producto / Ref</th>
           <th>Cant.</th>
           <th>PVP</th>
           <th>Subtotal</th>
@@ -140,14 +140,23 @@
           if (el) { el.value = envNum.toFixed(2); renderNota(); }
         }, 0);
       }
+
+      var rawNamesParam = params.get("names") || params.get("nombres") || "";
+      var namesList = rawNamesParam
+        ? decodeSeguro(rawNamesParam).split("|").map(function(n) { return decodeSeguro(n).trim(); })
+        : [];
+
       var rawItems = params.get("items") || params.get("productos") || "";
       if (rawItems.trim()) {
         var parsed = decodeSeguro(rawItems).split(",").filter(Boolean).map(function(entry, idx) {
           var p = entry.split(":");
+          var ref = decodeSeguro(p[0] || "Producto").trim();
+          var nom = (namesList[idx] || "").trim();
           return {
             key: "url_" + idx,
-            ref: decodeSeguro(p[0] || "Producto").trim(),
-            prod: "",
+            ref: ref,
+            prod: nom,
+            nombre: nom,
             cant: Math.max(1, parseInt(p[1] || "1", 10) || 1),
             pvp: Math.max(0, parseFloat(p[2] || "0") || 0)
           };
@@ -201,8 +210,11 @@
         tbody.innerHTML = notaItems.map(function(it, idx) {
           var pvp = parseFloat(it.pvp) || 0;
           var cant = parseInt(it.cant, 10) || 1;
+          var ref = String(it.ref || it.codigo || "").trim();
+          var nom = String(it.prod || it.producto || it.nombre || ref || "Producto").trim();
+          var mostrarRef = ref && ref.toUpperCase() !== nom.toUpperCase();
           return '<tr>' +
-            '<td><strong>' + esc(it.ref) + '</strong>' + (it.prod ? '<br><small style="color:#4b5563;">' + esc(it.prod) + '</small>' : '') + '</td>' +
+            '<td><strong>' + esc(nom) + '</strong>' + (mostrarRef ? '<br><small style="color:#4b5563;">Ref: ' + esc(ref) + '</small>' : '') + '</td>' +
             '<td style="white-space:nowrap;">' +
               '<button class="btn-qty no-print" type="button" onclick="cambiarCant(' + idx + ', -1)">-</button>' +
               '<span style="margin:0 6px;">' + cant + '</span>' +
@@ -235,7 +247,10 @@
       var lineas = notaItems.map(function(it) {
         var pvp = parseFloat(it.pvp) || 0;
         var cant = parseInt(it.cant, 10) || 1;
-        return "• " + cant + "x " + it.ref + " ($" + pvp.toFixed(2) + ") = $" + (cant * pvp).toFixed(2);
+        var ref = String(it.ref || it.codigo || "").trim();
+        var nom = String(it.prod || it.producto || it.nombre || ref || "Producto").trim();
+        var refTxt = (ref && ref.toUpperCase() !== nom.toUpperCase()) ? " (Ref: " + ref + ")" : "";
+        return "• " + cant + "x " + nom + refTxt + " ($" + pvp.toFixed(2) + ") = $" + (cant * pvp).toFixed(2);
       });
       var msg = [
         "DESPACHO — SONOELEC",
