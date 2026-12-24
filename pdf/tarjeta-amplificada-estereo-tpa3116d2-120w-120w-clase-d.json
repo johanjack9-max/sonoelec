@@ -1,0 +1,17 @@
+{
+  "id": "tarjeta-amplificada-estereo-tpa3116d2-120w-120w-clase-d",
+  "categoria": "Tarjetas amplificadas",
+  "nombre": "Tarjeta amplificada estéreo TPA3116D2 120W+120W (Clase D)",
+  "ref": "Estéreo 120W + 120W · DC 12V-26V · XH-M543 · TPA3116D2",
+  "precio": "Consultar",
+  "imagen": "https://github.com/johanjack9-max/sonoelec/blob/main/img/tarjeta-amplificada-estereo-tpa3116-1.jpg?raw=true",
+  "fotos": [
+    "https://github.com/johanjack9-max/sonoelec/blob/main/img/tarjeta-amplificada-estereo-tpa3116-1.jpg?raw=true",
+    "https://raw.githubusercontent.com/johanjack9-max/sonoelec/4a3aaa56364fe186d81af8da5cc5d3607d8d086a/img/tarjeta-amplificada-estereo-tpa3116-2.jpg",
+    "https://raw.githubusercontent.com/johanjack9-max/sonoelec/e60686f58ab5f5de852a3bbb877788e02373d556/img/tarjeta-amplificada-estereo-tpa3116-3.jpg"
+  ],
+  "especificaciones": [
+    "IC frontal integrado para mejorar la sensibilidad de entrada, la calidad del sonido es alta definición.Modelo: XH-M543 Tipo de chip: TPA3116D2 Voltaje de trabajo: DC 12-26V Potencia de salida: 2*120W MAX (CC 12V: 2*50W / DC 24V: 2*120W) Relación de señal a ruido: 100db Canal: Estéreo de doble canal Tamaño: 92*68*16 mm"
+  ],
+  "pdf_url": ""
+}
