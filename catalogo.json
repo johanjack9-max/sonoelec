@@ -497,6 +497,13 @@
       "ref": "Ref: XL6009-BOOST | 3-32V a 5-35V DC 4A",
       "precio": "Consultar",
       "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/d1914ba2484de7c3bb287f830d306abdac0bc3ef/img/m%C3%B3dulo-elevador-boost-1.png"
+    },
+    {
+      "nombre": "Módulo Amplificador Estéreo 100W + 100W (8V–26V /  2-5A)",
+      "categoria": "Módulos amplificados mp3",
+      "ref": "Ref: Módulo Amplificado 2x100W con Doble Chip TPA3116, USB, Bluetooth, MP3 y Radio",
+      "precio": "Consultar",
+      "imagen": "https://github.com/johanjack9-max/sonoelec/blob/main/img/Screenshot_20261215_121310_com.facebook.katana_edit_84130528205390.jpg?raw=true"
     }
   ]
 }
