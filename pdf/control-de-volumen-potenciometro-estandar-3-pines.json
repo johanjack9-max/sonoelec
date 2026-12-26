@@ -4,11 +4,11 @@
   "nombre": "Control de Volumen / Potenciómetro Estándar 3 Pines (10K - 50K - 100K)",
   "ref": "10K / 50K / 100K · Monofónico 3 pines · Eje estriado",
   "precio": "Consultar",
-  "imagen": "https://github.com/johanjack9-max/sonoelec/blob/main/img/potenciometro-simple-10-50-100k.jpg?raw=true",
+  "imagen": "https://github.com/sonoelec/sonoelec/blob/main/img/potenciometro-simple-10-50-100k.jpg?raw=true",
   "fotos": [
-    "https://github.com/johanjack9-max/sonoelec/blob/main/img/potenciometro-simple-10-50-100k.jpg?raw=true",
-    "https://raw.githubusercontent.com/johanjack9-max/sonoelec/2242d9201ad948226802b2da74db9c156f60efc3/img/poyenciometro-simple-2.jpg",
-    "https://raw.githubusercontent.com/johanjack9-max/sonoelec/450db08f84b0006317a18a28757ee93c698a43b8/img/potenciometro-sinple-3.jpg"
+    "https://github.com/sonoelec/sonoelec/blob/main/img/potenciometro-simple-10-50-100k.jpg?raw=true",
+    "https://raw.githubusercontent.com/sonoelec/sonoelec/2242d9201ad948226802b2da74db9c156f60efc3/img/poyenciometro-simple-2.jpg",
+    "https://raw.githubusercontent.com/sonoelec/sonoelec/450db08f84b0006317a18a28757ee93c698a43b8/img/potenciometro-sinple-3.jpg"
   ],
   "especificaciones": [
     "Valores disponibles: 10KΩ (103) / 50KΩ (503) / 100KΩ (104)",
