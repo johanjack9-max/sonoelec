@@ -68,7 +68,7 @@
     },
     "Condensadores axiales": {
       "texto": "Condensadores axiales",
-    "imagen": "https://raw.githubusercontent.com/sonoelec/sonoelec/6d4c3bff4249e1643ddd9131e4c667bcfbd5b0c2/img/condensadores-axiales-fondo.png",
+      "imagen": "https://raw.githubusercontent.com/sonoelec/sonoelec/6d4c3bff4249e1643ddd9131e4c667bcfbd5b0c2/img/condensadores-axiales-fondo.png",
       "visible": true,
       "carrusel": [],
       "modoCarrusel": "auto",
