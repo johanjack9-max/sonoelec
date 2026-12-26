@@ -556,6 +556,41 @@
       "ref": "Ref: Capacitores electrolíticos de 3.3uF en voltajes 35V, 63V y 250V.",
       "precio": "Consultar",
       "imagen": "https://raw.githubusercontent.com/sonoelec/sonoelec/cec0d8910321cd9fb94374ab3e22fcc9a265b105/img/condensadores-electrol%C3%ADticos-10uf-25V--50V-100V-250v.jpg"
+    },
+    {
+      "nombre": "Condensadores Electrolíticos 22uF (50V / 100V / 250V / 450v)",
+      "categoria": "Condensadores electrolíticos",
+      "ref": "Ref: Capacitores electrolíticos de 22uF en voltajes 50V, 100V , 250V y 450v.",
+      "precio": "Consultar",
+      "imagen": "https://raw.githubusercontent.com/sonoelec/sonoelec/4b42ba353c1842820d4b773bac7b6a1e1dbbc748/img/condensadores-electrol%C3%ADticos-22uf-50V-100V-250V.450v.jpg"
+    },
+    {
+      "nombre": "Condensadores Electrolíticos 33uF (50V / 100V / 160V / 250v)",
+      "categoria": "Condensadores electrolíticos",
+      "ref": "Ref: Capacitores electrolíticos de 3.3uF en voltajes 35V, 63V y 250V.",
+      "precio": "Consultar",
+      "imagen": "https://raw.githubusercontent.com/sonoelec/sonoelec/c48d0c1d5df5cf75c159e0889da9e6b4b19a565c/img/condensadores-electrol%C3%ADticos-33uf-50V-100V-160V-250v.jpg"
+    },
+    {
+      "nombre": "Condensadores Electrolíticos 47uF (25V / 63V / 250V / 400v)",
+      "categoria": "Condensadores electrolíticos",
+      "ref": "Ref: Capacitores electrolíticos de 47uF en voltajes 25V, 63V,250V y 400v.",
+      "precio": "Consultar",
+      "imagen": "https://raw.githubusercontent.com/sonoelec/sonoelec/601e01a8c3c2d056ed5560519aa92ef953232ce8/img/condensadores-electrol%C3%ADticos-47uf-25V-63V-250V-400v.jpg"
+    },
+    {
+      "nombre": "Condensadores Electrolíticos 100uF (16V / 25V / 100V / 160v)",
+      "categoria": "Condensadores electrolíticos",
+      "ref": "Ref: Capacitores electrolíticos de 100uF en voltajes 16V, 25V,100V y 160V.",
+      "precio": "Consultar",
+      "imagen": "https://raw.githubusercontent.com/sonoelec/sonoelec/0eb86debaae0dfb23e4f962b30ba7fcef05d34ae/img/condensadores-electrol%C3%ADticos-100uf-16V-25V-100V-160v.jpg"
+    },
+    {
+      "nombre": "Condensadores Electrolíticos 220uF ( 25V / 35v)",
+      "categoria": "Condensadores electrolíticos",
+      "ref": "Ref: Capacitores electrolíticos de 220uF en voltajes 25V, 35V.",
+      "precio": "Consultar",
+      "imagen": "https://raw.githubusercontent.com/sonoelec/sonoelec/18edec77bfe1b3fe77263fe5a7058416c51992e1/img/condensadores-electrol%C3%ADticos-220uf-25V-35v.jpg"
     }
   ]
 }
