@@ -4,11 +4,11 @@
   "nombre": "Módulo Elevador / Refuerzo DC-DC XL6009 ( Boost Ajustable)",
   "ref": "XL6009-BOOST | 3-32V a 5-35V DC 4A • Con foto",
   "precio": "Consultar",
-  "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/d1914ba2484de7c3bb287f830d306abdac0bc3ef/img/m%C3%B3dulo-elevador-boost-1.png",
+  "imagen": "https://raw.githubusercontent.com/sonoelec/sonoelec/d1914ba2484de7c3bb287f830d306abdac0bc3ef/img/m%C3%B3dulo-elevador-boost-1.png",
   "fotos": [
-    "https://raw.githubusercontent.com/johanjack9-max/sonoelec/d1914ba2484de7c3bb287f830d306abdac0bc3ef/img/m%C3%B3dulo-elevador-boost-1.png",
-    "https://raw.githubusercontent.com/johanjack9-max/sonoelec/68f02bee5f1890268947277ac853a4b73d8de27e/img/m%C3%B3dulo-elevador-boost-2.png",
-    "https://raw.githubusercontent.com/johanjack9-max/sonoelec/69809d852b78f754a0b9e20f6540539f0d0ebebb/img/m%C3%B3dulo-elevador-boost-3.png"
+    "https://raw.githubusercontent.com/sonoelec/sonoelec/d1914ba2484de7c3bb287f830d306abdac0bc3ef/img/m%C3%B3dulo-elevador-boost-1.png",
+    "https://raw.githubusercontent.com/sonoelec/sonoelec/68f02bee5f1890268947277ac853a4b73d8de27e/img/m%C3%B3dulo-elevador-boost-2.png",
+    "https://raw.githubusercontent.com/sonoelec/sonoelec/69809d852b78f754a0b9e20f6540539f0d0ebebb/img/m%C3%B3dulo-elevador-boost-3.png"
   ],
   "especificaciones": [
     "Módulo convertidor elevador (Boost / Step-Up) DC-DC con chip XL6009E1",
