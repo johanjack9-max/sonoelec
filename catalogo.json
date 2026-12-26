@@ -15,10 +15,10 @@
     "imagen": "",
     "visible": true,
     "carrusel": [
-      "https://raw.githubusercontent.com/johanjack9-max/sonoelec/409ea553c97afd18adfc9e0ef8ad34cd9131b1e2/img/principal-fondo-1.png",
-      "https://raw.githubusercontent.com/johanjack9-max/sonoelec/258af3c4c108064bd2168f93098f63c398bfc052/img/principal-fondo-2.png",
-      "https://raw.githubusercontent.com/johanjack9-max/sonoelec/03adf14ec1498c798d5afb5802a561296bce0cdd/img/principal-fondo-3.jpg",
-      "https://raw.githubusercontent.com/johanjack9-max/sonoelec/8a651a586af16c8b2ce35c48e80aa7e80de2e64c/img/principal-fondo-4.png"
+      "https://raw.githubusercontent.com/sonoelec/sonoelec/409ea553c97afd18adfc9e0ef8ad34cd9131b1e2/img/principal-fondo-1.png",
+      "https://raw.githubusercontent.com/sonoelec/sonoelec/258af3c4c108064bd2168f93098f63c398bfc052/img/principal-fondo-2.png",
+      "https://raw.githubusercontent.com/sonoelec/sonoelec/03adf14ec1498c798d5afb5802a561296bce0cdd/img/principal-fondo-3.jpg",
+      "https://raw.githubusercontent.com/sonoelec/sonoelec/8a651a586af16c8b2ce35c48e80aa7e80de2e64c/img/principal-fondo-4.png"
     ],
     "modoCarrusel": "auto",
     "intervaloCarrusel": 3500
