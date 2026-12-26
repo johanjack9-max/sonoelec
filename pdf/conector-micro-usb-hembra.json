@@ -4,10 +4,10 @@
   "nombre": "Conector Micro USB Hembra",
   "ref": "5 pines SMD (tipo v8) para soldar en placas",
   "precio": "Consultar",
-  "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/7a8f9415f45e00341983b46365140632f8e86d8d/img/micro_usb_uno.png",
+  "imagen": "https://raw.githubusercontent.com/sonoelec/sonoelec/7a8f9415f45e00341983b46365140632f8e86d8d/img/micro_usb_uno.png",
   "fotos": [
-    "https://raw.githubusercontent.com/johanjack9-max/sonoelec/7a8f9415f45e00341983b46365140632f8e86d8d/img/micro_usb_uno.png",
-    "https://raw.githubusercontent.com/johanjack9-max/sonoelec/87ac2932bdbbcbce6c6171758ac9407afeab1827/img/micro_usb_dos.png"
+    "https://raw.githubusercontent.com/sonoelec/sonoelec/7a8f9415f45e00341983b46365140632f8e86d8d/img/micro_usb_uno.png",
+    "https://raw.githubusercontent.com/sonoelec/sonoelec/87ac2932bdbbcbce6c6171758ac9407afeab1827/img/micro_usb_dos.png"
   ],
   "especificaciones": [
     "Tipo: Conector Micro USB hembra (V8)",
