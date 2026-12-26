@@ -4,12 +4,12 @@
   "nombre": "Módulo no amplificado reproductor MP3 USB Bluetooth 5.0",
   "ref": "No amplificado • Bluetooth 5.0 • USB / TF / FM / MIC / IR • LED",
   "precio": "Consultar",
-  "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/c4a0930b36750b7aa6ab1323656434a647e79b76/img/m%C3%B3dulo%20no%20a%20pli%20mp3%20cuadrado%201.jpg",
+  "imagen": "https://raw.githubusercontent.com/sonoelec/sonoelec/c4a0930b36750b7aa6ab1323656434a647e79b76/img/m%C3%B3dulo%20no%20a%20pli%20mp3%20cuadrado%201.jpg",
   "fotos": [
-    "https://raw.githubusercontent.com/johanjack9-max/sonoelec/c4a0930b36750b7aa6ab1323656434a647e79b76/img/m%C3%B3dulo%20no%20a%20pli%20mp3%20cuadrado%201.jpg",
-    "https://raw.githubusercontent.com/johanjack9-max/sonoelec/c3f41606928b12487b721a7c98d591c5c6ed0806/img/m%C3%B3dulo%20no%20a%20pli%20mp3%20cuadrado%202.jpg",
-    "https://raw.githubusercontent.com/johanjack9-max/sonoelec/6e916c8a3edbe253fafa112344c798e40f8ef653/img/m%C3%B3dulo%20no%20ampl%20mp3%20cuadrado%203.jpg",
-    "https://raw.githubusercontent.com/johanjack9-max/sonoelec/9cbf8f29970760c529c00d171baff22c828e34b1/img/modulo%20no%20amplifi%20mp3%20cuadrado%204.jpg"
+    "https://raw.githubusercontent.com/sonoelec/sonoelec/c4a0930b36750b7aa6ab1323656434a647e79b76/img/m%C3%B3dulo%20no%20a%20pli%20mp3%20cuadrado%201.jpg",
+    "https://raw.githubusercontent.com/sonoelec/sonoelec/c3f41606928b12487b721a7c98d591c5c6ed0806/img/m%C3%B3dulo%20no%20a%20pli%20mp3%20cuadrado%202.jpg",
+    "https://raw.githubusercontent.com/sonoelec/sonoelec/6e916c8a3edbe253fafa112344c798e40f8ef653/img/m%C3%B3dulo%20no%20ampl%20mp3%20cuadrado%203.jpg",
+    "https://raw.githubusercontent.com/sonoelec/sonoelec/9cbf8f29970760c529c00d171baff22c828e34b1/img/modulo%20no%20amplifi%20mp3%20cuadrado%204.jpg"
   ],
   "especificaciones": [
     "* Pantalla LED: Muestra la frecuencia de radio, el volumen y otra información relevante.",
