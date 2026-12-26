@@ -591,6 +591,20 @@
       "ref": "Ref: Capacitores electrolíticos de 220uF en voltajes 25V, 35V.",
       "precio": "Consultar",
       "imagen": "https://raw.githubusercontent.com/sonoelec/sonoelec/18edec77bfe1b3fe77263fe5a7058416c51992e1/img/condensadores-electrol%C3%ADticos-220uf-25V-35v.jpg"
+    },
+    {
+      "nombre": "Condensadores Electrolíticos 220uF / 160v (PCB)",
+      "categoria": "Condensadores electrolíticos",
+      "ref": "Ref: Capacitores electrolíticos de 220uF  / 160V (PCB).",
+      "precio": "Consultar",
+      "imagen": "https://raw.githubusercontent.com/sonoelec/sonoelec/ca8627204ca53b4dd9e340b5e4817a1e605d12b9/img/condensadores-electrol%C3%ADticos-220uf-160v-pcb.jpg"
+    },
+    {
+      "nombre": "Condensadores Electrolíticos 220uF / 400v (PCB)",
+      "categoria": "Condensadores electrolíticos",
+      "ref": "Ref: Capacitores electrolíticos de 220uF  / 400V (PCB). Envíos a",
+      "precio": "Consultar",
+      "imagen": "https://raw.githubusercontent.com/sonoelec/sonoelec/d0aeedf70d48427c828d7daf72fac4cf8e2ece3b/img/condensadores-electrol%C3%ADticos-220uf-400v-pcb.jpg"
     }
   ]
 }
