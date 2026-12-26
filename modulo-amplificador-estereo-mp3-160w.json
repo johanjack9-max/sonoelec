@@ -4,12 +4,12 @@
   "nombre": "Módulo Amplificador Estéreo MP3 160W",
   "ref": "Estéreo 2x80W • DC 8V-24V • USB / FM / Control",
   "precio": "Consultar",
-  "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/09faa698c810a9b175b6c42b4555113ae3aa2587/img/modulo%20mp3%20160w%20principal.jpg",
+  "imagen": "https://raw.githubusercontent.com/sonoelec/sonoelec/09faa698c810a9b175b6c42b4555113ae3aa2587/img/modulo%20mp3%20160w%20principal.jpg",
   "fotos": [
-    "https://raw.githubusercontent.com/johanjack9-max/sonoelec/09faa698c810a9b175b6c42b4555113ae3aa2587/img/modulo%20mp3%20160w%20principal.jpg",
-    "https://raw.githubusercontent.com/johanjack9-max/sonoelec/0402cdd9ba230bf12c6e2ca6f58e14f79aa2d5ec/img/modul_mp3_160w_especificacion.jpg",
-    "https://raw.githubusercontent.com/johanjack9-max/sonoelec/38bd77732a43befbe5b3e93488d629b7c071b7bc/img/modulo%20mp3%20160w.jpg",
-    "https://raw.githubusercontent.com/johanjack9-max/sonoelec/4d030294e4941fcc881d6ef47e4bd71d38a553e4/img/modulo_mp3_160w_ya-armados.jpg"
+    "https://raw.githubusercontent.com/sonoelec/sonoelec/09faa698c810a9b175b6c42b4555113ae3aa2587/img/modulo%20mp3%20160w%20principal.jpg",
+    "https://raw.githubusercontent.com/sonoelec/sonoelec/0402cdd9ba230bf12c6e2ca6f58e14f79aa2d5ec/img/modul_mp3_160w_especificacion.jpg",
+    "https://raw.githubusercontent.com/sonoelec/sonoelec/38bd77732a43befbe5b3e93488d629b7c071b7bc/img/modulo%20mp3%20160w.jpg",
+    "https://raw.githubusercontent.com/sonoelec/sonoelec/4d030294e4941fcc881d6ef47e4bd71d38a553e4/img/modulo_mp3_160w_ya-armados.jpg"
   ],
   "especificaciones": [
     "Módulo Amplificador Estéreo 2x80W DC 8V-24V con USB, FM y Control (Solo Ecuador)",
