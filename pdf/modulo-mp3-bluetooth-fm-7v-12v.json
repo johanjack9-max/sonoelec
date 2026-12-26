@@ -4,11 +4,11 @@
   "nombre": "Módulo Reproductor MP3 Bluetooth FM 7V-12V",
   "ref": "DC 7V~12V • 800mA • Bluetooth 3.0 • USB/SD/AUX/FM • LCD 1.5\"",
   "precio": "Consultar",
-  "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/e265d12b1757f833f6f25ce5798347649beee715/img/modulo%20mp3%20no%20am%20cuadrado%20pequ%C3%B1o%201.jpg",
+  "imagen": "https://raw.githubusercontent.com/sonoelec/sonoelec/e265d12b1757f833f6f25ce5798347649beee715/img/modulo%20mp3%20no%20am%20cuadrado%20pequ%C3%B1o%201.jpg",
   "fotos": [
-    "https://raw.githubusercontent.com/johanjack9-max/sonoelec/e265d12b1757f833f6f25ce5798347649beee715/img/modulo%20mp3%20no%20am%20cuadrado%20pequ%C3%B1o%201.jpg",
-    "https://raw.githubusercontent.com/johanjack9-max/sonoelec/7737a7d0c20438eedececdcc68f076fd0579d945/img/modulo%20mp3%20no%20am%20cuadrado%20pequ%C3%B1o%202.jpg",
-    "https://raw.githubusercontent.com/johanjack9-max/sonoelec/cf81fe0de7bac018e7d6b9e74dc3de8e193e0e03/img/modulo%20mp3%20no%20am%20cuadrado%20pequ%C3%B1o%203.jpg"
+    "https://raw.githubusercontent.com/sonoelec/sonoelec/e265d12b1757f833f6f25ce5798347649beee715/img/modulo%20mp3%20no%20am%20cuadrado%20pequ%C3%B1o%201.jpg",
+    "https://raw.githubusercontent.com/sonoelec/sonoelec/7737a7d0c20438eedececdcc68f076fd0579d945/img/modulo%20mp3%20no%20am%20cuadrado%20pequ%C3%B1o%202.jpg",
+    "https://raw.githubusercontent.com/sonoelec/sonoelec/cf81fe0de7bac018e7d6b9e74dc3de8e193e0e03/img/modulo%20mp3%20no%20am%20cuadrado%20pequ%C3%B1o%203.jpg"
   ],
   "especificaciones": [
     "Fuente de Alimentación DC: 7V ~ 12V",
