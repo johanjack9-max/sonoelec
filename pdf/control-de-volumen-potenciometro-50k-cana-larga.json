@@ -4,11 +4,11 @@
   "nombre": "50K · Caña larga · 3 pines PCB · AC/POT-503",
   "ref": "",
   "precio": "Consultar",
-  "imagen": "https://github.com/johanjack9-max/sonoelec/blob/main/img/potenciometro-ca%C3%B1a-larga-negro-50k.png?raw=true",
+  "imagen": "https://github.com/sonoelec/sonoelec/blob/main/img/potenciometro-ca%C3%B1a-larga-negro-50k.png?raw=true",
   "fotos": [
-    "https://github.com/johanjack9-max/sonoelec/blob/main/img/potenciometro-ca%C3%B1a-larga-negro-50k.png?raw=true",
-    "https://github.com/johanjack9-max/sonoelec/blob/main/img/potenciometro-ca%C3%B1a-larga-negro-2.jpg?raw=true",
-    "https://github.com/johanjack9-max/sonoelec/blob/main/img/potenciometro-ca%C3%B1a-larga-3.jpg?raw=true"
+    "https://github.com/sonoelec/sonoelec/blob/main/img/potenciometro-ca%C3%B1a-larga-negro-50k.png?raw=true",
+    "https://github.com/sonoelec/sonoelec/blob/main/img/potenciometro-ca%C3%B1a-larga-negro-2.jpg?raw=true",
+    "https://github.com/sonoelec/sonoelec/blob/main/img/potenciometro-ca%C3%B1a-larga-3.jpg?raw=true"
   ],
   "especificaciones": [
     "Control de Volumen  50k * Eje / Caña: Larga (estriada / media caña)",
