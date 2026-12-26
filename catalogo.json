@@ -92,7 +92,7 @@
     },
     "Interruptores y Switches": {
       "texto": "Interruptores y Switches",
-      "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/17b0da197229d9f7c5387e8bc461d098af46778a/img/interruptores-y-switches.png",
+      "imagen": "https://raw.githubusercontent.com/sonoelec/sonoelec/17b0da197229d9f7c5387e8bc461d098af46778a/img/interruptores-y-switches.png",
       "visible": true,
       "carrusel": [],
       "modoCarrusel": "auto",
