@@ -521,6 +521,41 @@
       "ref": "Ref: Módulo Amplificado 2x100W con Doble Chip TPA3116, USB, Bluetooth, MP3 y Radio",
       "precio": "Consultar",
       "imagen": "https://github.com/sonoelec/sonoelec/blob/main/img/Screenshot_20261215_121310_com.facebook.katana_edit_84130528205390.jpg?raw=true"
+    },
+    {
+      "nombre": "Condensadores Electrolíticos 1uF (50V / 160V / 450V)",
+      "categoria": "Condensadores electrolíticos",
+      "ref": "Ref: Capacitores electrolíticos de 1uF en voltajes 50V, 160V y 450V",
+      "precio": "Consultar",
+      "imagen": "https://raw.githubusercontent.com/sonoelec/sonoelec/59397ef228026580cdbce61848ae5b9cc1a1d34d/img/condensadores-electrol%C3%ADticos-1uf-50V-160V-450V.jpg"
+    },
+    {
+      "nombre": "Condensadores Electrolíticos 2.2uF (50V / 250V )",
+      "categoria": "Condensadores electrolíticos",
+      "ref": "Ref: Capacitores electrolíticos de 2.2uF en voltajes 50V y 250V .",
+      "precio": "Consultar",
+      "imagen": "https://raw.githubusercontent.com/sonoelec/sonoelec/e264baad59791b9e104972a3e7b3508986ac57fd/img/condensadores-electrol%C3%ADticos-2.2uf-50V-250V.jpg"
+    },
+    {
+      "nombre": "Condensadores Electrolíticos 3.3uF (35V / 63V / 250V)",
+      "categoria": "Condensadores electrolíticos",
+      "ref": "Ref: Capacitores electrolíticos de 3.3uF en voltajes 35V, 63V y 250V.",
+      "precio": "Consultar",
+      "imagen": "https://raw.githubusercontent.com/sonoelec/sonoelec/a63dc9e7cf966abdeb8986be1b7f0e719760bfdb/img/condensadores-electrol%C3%ADticos%203.3uF-35V-63V-250V.jpg"
+    },
+    {
+      "nombre": "Condensadores Electrolíticos 4.7uF (25V / 250V / 450V)",
+      "categoria": "Condensadores electrolíticos",
+      "ref": "Ref: Capacitores electrolíticos de 4.7uF en voltajes 25V, 250V , 350V y450.",
+      "precio": "Consultar",
+      "imagen": "https://raw.githubusercontent.com/sonoelec/sonoelec/397c1abe7f3e31eaaf0cc7536de001240e95438f/img/condensadores-lectrol%C3%ADticos-4.7uF-25V-250V-450V).jpg"
+    },
+    {
+      "nombre": "Condensadores Electrolíticos 10uF (25V / 50V / 100V / 250v)",
+      "categoria": "Condensadores electrolíticos",
+      "ref": "Ref: Capacitores electrolíticos de 3.3uF en voltajes 35V, 63V y 250V.",
+      "precio": "Consultar",
+      "imagen": "https://raw.githubusercontent.com/sonoelec/sonoelec/cec0d8910321cd9fb94374ab3e22fcc9a265b105/img/condensadores-electrol%C3%ADticos-10uf-25V--50V-100V-250v.jpg"
     }
   ]
 }
