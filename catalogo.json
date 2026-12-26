@@ -11,16 +11,111 @@
   ],
   "refBienvenida": "Ref: Variedad en electrónica - Envíos a todo el Ecuador",
   "bannerOverlay": {
-    "texto": "",
+    "texto": "Electrónica y Componentes",
     "imagen": "",
     "visible": true,
-    "carrusel": [],
+    "carrusel": [
+      "https://raw.githubusercontent.com/sonoelec/sonoelec/409ea553c97afd18adfc9e0ef8ad34cd9131b1e2/img/principal-fondo-1.png",
+      "https://raw.githubusercontent.com/sonoelec/sonoelec/258af3c4c108064bd2168f93098f63c398bfc052/img/principal-fondo-2.png",
+      "https://raw.githubusercontent.com/sonoelec/sonoelec/03adf14ec1498c798d5afb5802a561296bce0cdd/img/principal-fondo-3.jpg",
+      "https://raw.githubusercontent.com/sonoelec/sonoelec/8a651a586af16c8b2ce35c48e80aa7e80de2e64c/img/principal-fondo-4.png"
+    ],
     "modoCarrusel": "auto",
     "intervaloCarrusel": 3500
   },
   "bannersSeccion": {
     "Página principal": {
-      "texto": "",
+      "texto": "Electrónica y Componentes",
+      "imagen": "",
+      "visible": true,
+      "carrusel": [
+        "https://raw.githubusercontent.com/sonoelec/sonoelec/409ea553c97afd18adfc9e0ef8ad34cd9131b1e2/img/principal-fondo-1.png",
+        "https://raw.githubusercontent.com/sonoelec/sonoelec/258af3c4c108064bd2168f93098f63c398bfc052/img/principal-fondo-2.png",
+        "https://raw.githubusercontent.com/sonoelec/sonoelec/03adf14ec1498c798d5afb5802a561296bce0cdd/img/principal-fondo-3.jpg",
+        "https://raw.githubusercontent.com/sonoelec/sonoelec/8a651a586af16c8b2ce35c48e80aa7e80de2e64c/img/principal-fondo-4.png"
+      ],
+      "modoCarrusel": "auto",
+      "intervaloCarrusel": 3500
+    },
+    "Rastreo de Envíos": {
+      "texto": "Rastreo de Envíos",
+      "imagen": "https://i.postimg.cc/hGdWY0sT/envios.png",
+      "visible": true
+    },
+    "Conectores USB para placas": {
+      "texto": "Conectores USB para placas",
+      "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/97b05ea2ff98836e454a0f99c01330f1f95d7040/img/conectores%20usb.png",
+      "visible": true,
+      "carrusel": [],
+      "modoCarrusel": "auto",
+      "intervaloCarrusel": 3500
+    },
+    "Módulos amplificados mp3": {
+      "texto": "Módulos amplificados mp3",
+      "imagen": "https://raw.githubusercontent.com/sonoelec/sonoelec/7beec5b5199e79825b88acdbe68d169803277ab4/img/modulo-mp3-fondoo.png",
+      "visible": true,
+      "carrusel": [],
+      "modoCarrusel": "auto",
+      "intervaloCarrusel": 3500
+    },
+    "Módulos de fuente universal LCD": {
+      "texto": "Módulos de fuente universal LCD",
+      "imagen": "https://raw.githubusercontent.com/sonoelec/sonoelec/140e46de2862d99ab2b49c30356f6bbfe680da60/img/modulo-univesal-fondo.png",
+      "visible": true,
+      "carrusel": [],
+      "modoCarrusel": "auto",
+      "intervaloCarrusel": 3500
+    },
+    "Condensadores axiales": {
+      "texto": "Condensadores axiales",
+    "imagen": "https://raw.githubusercontent.com/sonoelec/sonoelec/6d4c3bff4249e1643ddd9131e4c667bcfbd5b0c2/img/condensadores-axiales-fondo.png",
+      "visible": true,
+      "carrusel": [],
+      "modoCarrusel": "auto",
+      "intervaloCarrusel": 3500
+    },
+    "Tarjetas amplificadas": {
+      "texto": "Tarjetas amplificadas",
+      "imagen": "https://raw.githubusercontent.com/sonoelec/sonoelec/dea272d0004af83b701222f67bbb6cb679fd809f/img/tarjetas-amplificdas-fondo.png",
+      "visible": true,
+      "carrusel": [],
+      "modoCarrusel": "auto",
+      "intervaloCarrusel": 3500
+    },
+    "Potenciometro de Volumen": {
+      "texto": "Potenciómetro de Volumen",
+      "imagen": "https://raw.githubusercontent.com/sonoelec/sonoelec/50cd51a0a2d55fa1aade68fd347e2ac6f7b32df2/img/potenciomwtro-fondo.png",
+      "visible": true,
+      "carrusel": [],
+      "modoCarrusel": "auto",
+      "intervaloCarrusel": 3500
+    },
+    "Interruptores y Switches": {
+      "texto": "Interruptores y Switches",
+      "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/17b0da197229d9f7c5387e8bc461d098af46778a/img/interruptores-y-switches.png",
+      "visible": true,
+      "carrusel": [],
+      "modoCarrusel": "auto",
+      "intervaloCarrusel": 3500
+    },
+    "Condensadores electrolíticos": {
+      "texto": "Condensadores electrolíticos",
+      "imagen": "https://raw.githubusercontent.com/sonoelec/sonoelec/8eef15bff863d1f1ee78c2d24142e11a64b9341a/img/condensadores-electroliticos.png",
+      "visible": true,
+      "carrusel": [],
+      "modoCarrusel": "auto",
+      "intervaloCarrusel": 3500
+    },
+    "Memorias EEPROM": {
+      "texto": "Memorias EEPROM",
+      "imagen": "https://raw.githubusercontent.com/sonoelec/sonoelec/main/img/memorias-eeprom-fondo.png",
+      "visible": true,
+      "carrusel": [],
+      "modoCarrusel": "auto",
+      "intervaloCarrusel": 3500
+    },
+    "Consulta PVP": {
+      "texto": "Consulta PVP",
       "imagen": "",
       "visible": true,
       "carrusel": [],
@@ -38,6 +133,72 @@
         "por WhatsApp."
       ],
       "ref": "Ref: Variedad en electrónica - Envíos a todo el Ecuador"
+    },
+    "Conectores USB para placas": {
+      "titulo": "Puertos y conectores USB",
+      "lineas": [
+        "Nuestra tecnologia es lo mejor. Disponible en Mini USB, Micro USB y USB tipo A para proyectos audio y electrónica. Envíos a todo Ecuador."
+      ],
+      "ref": ""
+    },
+    "Módulos amplificados mp3": {
+      "titulo": "Módulos amplificados mp3",
+      "lineas": [
+        "Encuentra módulos decodificadores MP3, Bluetooth y amplificadores listos para conectar, ideales para armar o reparar tus equipos de sonido con excelente potencia y claridad."
+      ],
+      "ref": ""
+    },
+    "Módulos de fuente universal LCD": {
+      "titulo": "Modelos disponibles para reparación y adaptación en fuentes conmutadas de TV. LCD",
+      "lineas": [],
+      "ref": ""
+    },
+    "Condensadores axiales": {
+      "titulo": "Condensadores axiales",
+      "lineas": [
+        "Condensadores axiales para reparación de fuentes, audio y proyectos electrónicos."
+      ],
+      "ref": ""
+    },
+    "Tarjetas amplificadas": {
+      "titulo": "Tarjetas amplificadas",
+      "lineas": [
+        "Tarjetas amplificadas de audio para proyectos y sistemas de sonido"
+      ],
+      "ref": ""
+    },
+    "Potenciometro de Volumen": {
+      "titulo": "Potenciometro de Volumen",
+      "lineas": [
+        "Potenciómetro de volumen para amplificadores, consolas, radios y equipos de audio."
+      ],
+      "ref": ""
+    },
+    "Interruptores y Switches": {
+      "titulo": "Interruptores y Switches",
+      "lineas": [
+        "Interruptores y switches para proyectos, paneles de control y equipos electrónicos."
+      ],
+      "ref": ""
+    },
+    "Condensadores electrolíticos": {
+      "titulo": "Condensadores electrolíticos",
+      "lineas": [
+        "Condensadores electrolíticos radiales de alta calidad para reparación de fuentes, amplificadores y electrónica en general."
+      ],
+      "ref": ""
+    },
+    "Memorias EEPROM": {
+      "titulo": "Encapsulado DIP para Reparación y Proyectos",
+      "lineas": [
+        "Componentes originales DIP de 8 pines (serie 24Cxx, entre otras) para televisores, audio, placas y proyectos. Envíos a todo el Ecuador."
+      ],
+      "ref": ""
+    },
+    "Consulta PVP": {
+      "titulo": "Consulta PVP",
+      "lineas": [],
+      "ref": ""
     }
   },
   "secciones": [
@@ -80,7 +241,286 @@
     {
       "nombre": "Tarjetas amplificadas",
       "fondo": "fondo_sonoelec.jpg"
+    },
+    {
+      "nombre": "Módulos amplificados mp3",
+      "fondo": "fondo_sonoelec.jpg"
+    },
+    {
+      "nombre": "Memorias EEPROM",
+      "fondo": "fondo_sonoelec.jpg"
+    },
+    {
+      "nombre": "Consulta PVP",
+      "fondo": "fondo_sonoelec.jpg"
     }
   ],
-  "productos": []
+  "productos": [
+    {
+      "nombre": "Conector Micro USB Hembra",
+      "categoria": "Conectores USB para placas",
+      "ref": "Ref: 5 pines SMD (tipo V8) para soldar en placa",
+      "precio": "Consultar",
+      "imagen": "https://i.postimg.cc/fRfnFZGc/file-000000000d4881f5b1b2e92a259c05cb.png"
+    },
+    {
+      "nombre": "Conector Mini USB Hembra",
+      "categoria": "Conectores USB para placas",
+      "ref": "Ref: 5 pines SMD para montaje en placa electronica.",
+      "precio": "Consultar",
+      "imagen": "https://i.postimg.cc/0Q648qBQ/file-00000000072081f58b77b6e4f8140ef9.png"
+    },
+    {
+      "nombre": "Conector USB Tipo A Hembra",
+      "categoria": "Conectores USB para placas",
+      "ref": "Ref: Puerto estándar de 4 pines para placa",
+      "precio": "Consultar",
+      "imagen": "https://i.postimg.cc/hvLpj4by/file-00000000dd7481f5a567cdc8b743ff2a.png"
+    },
+    {
+      "nombre": "Tarjetas amplificadas",
+      "categoria": "Página principal",
+      "ref": "",
+      "precio": "Consultar",
+      "imagen": "https://raw.githubusercontent.com/sonoelec/sonoelec/main/img/unnamed.jpg"
+    },
+    {
+      "nombre": "Módulos amplificados mp3",
+      "categoria": "Página principal",
+      "ref": "",
+      "precio": "Consultar",
+      "imagen": "https://raw.githubusercontent.com/sonoelec/sonoelec/8c6f40f485ab9447934b3e529b95b5522afae709/img/unnamed%20(1).jpg"
+    },
+    {
+      "nombre": "Módulos de fuente universal LCD",
+      "categoria": "Página principal",
+      "ref": "",
+      "precio": "Consultar",
+      "imagen": "https://raw.githubusercontent.com/sonoelec/sonoelec/35e6ca1a464daf9f6c039a48873871a79b60143c/img/modulos%20de%20fuente%20universal%20lcd.jpg"
+    },
+    {
+      "nombre": "Condensadores axiales",
+      "categoria": "Página principal",
+      "ref": "",
+      "precio": "Consultar",
+      "imagen": "https://raw.githubusercontent.com/sonoelec/sonoelec/929bf793d0ecdfa6688bb124576434919dfa0372/img/condensadores%20axiales.jpg"
+    },
+    {
+      "nombre": "Condensadores electrolíticos",
+      "categoria": "Página principal",
+      "ref": "",
+      "precio": "Consultar",
+      "imagen": "https://raw.githubusercontent.com/sonoelec/sonoelec/28f377492ca4245cf4a7fc5852b437102fc7b260/img/condensadores%20electroliticos.jpg"
+    },
+    {
+      "nombre": "Interruptores y Switches",
+      "categoria": "Página principal",
+      "ref": "",
+      "precio": "Consultar",
+      "imagen": "https://raw.githubusercontent.com/sonoelec/sonoelec/8865ee7c615dcd722f4aa51c0e47f3dd2abd5f89/img/interruptores%20y%20switches.jpg"
+    },
+    {
+      "nombre": "Potenciometro de Volumen",
+      "categoria": "Página principal",
+      "ref": "",
+      "precio": "Consultar",
+      "imagen": "https://raw.githubusercontent.com/sonoelec/sonoelec/7f99607b6018544dcba01b9b332dcd27f07e80bb/img/potenciometro.jpg"
+    },
+    {
+      "nombre": "Conectores USB para placas",
+      "categoria": "Página principal",
+      "ref": "",
+      "precio": "Consultar",
+      "imagen": "https://raw.githubusercontent.com/sonoelec/sonoelec/f00c3a0e4fd83fcd5f169606f77338bbc3c882d7/img/conectores%20usb.jpg"
+    },
+    {
+      "nombre": "Módulo Amplificador Estéreo MP3 160W",
+      "categoria": "Módulos amplificados mp3",
+      "ref": "Ref: Módulo Amplificador Estéreo 2x80W DC 8V-24V con USB, FM y Control (Solo Ecuador)",
+      "precio": "Consultar",
+      "imagen": "https://raw.githubusercontent.com/sonoelec/sonoelec/09faa698c810a9b175b6c42b4555113ae3aa2587/img/modulo%20mp3%20160w%20principal.jpg"
+    },
+    {
+      "nombre": "Módulo Amplificador Estéreo mp3  80w",
+      "categoria": "Módulos amplificados mp3",
+      "ref": "Ref: Módulo Amplificador Estéreo 2x40W DC 8V-24V con Bluetooth 5.0, USB, TF, AUX, FM y Control Remoto (Solo Ecuador)",
+      "precio": "Consultar",
+      "imagen": "https://raw.githubusercontent.com/sonoelec/sonoelec/main/img/modulo%2080w%20principal.jpg"
+    },
+    {
+      "nombre": "Módulo Reproductor MP3 Bluetooth 5.0 USB/TF (no amplificado)",
+      "categoria": "Módulos amplificados mp3",
+      "ref": "Ref: Funciones: Bluetooth 5.0, reproductor MP3, radio FM, puerto USB, ranura para tarjeta TF/SD y control remoto",
+      "precio": "Consultar",
+      "imagen": "https://raw.githubusercontent.com/sonoelec/sonoelec/e265d12b1757f833f6f25ce5798347649beee715/img/modulo%20mp3%20no%20am%20cuadrado%20pequ%C3%B1o%201.jpg"
+    },
+    {
+      "nombre": "Módulo reproductor MP3 Bluetooth / FM / USB / TF / MIC (no amplificado)",
+      "categoria": "Módulos amplificados mp3",
+      "ref": "Ref: Decodificador de audio digital con reproducción por Bluetooth, USB y tarjeta TF (hasta 32 GB, formato FAT32), radio FM",
+      "precio": "Consultar",
+      "imagen": "https://raw.githubusercontent.com/sonoelec/sonoelec/c4a0930b36750b7aa6ab1323656434a647e79b76/img/m%C3%B3dulo%20no%20a%20pli%20mp3%20cuadrado%201.jpg"
+    },
+    {
+      "nombre": "Módulo universal CA-888 (15 a 32 / 5 cables)",
+      "categoria": "Módulos de fuente universal LCD",
+      "ref": "Ref: CA-888 • Módulo universal oscilador/conmutador para reparar fuentes conmutadas de TV LCD de 15\" a 32\" (5 cables)",
+      "precio": "Consultar",
+      "imagen": "https://raw.githubusercontent.com/sonoelec/sonoelec/74c46590ed3b18666f3f16f8e2f7f514d0cfc4a0/img/modulo-ca-888-1.png"
+    },
+    {
+      "nombre": "Módulo universal CA-901 (15 a 46 / 5 cables)",
+      "categoria": "Módulos de fuente universal LCD",
+      "ref": "Ref: Módulo universal CA-901 oscilador y conmutador de fuente tv lcd (15\" a 46\")",
+      "precio": "Consultar",
+      "imagen": "https://raw.githubusercontent.com/sonoelec/sonoelec/1f9ac40faadff7b220523acc8583c63b92bc01b4/img/modulo-ca-901-1.png"
+    },
+    {
+      "nombre": "Condensadores Axiales 225J / 250V (2.2uF)",
+      "categoria": "Condensadores axiales",
+      "ref": "Ref: Capacitores axiales 225J (2.2uF) POWER 250V. Envíos a todo el Ecuador",
+      "precio": "Consultar",
+      "imagen": "https://raw.githubusercontent.com/sonoelec/sonoelec/215f487b139bd41e89ca51039de63217027f6f25/img/condensadores-axial-225-j.jpg"
+    },
+    {
+      "nombre": "Condensadores Axiales 335J / 250V (3.3uF)",
+      "categoria": "Condensadores axiales",
+      "ref": "Ref: Capacitores axiales 335J (3.3uF) 250V. Envíos a todo el Ecuador",
+      "precio": "Consultar",
+      "imagen": "https://raw.githubusercontent.com/sonoelec/sonoelec/9792f46c71f34b3f66243ffd9853f5c9e8ec5cfe/img/condensadores-axial-335-j.png"
+    },
+    {
+      "nombre": "Módulo receptor de audio Bluetooth estéreo 5V",
+      "categoria": "Tarjetas amplificadas",
+      "ref": "Ref: Módulo receptor de audio Bluetooth estéreo 5V  Función: receptor inalámbrico de audio Bluetooth para proyectos y amplificadores",
+      "precio": "Consultar",
+      "imagen": "https://raw.githubusercontent.com/sonoelec/sonoelec/main/img/tarjeta-receptor-bluetooth-estereo-1.png"
+    },
+    {
+      "nombre": "Tarjeta amplificada estéreo TPA3116D2 120W+120W (Clase D)",
+      "categoria": "Tarjetas amplificadas",
+      "ref": "Ref: Tarjeta amplificada estéreo TPA3116D2 (Clase D)  Potencia: hasta 120W + 120W (2 canales estéreo, Left y Right)",
+      "precio": "Consultar",
+      "imagen": "https://raw.githubusercontent.com/sonoelec/sonoelec/c83ac98ea6e6bde3d664291a62ea259016a9adc0/img/tarjeta-amplificada-estereo-tpa3116-1.jpg"
+    },
+    {
+      "nombre": "Tarjeta preamplificadora de audio estéreo AD828",
+      "categoria": "Tarjetas amplificadas",
+      "ref": "Ref: Tarjeta preamplificadora de audio estéreo AD828  Función: preamplificador de señal de audio estéreo de alta fidelidad",
+      "precio": "Consultar",
+      "imagen": "https://raw.githubusercontent.com/sonoelec/sonoelec/68a7e0ef21a6a6eee68eb4da4003c666c60941bd/img/tarjeta-preamplificadora-estereo-ad828-1.jpg"
+    },
+    {
+      "nombre": "Tarjeta amplificada mono TPA3116DA 100W (Clase D)",
+      "categoria": "Tarjetas amplificadas",
+      "ref": "Ref: Alimentación: DC 12V – 26V  - Potencia según voltaje: 50W (12V) / 100W (20V) / 150W (24V)  - Relación señal/ruido (SNR): 100 dB",
+      "precio": "Consultar",
+      "imagen": "https://raw.githubusercontent.com/sonoelec/sonoelec/a500cdbc8f6ee166318dcb9fbc4a90a0a786f24b/img/tarjeta-ampliducada-mono-tpa-3116-1.png"
+    },
+    {
+      "nombre": "Tarjeta amplificada mono TPA3118 60W Clase D",
+      "categoria": "Tarjetas amplificadas",
+      "ref": "Ref: Tarjeta amplificada mono TPA3118 60W Clase D  Potencia: hasta 60W en 1 canal mono  Alimentación: DC 8V - 24V  Amperaje recomendado: 2A a 3A",
+      "precio": "Consultar",
+      "imagen": "https://raw.githubusercontent.com/sonoelec/sonoelec/0be9321baf91e4e2c3599f2e7c7c9241a2a8bc3b/img/tarjeta-amplificada-mono-toa3118-3.png"
+    },
+    {
+      "nombre": "Tarjeta amplificada estéreo PAM8610 10W+10W Clase D",
+      "categoria": "Tarjetas amplificadas",
+      "ref": "Ref: Tarjeta amplificada estéreo PAM8610 10W+10W Clase D  Potencia: 10W + 10W en 2 canales estéreo  Alimentación: DC 7.5V - 15V (recomendado 12V)",
+      "precio": "Consultar",
+      "imagen": "https://raw.githubusercontent.com/sonoelec/sonoelec/b1493b747090875bf18802fe7c31c9b7f3f484ca/img/tarjeta-amplificada-est%C3%A9reo-pam8610-1.png"
+    },
+    {
+      "nombre": "Tarjeta amplificadora de 4 transistores potencia 200W Hi-Fi Clase AB",
+      "categoria": "Tarjetas amplificadas",
+      "ref": "Ref: Tarjeta amplificadora de potencia 200W Hi-Fi Clase AB  Potencia: hasta 200W en etapa de potencia de alta fidelidad  Alimentación: fuente simétrica V+ GND V- con capacitores de filtro de 50V",
+      "precio": "Consultar",
+      "imagen": "https://raw.githubusercontent.com/sonoelec/sonoelec/44ec46ed1c96c9b7f518d3daab856b9f941466cc/img/arjeta-amplificadora-de-4-transistores-200W-Hi-Fi-1.png"
+    },
+    {
+      "nombre": "Tarjeta amplificada American Xtreme 200W de 4 transistores",
+      "categoria": "Tarjetas amplificadas",
+      "ref": "Ref: Tarjeta amplificada American Xtreme 200W de 4 transistores  Marca: American Xtreme  Potencia: 200W",
+      "precio": "Consultar",
+      "imagen": "https://raw.githubusercontent.com/sonoelec/sonoelec/7ef52b5ad6786a18e285f0d67ab9a2dac906af49/img/tarjeta-amplificada-american-xtreme-200W-1.png"
+    },
+    {
+      "nombre": "Tarjeta amplificada mono 150W 2 transistores 2SC5200 + 2SA1943 Hi-Fi",
+      "categoria": "Tarjetas amplificadas",
+      "ref": "Ref: Tarjeta amplificada mono 150W 2 transistores 2SC5200 + 2SA1943 Hi-Fi  Potencia: hasta 150W en 1 canal mono Hi-Fi",
+      "precio": "Consultar",
+      "imagen": "https://raw.githubusercontent.com/sonoelec/sonoelec/main/img/tarjeta-amplificada-mono-150W-1.png"
+    },
+    {
+      "nombre": "Tarjeta amplificada American Xtreme 100W de 2 transistores",
+      "categoria": "Tarjetas amplificadas",
+      "ref": "Ref: Tarjeta amplificada American Xtreme 100W de 2 transistores  Marca: American Xtreme  Potencia: 100W  Configuración: etapa de potencia de 2 transistores con resistencias cerámicas y capacitores de filtro de 63V en placa",
+      "precio": "Consultar",
+      "imagen": "https://raw.githubusercontent.com/sonoelec/sonoelec/2c0535c98b6ffbe0c5d0aed9092d394c6c81828e/img/tarjeta%20amplificada-american-Xtreme-100W-1.jpg"
+    },
+    {
+      "nombre": "Control de Volumen / Potenciómetro 10K - Caña Larga",
+      "categoria": "Potenciometro de Volumen",
+      "ref": "Ref: Control de Volumen  10k * Eje / Caña: Larga (estriada / media caña) Ref. 10 | Cód: AC/POT-103",
+      "precio": "Consultar",
+      "imagen": "https://raw.githubusercontent.com/sonoelec/sonoelec/7642965fdce047a892a7995077eab482b25e7268/img/potenciometro-ca%C3%B1a-larga-negro-10k.png"
+    },
+    {
+      "nombre": "Control de Volumen / Potenciómetro 50K con Interruptor",
+      "categoria": "Potenciometro de Volumen",
+      "ref": "Ref: Tipo: 6 Pines con switch (encendido/apagado)                     Ref. 10 | Cód: Poten-ver",
+      "precio": "Consultar",
+      "imagen": "https://raw.githubusercontent.com/sonoelec/sonoelec/4474922768ab4ad57953f78270a3873e602aff86/img/poptemciometr-verde-1.jpg"
+    },
+    {
+      "nombre": "Control de Volumen / Potenciómetro 50K - Caña Larga",
+      "categoria": "Potenciometro de Volumen",
+      "ref": "Ref: Control de Volumen  50k * Eje / Caña: Larga (estriada / media caña)       Ref. 10 | Cód: AC/POT-503",
+      "precio": "Consultar",
+      "imagen": "https://raw.githubusercontent.com/sonoelec/sonoelec/f1eb24b6a4c08110d932d3a80355ef4ad3b7a313/img/potenciometro-ca%C3%B1a-larga-negro-50k.png"
+    },
+    {
+      "nombre": "Control de Volumen Estéreo / Potenciómetro Doble 2x3 (10K - 20K)",
+      "categoria": "Potenciometro de Volumen",
+      "ref": "Ref: Valores disponibles: 10KΩ (103) / 20KΩ (203)  * Tipo: Doble / Estéreo 2x3 pines Ref. 10 | Cód: POT-2X3 (Indicar valor deseado al pedir)",
+      "precio": "Consultar",
+      "imagen": "https://raw.githubusercontent.com/sonoelec/sonoelec/main/img/%C2%B4potenciometro-doble-50-100k.jpg"
+    },
+    {
+      "nombre": "Control de Volumen Estéreo / Potenciómetro Doble 2x3 - 50K - 100K",
+      "categoria": "Potenciometro de Volumen",
+      "ref": "Ref: Valores disponibles: 50KΩ (503) / 100KΩ (104)  * Tipo: Doble / Estéreo 2x3 pines     Ref. 10 | Cód: POT-2X3-50/100",
+      "precio": "Consultar",
+      "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/main/img/%C2%B4potenciometro-doble-10-20k.jpg"
+    },
+    {
+      "nombre": "Control de Volumen / Potenciómetro Estándar 3 Pines (10K - 50K - 100K)",
+      "categoria": "Potenciometro de Volumen",
+      "ref": "Ref: Valores disponibles: 10KΩ (103) / 50KΩ (503) / 100KΩ (104)  * Tipo: 3 Pines (Monofónico)     Ref. 10 | Cód: POT-3P (Indicar valor deseado al pedir)",
+      "precio": "Consultar",
+      "imagen": "https://raw.githubusercontent.com/sonoelec/sonoelec/main/img/potenciometro-simple-10-50-100k.jpg"
+    },
+    {
+      "nombre": "Memorias EEPROM",
+      "categoria": "Página principal",
+      "ref": "",
+      "precio": "Consultar",
+      "imagen": "https://github.com/sonoelec/sonoelec/blob/main/img/memorias%20eeprom.jpg?raw=true"
+    },
+    {
+      "nombre": "Módulo Elevador / Refuerzo DC-DC XL6009 ( Boost Ajustable)",
+      "categoria": "Módulos de fuente universal LCD",
+      "ref": "Ref: XL6009-BOOST | 3-32V a 5-35V DC 4A",
+      "precio": "Consultar",
+      "imagen": "https://raw.githubusercontent.com/sonoelec/sonoelec/d1914ba2484de7c3bb287f830d306abdac0bc3ef/img/m%C3%B3dulo-elevador-boost-1.png"
+    },
+    {
+      "nombre": "Módulo Amplificador Estéreo 100W + 100W",
+      "categoria": "Módulos amplificados mp3",
+      "ref": "Ref: Módulo Amplificado 2x100W con Doble Chip TPA3116, USB, Bluetooth, MP3 y Radio",
+      "precio": "Consultar",
+      "imagen": "https://github.com/sonoelec/sonoelec/blob/main/img/Screenshot_20261215_121310_com.facebook.katana_edit_84130528205390.jpg?raw=true"
+    }
+  ]
 }
