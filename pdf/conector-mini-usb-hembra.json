@@ -4,11 +4,11 @@
   "nombre": "Conector Mini USB Hembra",
   "ref": "5 pines SMD para montaje en placa electrónica",
   "precio": "Consultar",
-  "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/2e1d93172ed102cb2855895cd8600f3d023a3f51/img/mini-usb-uno.png",
+  "imagen": "https://raw.githubusercontent.com/sonoelec/sonoelec/2e1d93172ed102cb2855895cd8600f3d023a3f51/img/mini-usb-uno.png",
   "fotos": [
-    "https://raw.githubusercontent.com/johanjack9-max/sonoelec/2e1d93172ed102cb2855895cd8600f3d023a3f51/img/mini-usb-uno.png",
-    "https://raw.githubusercontent.com/johanjack9-max/sonoelec/c8fa42c4f89402b61a5058035c00fdf34152f9c5/img/mini-usb-dos.jpg",
-    "https://raw.githubusercontent.com/johanjack9-max/sonoelec/803264b2860f5d2ec5f71b8e9f0e900877869604/img/mini-usb.tres.jpg"
+    "https://raw.githubusercontent.com/sonoelec/sonoelec/2e1d93172ed102cb2855895cd8600f3d023a3f51/img/mini-usb-uno.png",
+    "https://raw.githubusercontent.com/sonoelec/sonoelec/c8fa42c4f89402b61a5058035c00fdf34152f9c5/img/mini-usb-dos.jpg",
+    "https://raw.githubusercontent.com/sonoelec/sonoelec/803264b2860f5d2ec5f71b8e9f0e900877869604/img/mini-usb.tres.jpg"
   ],
   "especificaciones": [
     "Tipo: Conector Mini USB hembra",
