@@ -113,14 +113,6 @@
       "carrusel": [],
       "modoCarrusel": "auto",
       "intervaloCarrusel": 3500
-    },
-    "Consulta PVP": {
-      "texto": "Consulta PVP",
-      "imagen": "",
-      "visible": true,
-      "carrusel": [],
-      "modoCarrusel": "auto",
-      "intervaloCarrusel": 3500
     }
   },
   "esloganesSeccion": {
@@ -194,11 +186,6 @@
         "Componentes originales DIP de 8 pines (serie 24Cxx, entre otras) para televisores, audio, placas y proyectos. Envíos a todo el Ecuador."
       ],
       "ref": ""
-    },
-    "Consulta PVP": {
-      "titulo": "Consulta PVP",
-      "lineas": [],
-      "ref": ""
     }
   },
   "secciones": [
@@ -248,10 +235,6 @@
     },
     {
       "nombre": "Memorias EEPROM",
-      "fondo": "fondo_sonoelec.jpg"
-    },
-    {
-      "nombre": "Consulta PVP",
       "fondo": "fondo_sonoelec.jpg"
     }
   ],
@@ -362,7 +345,7 @@
       "imagen": "https://raw.githubusercontent.com/johanjack9-max/sonoelec/c4a0930b36750b7aa6ab1323656434a647e79b76/img/m%C3%B3dulo%20no%20a%20pli%20mp3%20cuadrado%201.jpg"
     },
     {
-       "nombre": "Módulo universal CA-888 (15 a 32 / 5 cables)",
+      "nombre": "Módulo universal CA-888 (15 a 32 / 5 cables)",
       "categoria": "Módulos de fuente universal LCD",
       "ref": "Ref: CA-888 • Módulo universal oscilador/conmutador para reparar fuentes conmutadas de TV LCD de 15\" a 32\" (5 cables)",
       "precio": "Consultar",
